@@ -477,6 +477,8 @@
                 
                 <select class="date-dropdown" onchange="if(this.value) location.href='../../daily/' + this.value + '/';">
                     
+                    <option value="2026-11-30" >2026-11-30</option>
+                    
                     <option value="2026-11-26" >2026-11-26</option>
                     
                     <option value="2026-11-25" >2026-11-25</option>
@@ -713,14 +715,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2609.30913" target="_blank">
-                        <img src="../../figures/2026-09-28/2609.30913.webp"
-                             alt="Causeway: Restoring Task Accessibility for Instruction Switching in VLA Policies 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 개념도임. 과제 B의 demonstration이 만든 시작 구간, 과제 A 실행 후 그 구간 밖에 남은 상태, 그리고 release·standoff·entry·handoff 네 단계로 구간에 복귀하는 과정을 차례로 보여 줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -795,14 +789,6 @@
                 <div class="tldr">video 생성 모델을 robot policy에 붙이되, 미래 장면은 학습 때 정답으로만 쓰고 실행 때는 생성하지 않는 world action model을 2만 3천 시간 규모의 공개 데이터로 학습함. 깨끗한 장면으로 학습하고 무작위 장면에서 평가하는 RoboTwin 2.0 Clean2Random에서 성공률 71.9%를 얻음.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2609.31394" target="_blank">
-                        <img src="../../figures/2026-09-28/2609.31394.webp"
-                             alt="InternW0-$Δ$: A World Action Model Bridging Predictive Dynamics and Actions with 20K+ Hours of Open Data 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>논문 첫 쪽의 요약 그림으로, 측정 결과 일부와 방법 구조를 함께 그린 그림임. 데이터 구성(로봇 11,302시간, UMI 2,075시간, Ego 4,061시간, Ego2Robot 5,634시간, 합계 23,072시간)을 보여 줌. Causal Imprint를 쓰는 video expert와 action expert 구조, 실로봇 과제(컵 채우기, 컵 쌓기, 스포이트 옮기기)도 함께 그림. 막대그래프에서 LIBERO-Plus 92.8 대 Qwen-RMC 91.4, RoboTwin Clean2Random 71.9 대 69.4, RoboDojo 23.9 대 GPT-6-Astra 22.5로 표시됨.</figcaption>
-                </figure>
                 
 
                 
@@ -880,14 +866,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2609.30833" target="_blank">
-                        <img src="../../figures/2026-09-28/2609.30833.webp"
-                             alt="Fast Plans, Faithful Actions: Closing the Planning-Execution Gap in Hierarchical Vision-Language-Action Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과와 방법 구조를 함께 담은 개요 그림임. 양팔 로봇 장면 위에 VLM planner가 만든 waypoint와 duration이 표시됨. 아래에는 Token-AR 57번 대 Block-AR 8번의 forward pass, 움직임 비율 29% 대 66%, 목표 지점을 지웠을 때 성공률 하락 0.0 대 7.4가 그려져 있음.</figcaption>
-                </figure>
-                
 
                 
 
@@ -962,14 +940,6 @@
                 <div class="tldr">3D scene graph를 여러 단계 pipeline 대신 0.5B LLM 하나가 point cloud나 Gaussian Splat에서 바로 JSON으로 써 내게 함. 정답 객체를 받지 않고도 3DSSG 전체 평가에서 predicate Recall@5를 Open3DSG의 0.70에서 0.83으로 올림.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2609.31595" target="_blank">
-                        <img src="../../figures/2026-09-28/2609.31595.webp"
-                             alt="GraphWrit3R: End-to-End 3D Scene Graph Writing 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. point cloud는 Sonata, 3DGS는 Chorus를 거쳐 voxel token이 되고, 두 token 사이에 alignment loss가 걸림. 합친 token이 projector와 LLM을 지나 floor, cabinet, basket과 그 관계를 담은 JSON scene graph로 나옴.</figcaption>
-                </figure>
                 
 
                 
@@ -1047,14 +1017,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2609.30828" target="_blank">
-                        <img src="../../figures/2026-09-28/2609.30828.webp"
-                             alt="HIRE: History-Conditioned Interaction Reasoning and High-Rate Execution for Visually Aliased Precision Manipulation 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 왼쪽은 5Hz 판단부가 영상·언어와 wrench 기록을 force token으로 묶는 과정, 오른쪽은 50Hz 실행부가 전진과 보정 방향으로 움직임을 나누는 과정임. 아래에 표면·삽입·회전 과제별 전진과 보정 방향 예시가 있음.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1130,14 +1092,6 @@
                 <div class="tldr">사람 시연의 손 모양, point cloud, 촉각 신호를 모두 로봇 쪽 표현으로 바꿔 dexterous 로봇 policy와 함께 학습시킴. Lego 조립에서 로봇 시연 30개만 쓴 policy의 성공률이 10%인데, 정렬한 사람 시연 50개를 더하면 80%로 오름.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2609.30959" target="_blank">
-                        <img src="../../figures/2026-09-28/2609.30959.webp"
-                             alt="VisTacAlign: Co-Training Dexterous Policies on Tactile Human and Robot Demonstrations using Visual-Tactile Alignment 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>위쪽은 촉각 장갑을 낀 사람 손과 ORCA 로봇 손이 같은 드릴을 쥔 사진이고, 가운데는 두 쪽의 point cloud가 정렬을 거쳐 하나의 co-training 데이터셋(point cloud, 촉각, action)으로 모이는 과정을 그린 개요도임. 아래쪽은 학습한 policy가 실제 로봇으로 드릴에 다가가 쥐고 들어 올리는 세 장면임.</figcaption>
-                </figure>
                 
 
                 
@@ -1221,14 +1175,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2609.30715" target="_blank">
-                        <img src="../../figures/2026-09-28/2609.30715.webp"
-                             alt="RoboMonitor: Label-Efficient Runtime Monitoring of Robot Task Execution via Predictive Representation Learning 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 개념도임. 왼쪽은 라벨 없는 policy 데이터와 단계·실패·완료 라벨이 달린 데이터 예시, 가운데는 두 단계 학습 흐름, 오른쪽은 지시문과 카메라 관측 창만 받아 단계·실패·완료를 내는 배치 구조를 보여 줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1304,14 +1250,6 @@
                 <div class="tldr">open-vocabulary 3D scene graph를 만들 때 물체 mask의 정체를 3D 지도가 아니라 영상 안에서 먼저 추적해 segmentation과 CLIP 계산 횟수를 줄임. Replica에서 모든 프레임을 처리하면서도, 10프레임마다 처리한 ViT-H OVI-MAP보다 처리 시간이 15.1분에서 8.9분으로, GPU memory가 27.2GB에서 8.3GB로 줄어듦.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2609.31005" target="_blank">
-                        <img src="../../figures/2026-09-28/2609.31005.webp"
-                             alt="TRACKGRAPH: Online Open-Vocabulary 3D Scene Graphs via Image-Space Tracking 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>4족 로봇이 탐사하며 만든 3D 지도 위에, 시작점과 문장 질의(Soda Dispenser, Printer) 및 배낭 이미지 질의로 찾아간 목표 3곳을 표시한 그림임. 위쪽에는 t0의 keyframe mask가 16초 뒤까지 전파된 모습과 CLIP으로 넘어가는 흐름이 함께 그려져 있음.</figcaption>
-                </figure>
                 
 
                 
@@ -1394,14 +1332,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2609.30996" target="_blank">
-                        <img src="../../figures/2026-09-28/2609.30996.webp"
-                             alt="The Linear Representation Hypothesis for Vision-Language-Action Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 개념도임. VLA 표현 λ(x)를 한 방향을 따라 -2α에서 +2α까지 옮기면 예상 QoI가 낮아지거나 높아지고, 아래에는 이에 대응해 로봇 팔이 빨간 블록을 파란 그릇에 넣는 단계가 달라지는 장면을 한 줄로 이어 그림.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1477,14 +1407,6 @@
                 <div class="tldr">버려지던 실패 rollout의 중간 상태로 simulator를 되돌리고, simulator 내부 상태를 보는 privileged expert가 아직 과제를 끝낼 수 있는 구간에서 복구 demonstration을 뽑아 VLA를 학습시킴. 같은 복구 구간에서 균일하게 뽑을 때보다 SmolVLA 복구 성공률이 28.8%에서 34.6%로 오름.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2609.31048" target="_blank">
-                        <img src="../../figures/2026-09-28/2609.31048.webp"
-                             alt="Kintsugi-VLA: Turning Failed Robot Rollouts into Recovery Data through Interventional Recoverability 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>simulator 속 Franka가 큐브를 집어 target으로 옮기다 실패하는 rollout 하나를 위에 두고, 실패 전 두 시점에서 갈라져 나온 복구 시도가 각각 성공으로 끝나는 장면을 아래에 이어 붙인 그림임. 측정 결과가 아니라 실패 전 상태에서 복구 demonstration을 뽑는 방법 구조를 실제 렌더 장면으로 그린 그림임.</figcaption>
-                </figure>
                 
 
                 
@@ -1562,14 +1484,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2609.30868" target="_blank">
-                        <img src="../../figures/2026-09-28/2609.30868.webp"
-                             alt="VLaRL: Augmenting Vision-Language-Action Models with Simulation-Trained Latent-Conditioned Residual RL 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 개념을 그린 그림임. 왼쪽은 시뮬레이션에서 base VLA가 파란 블록 밀기에 실패하는 경로와 residual RL을 학습하는 장면이고, 오른쪽은 실로봇에서 VLaRL이 블록을 미는 장면임. 아래에는 Sim VLM latent가 Mapper를 거쳐 Real VLM latent로 이어지는 흐름이 그려져 있음.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1645,14 +1559,6 @@
                 <div class="tldr">사람이 robot 머리 카메라로 찍은 RGB-D 시연 영상 한 편에서 손과 물체의 상대 위치를 뽑아, 걸어 다니는 humanoid가 이동 후 자세를 맞추고 dexterous hand로 조작하게 함. 실로봇 과제 5개 평균 성공률 76.97%로 가장 강한 baseline인 기존 one-shot 모방 방법 YOTO의 66.67%보다 높음.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2609.30735" target="_blank">
-                        <img src="../../figures/2026-09-28/2609.30735.webp"
-                             alt="Praxis: Distilling Physical Interaction Priors from Egocentric Videos for Generalizable Whole-Body Manipulation 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 시스템 구조를 그린 그림임. 왼쪽부터 VLN planner와 RL policy로 이동하는 단계, 6D pose와 hand-eye calibration으로 자세를 맞추는 단계, 1인칭 영상과 depth에서 손목 궤적과 손가락 동작을 뽑아 조작하는 단계가 이어짐. 아래 줄에 G1이 테이블로 다가가 물을 따르는 실제 장면이 있음.</figcaption>
-                </figure>
                 
 
                 
@@ -1736,14 +1642,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2609.31207" target="_blank">
-                        <img src="../../figures/2026-09-28/2609.31207.webp"
-                             alt="Enabling a Unified Cross-Domain Representation for Two-Finger Gripper Manipulation via Interaction-Centric Modeling 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 개요 그림이며, 오른쪽 아래에만 막대 그래프가 있음. 실제 Jaka 실험 장면, gripper·쥔 물체·목표 물체 triplet과 gripper 좌표계 변환, APF와 점군, 모양이 다른 두 gripper의 공통 공간을 그림. 막대는 무작위화 성공률(이 방법 46.1%, π0 24.4%, RDT 19.3%, DP3-W 7.5%)과 무작위/깨끗 성공률 비율을 보임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1817,14 +1715,6 @@
                 <div class="tldr">3DGS 학습에 쓸 다음 카메라 시점을 고를 때, 후보 전체 대신 매번 무작위로 뽑은 일부 후보만 Fisher information으로 채점해 계산 횟수를 줄임. Blender Setup 2에서 채점 횟수가 350회에서 200회로 줄고 PSNR은 25.25에서 25.31로 비슷하게 유지됨.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2609.30393" target="_blank">
-                        <img src="../../figures/2026-09-28/2609.30393.webp"
-                             alt="LiTe-GS: Oracle-Efficient Next Best View Selection for 3D Gaussian Splatting 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>Blender의 Materials 장면(받침 위의 여러 금속 구)을 적은 시점으로 학습한 3DGS가 렌더링한 이미지임. 뒤쪽 구는 비교적 선명하지만 앞쪽 구들은 형태가 번지고 겹쳐 보여 관측이 부족한 영역의 재구성 오류가 드러남.</figcaption>
-                </figure>
                 
 
                 
@@ -1900,14 +1790,6 @@
                 <div class="tldr">VLA의 고정된 vision encoder embedding 공간에서 world model을 학습하고, 그 안에서 VLA를 RL로 다듬자는 구상을 제안한 concept paper임. 구현과 실험은 아직 없어 성능 수치가 하나도 없음.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2609.31313" target="_blank">
-                        <img src="../../figures/2026-09-28/2609.31313.webp"
-                             alt="Towards VLA-Dreamer: Refining VLA Behavior Using World Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 개념도임. 이미지가 VLM 안의 vision encoder를 거쳐 embedding이 되고, task prompt와 함께 LLM에 들어가 action chunk를 내는 VLA 구성을 보여 줌.</figcaption>
-                </figure>
                 
 
                 

@@ -477,6 +477,8 @@
                 
                 <select class="date-dropdown" onchange="if(this.value) location.href='../../daily/' + this.value + '/';">
                     
+                    <option value="2026-11-30" >2026-11-30</option>
+                    
                     <option value="2026-11-26" >2026-11-26</option>
                     
                     <option value="2026-11-25" >2026-11-25</option>
@@ -711,14 +713,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2609.39971" target="_blank">
-                        <img src="../../figures/2026-10-01/2609.39971.webp"
-                             alt="When Instructions Retrieve Trajectories: Diagnosing and Mitigating Generalization Failures in VLA Models 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
-                
 
                 
 
@@ -797,14 +791,6 @@
                 <div class="tldr">BIND는 3D action 후보를 camera geometry로 2D image feature에 투영해 결합하는 action head를 제안해, global feature pooling 기반 정책보다 data efficiency와 out-of-distribution robustness를 크게 높임. 실로봇에서 단 5개 demo로 near-perfect 성공을 달성하고, camera viewpoint·object position이 크게 바뀌어도 global-regression baseline이 완전히 실패하는 조건에서 성능을 유지함.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2609.38443" target="_blank">
-                        <img src="../../figures/2026-10-01/2609.38443.webp"
-                             alt="BIND: Binding 3D Robot Actions to 2D Image Features 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
                 
 
                 
@@ -885,14 +871,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2609.38890" target="_blank">
-                        <img src="../../figures/2026-10-01/2609.38890.webp"
-                             alt="PRICE the Action Chunks: Physical Relational Credit Assignment for Embodied Reinforcement Learning 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
-                
 
                 
 
@@ -971,14 +949,6 @@
                 <div class="tldr">EvolvingNav는 과거 관측 이후에도 계속 변화하는 환경에서 target 위치를 추론하기 위해 persistence-relocation belief와 event-driven predict-observe-replan filter를 결합한 navigation agent를 제안함. 54개 scene·803,680개 task로 구성된 새 벤치마크 EvoWorld-Bench와 실로봇 LYNX M20 실험에서 기존 structured memory·predictive baseline 대비 탐색 성공률과 효율을 크게 올림.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2609.39166" target="_blank">
-                        <img src="../../figures/2026-10-01/2609.39166.webp"
-                             alt="Beyond the Remembered World: Predictive 4D Belief for Persistent Navigation in Evolving Worlds 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
                 
 
                 
@@ -1060,14 +1030,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2609.39973" target="_blank">
-                        <img src="../../figures/2026-10-01/2609.39973.webp"
-                             alt="EWAM: Emergent Depth-Wise Specialization in a Unified Embodied Model -- From Semantic Understanding through Visual Foresight to Action 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
-                
 
                 
 
@@ -1146,14 +1108,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2609.39665" target="_blank">
-                        <img src="../../figures/2026-10-01/2609.39665.webp"
-                             alt="ChronoGraph: Functional 4D Scene Graphs with Vision-Language Models for Interaction Understanding and Grounded Planning 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
-                
 
                 
 
@@ -1231,14 +1185,6 @@
                 <div class="tldr">latent world model이 planning에 쓸모 있는 범위가 학습된 rollout 길이 근처로 매우 짧다는 것을 다섯 개 frozen encoder와 Meta-World sim, BridgeData V2 offline 분석으로 체계적으로 입증함. rollout을 target까지 늘리면 범위가 확장되고, world model을 VLA policy와 결합하면 성공률을 65%에서 77%로 올릴 수 있음을 보임.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2609.39235" target="_blank">
-                        <img src="../../figures/2026-10-01/2609.39235.webp"
-                             alt="The Planning Limits of Latent World Models 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
                 
 
                 
@@ -1319,14 +1265,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2609.39685" target="_blank">
-                        <img src="../../figures/2026-10-01/2609.39685.webp"
-                             alt="RoboCoach: World Models as Active Coaches for Compositional Robot Skills 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
-                
 
                 
 
@@ -1404,14 +1342,6 @@
                 <div class="tldr">같은 task 안에서도 목표 위치·변위 같은 세부 언어 사양이 학습 때 못 본 값이면 3D policy가 구분 못하는 문제를 unseen specification generalization으로 정의하고, instruction token과 behavior segment를 양방향으로 대응시키는 fine-grained alignment로 해결함. Meta-World·ManiSkill에서 global alignment 대비 13.5~14.2%p, real robot에서는 47.5%에서 65.0%로 성공률을 높임.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2609.39599" target="_blank">
-                        <img src="../../figures/2026-10-01/2609.39599.webp"
-                             alt="Text-to-3D Policy: Fine-Grained Language-Behavior Alignment for Unseen Specification Generalization 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
                 
 
                 
@@ -1492,14 +1422,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2609.38616" target="_blank">
-                        <img src="../../figures/2026-10-01/2609.38616.webp"
-                             alt="Correcting WHERE, Preserving HOW: Compositional Generalization for Vision-Language-Action Models via Referential Guidance 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
-                
 
                 
 
@@ -1577,14 +1499,6 @@
                 <div class="tldr">비디오에서 질문에 필요한 만큼만 executable world를 구성하고, 그 world에 질의·시뮬레이션·개입을 가해 증거를 얻는 agentic 구조인 Asking the World(ATW)를 제안함. Warp 기반 멀티피직스 엔진 PolyWorld와 CEM system identification을 결합해 CLEVRER·ContPhy·real-world 3개 시나리오에서 기존 VLM과 training-free baseline을 큰 폭으로 앞섬.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2609.39135" target="_blank">
-                        <img src="../../figures/2026-10-01/2609.39135.webp"
-                             alt="Asking the World: Generalist Physical Reasoning through Agentic World Modeling and Probing 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
                 
 
                 
@@ -1665,14 +1579,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2609.39601" target="_blank">
-                        <img src="../../figures/2026-10-01/2609.39601.webp"
-                             alt="GroundingPI: A Grounding Foundation Model towards Physical Intelligence with Visual Primitives 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
-                
 
                 
 
@@ -1752,14 +1658,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2609.39038" target="_blank">
-                        <img src="../../figures/2026-10-01/2609.39038.webp"
-                             alt="Looking Back to Move Forward: Temporal Verification for Generative Robot Policies 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
-                
 
                 
 
@@ -1838,14 +1736,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2609.38418" target="_blank">
-                        <img src="../../figures/2026-10-01/2609.38418.webp"
-                             alt="PneuTac: Tactile Manipulation with Soft Pneumatic Robots via Unified MPM-Gaussian Splatting Simulation 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
-                
 
                 
 
@@ -1923,14 +1813,6 @@
                 <div class="tldr">손마다 다른 손가락 부위를 grasping 역할 기준으로 공통 기능 부위(wrist·metacarpal·proximal·middle·distal·tip)에 매핑하고 canonical local frame으로 정렬한 뒤, 그 위에서 diffusion model로 grasp를 생성하는 FunCo-Grasp를 제안함. 추가 데이터나 fine-tuning 없이 미지의 손 4종에서 시뮬레이션 평균 74.02%, 실로봇 미지의 손 2종에서 76.00% 성공률을 보임.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2609.39006" target="_blank">
-                        <img src="../../figures/2026-10-01/2609.39006.webp"
-                             alt="Function beyond Form: Functional Correspondence for Cross-Embodiment Dexterous Grasp Generation 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
                 
 
                 
