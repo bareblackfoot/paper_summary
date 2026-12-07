@@ -477,6 +477,8 @@
                 
                 <select class="date-dropdown" onchange="if(this.value) location.href='../../daily/' + this.value + '/';">
                     
+                    <option value="2026-12-07" >2026-12-07</option>
+                    
                     <option value="2026-12-04" >2026-12-04</option>
                     
                     <option value="2026-12-03" >2026-12-03</option>
@@ -723,14 +725,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.05765" target="_blank">
-                        <img src="../../figures/2026-10-06/2610.05765.webp"
-                             alt="Bilinear Flow Policy: Distributional Extrapolation for Goal-Conditioned Visuomotor Imitation 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
-                
 
                 
 
@@ -808,14 +802,6 @@
                 <div class="tldr">JEPA 기반 latent world model은 predictor가 deterministic이라 occlusion처럼 미래가 여러 개 가능한 상황에서 하나의 미래만 외워서 hallucinate하는 문제가 있음. EpicWorldModel은 predictor를 flow matching으로 stochastic하게 바꾸고 그 예측 분산을 CEM planning의 exploration 신호로 써서 partial observability 환경에서 LeWorldModel 대비 성공률을 올림(Visual PointMaze 기준 22%p, RoboCasa 기준 최대 45%p).</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.05996" target="_blank">
-                        <img src="../../figures/2026-10-06/2610.05996.webp"
-                             alt="EpicWorldModel: Exploration-driven Planning with Latent World Models 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
                 
 
                 
@@ -898,14 +884,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.04432" target="_blank">
-                        <img src="../../figures/2026-10-06/2610.04432.webp"
-                             alt="Video2World: Benchmarking Coding Agents for Interactive World Modeling from Embodied Videos 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
-                
 
                 
 
@@ -987,14 +965,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.06129" target="_blank">
-                        <img src="../../figures/2026-10-06/2610.06129.webp"
-                             alt="I-BFM: Reward-Conditioned Robust Humanoid Interaction via Unsupervised Reinforcement Learning 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
-                
 
                 
 
@@ -1073,14 +1043,6 @@
                 <div class="tldr">H-JEPA는 action-conditioned JEPA world model을 레벨마다 독립된 latent space로 쌓아서, 상위 레벨이 더 먼 미래를 자기 공간에서 예측하고 top-down으로 하위 레벨에 subgoal을 내려주는 계층적 planning 방법임. Visual AntMaze에서 flat JEPA 대비 성공률을 18%에서 73%로 올리면서 planner 연산량은 오히려 줄였고, DROID 실제 로봇 영상에서도 더 적은 연산으로 offline planning fidelity가 개선되는 경향을 보임(그래프 판독 기준).</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.06805" target="_blank">
-                        <img src="../../figures/2026-10-06/2610.06805.webp"
-                             alt="H-JEPA: End-to-End Learning of Hierarchical World Models for Visual Planning 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
                 
 
                 
@@ -1164,14 +1126,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.04009" target="_blank">
-                        <img src="../../figures/2026-10-06/2610.04009.webp"
-                             alt="SUAVE: Unified Video-Action Models via Masked Diffusion 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
-                
 
                 
 
@@ -1249,14 +1203,6 @@
                 <div class="tldr">frozen latent world model(LeWM, PLDM)의 planner가 목표가 여러 planning 단위(1 plan은 환경 25 step에 해당) 떨어져 있으면 latent distance만으로는 길을 못 찾는 문제를 지적함. 월드모델은 그대로 둔 채 같은 demonstration에서 두 state 사이의 실제 step 수를 세도록 작은 MLP(TEMPO)를 학습해 planner cost에 더해, TwoRoom 3-plan 세팅에서 성공률을 36%에서 99%로 올리는 등 계산 비용 약 1.2% 이하로 두 planner를 모두 개선함.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.04988" target="_blank">
-                        <img src="../../figures/2026-10-06/2610.04988.webp"
-                             alt="How Long, Not How Close: A Learned Temporal Metric for Planning in Latent World Models 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
                 
 
                 
@@ -1338,14 +1284,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.05878" target="_blank">
-                        <img src="../../figures/2026-10-06/2610.05878.webp"
-                             alt="OGAM: Connecting Systematic Testing to Runtime Assurance through Object-Grounded Attention Monitoring for VLA Policies 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
-                
 
                 
 
@@ -1425,14 +1363,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.04585" target="_blank">
-                        <img src="../../figures/2026-10-06/2610.04585.webp"
-                             alt="Frozen in a Frame: The Velocity Blind Spot in JEPA World Models 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
-                
 
                 
 
@@ -1511,14 +1441,6 @@
                 <div class="tldr">VLA 7개(π0, π0.5, π0-FAST, SmolVLA, VLA-JEPA, GR00T-N1.7, OpenVLA)의 activation을 linear probing과 RSA로 분석해서 mass·fragility 같은 physical property가 category·material 같은 non-physical property보다 훨씬 약하게 인코딩됨을 보임. LIBERO에서 물체 질량을 늘리고 language 또는 vision으로 신호를 줘도 대부분 VLA가 들기 동작을 바꾸지 않아서, 물체 속성에 대한 global understanding보다는 학습된 motion을 그대로 replay하는 쪽에 가깝다는 결론을 냄.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.06078" target="_blank">
-                        <img src="../../figures/2026-10-06/2610.06078.webp"
-                             alt="Do VLAs Understand and Adapt to the Objects They Handle, or Simply Replay Learned Behaviors? 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
                 
 
                 
@@ -1602,14 +1524,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.06235" target="_blank">
-                        <img src="../../figures/2026-10-06/2610.06235.webp"
-                             alt="Encoded but Not in Control: Revealing the Grounding Gap in Vision-Language Robot Policies 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
-                
 
                 
 
@@ -1687,14 +1601,6 @@
                 <div class="tldr">RACE는 action chunk를 늘릴 때 오차가 subskill transition 지점에서 급증한다는 관찰에서 출발해, auxiliary one-step denoising pass로 transition timing을 예측하고 이를 action expert의 adaptive RMSNorm에 조건화해 생성을 돕는 방법임. π0.5 위에 가벼운 post-training만 추가해 4배 긴 chunk에서도 fine-tuning 대비 success rate를 높임. 실로봇에서는 idle time이 짧은 chunk(Hexec=5) baseline 대비 약 5배 줄었고, 같은 chunk 길이의 fine-tuning과는 비슷한 수준임.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.05719" target="_blank">
-                        <img src="../../figures/2026-10-06/2610.05719.webp"
-                             alt="When to Switch: Reliable Action-Chunk Extension for Vision-Language-Action Models 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
                 
 
                 
@@ -1774,14 +1680,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.05550" target="_blank">
-                        <img src="../../figures/2026-10-06/2610.05550.webp"
-                             alt="When Low Prediction Error Misleads Planning: Diagnosing Representation, Dynamics, and Decision Failures in Latent World Models 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
-                
 
                 
 
@@ -1859,14 +1757,6 @@
                 <div class="tldr">ForeAct3D는 VLA policy의 공유 표현에서 depth·semantic mask·camera pose를 뽑는 learnable geometric query를 붙이고, future query만 policy가 실제로 낼 action chunk에 조건화해서 미래 예측을 실행될 행동에 묶음. 여기에 배경 정지·물체 rigidity·wrist pose kinematics로 구성한 physical-consistency closure를 학습 손실로만 추가함. robot pretraining 없이 LIBERO 98.3%, CALVIN 3.73, 실로봇 평균 성공률은 6.7%에서 37.8%로 올라감.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.04607" target="_blank">
-                        <img src="../../figures/2026-10-06/2610.04607.webp"
-                             alt="ForeAct3D: Policy-Grounded Future World Modeling for VLA Policies 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
                 
 
                 
@@ -1946,14 +1836,6 @@
                 <div class="tldr">quantization을 거친 VLA policy가 in-distribution 성능은 그대로 유지해도 환경 변화에는 급격히 취약해진다는 현상을 실증함. 이에 기반해 teacher-student action discrepancy가 큰 소수 state만 골라 distillation하는 PIVOT-Q를 제안함. LIBERO-Plus 7개 환경 변화에서 GR00T-N1.5+QuantVLA 기준 평균 성공률을 66.6%에서 81.3%까지 복원하면서, Full State Distillation이 쓰는 state 예산의 7.4%만 사용함.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.05745" target="_blank">
-                        <img src="../../figures/2026-10-06/2610.05745.webp"
-                             alt="Beyond In-Distribution Preservation: Recovering Generalization in Quantized VLAs via Vulnerability-Oriented Tuning 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
                 
 
                 
