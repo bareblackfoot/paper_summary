@@ -477,6 +477,8 @@
                 
                 <select class="date-dropdown" onchange="if(this.value) location.href='../../daily/' + this.value + '/';">
                     
+                    <option value="2026-12-08" >2026-12-08</option>
+                    
                     <option value="2026-12-07" >2026-12-07</option>
                     
                     <option value="2026-12-04" >2026-12-04</option>
@@ -726,14 +728,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.12007" target="_blank">
-                        <img src="../../figures/2026-10-09/2610.12007.webp"
-                             alt="REACT: Rolling Denoising and Dual Decoupling for Reactive Robot Control with VLA Models 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
-                
 
                 
 
@@ -811,14 +805,6 @@
                 <div class="tldr">과거 관찰을 무작위로 마스킹한 proxy policy는 신경망의 simplicity bias로 keyframe 기반 예측에 쏠림. 이 쏠림(예측 오차)을 reward로 써서 RL로 keyframe selector를 self-supervised로 학습하고, 이렇게 고른 keyframe(mnemonics)을 조건으로 쓰는 BC policy는 학습 horizon보다 수십~수만 배 긴 horizon에서도 성능 저하 없이 동작함.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.10857" target="_blank">
-                        <img src="../../figures/2026-10-09/2610.10857.webp"
-                             alt="Self-Supervised Keyframe Discovery for Horizon-Invariant Behavior Cloning 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
                 
 
                 
@@ -899,14 +885,6 @@
                 <div class="tldr">UNITAS는 로봇 그리퍼와 사람 손을 3D point trajectory로 표현하는 action flow와 그에 따른 scene flow를 하나의 metric 3D frame에서 공동 생성하는 world action model임. 1.7B 파라미터로 LIBERO 99.8% success rate와 RoboTwin action-conditioned scene prediction에서 PointWorld 대비 최대 49% 낮은 displacement error를 보임.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.12099" target="_blank">
-                        <img src="../../figures/2026-10-09/2610.12099.webp"
-                             alt="UNITAS: A 3D-Native World Action Model for Embodied Manipulation 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
                 
 
                 
@@ -989,14 +967,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.12386" target="_blank">
-                        <img src="../../figures/2026-10-09/2610.12386.webp"
-                             alt="ARC: A Reasoning Recipe for Robot Foundation Models 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
-                
 
                 
 
@@ -1077,14 +1047,6 @@
                 <div class="tldr">휴머노이드 generalist policy가 joint command 대신 body·hand motion latent를 예측하게 바꾸고, 이 latent space를 human motion encoder와 공유시켜 human 영상도 robot action target으로 그대로 label함. 그 결과 human 비중 93.2%짜리 140.6M frame 데이터로 학습한 policy가 실로봇에서 task-specific fine-tuning 없이 locomotion 100%, manipulation 88.6% 성공률을 보임.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.12435" target="_blank">
-                        <img src="../../figures/2026-10-09/2610.12435.webp"
-                             alt="VioLA: Learning Generalist Humanoid Control Policies from Human Data 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
                 
 
                 
@@ -1168,14 +1130,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.11956" target="_blank">
-                        <img src="../../figures/2026-10-09/2610.11956.webp"
-                             alt="Reliability-Aware Future Conditioning for Temporally Robust Robot Manipulation 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
-                
 
                 
 
@@ -1256,14 +1210,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.12468" target="_blank">
-                        <img src="../../figures/2026-10-09/2610.12468.webp"
-                             alt="DreamTrue: Action-Faithful Robot World Model with Counterfactual Post-Training 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
-                
 
                 
 
@@ -1342,14 +1288,6 @@
                 <div class="tldr">오프라인 GCRL에서 서로 다른 알고리즘으로 학습한 policy 여러 개를 고정한 채, 학습된 world model로 각 policy의 미래를 상상하고 하나의 공유 value function으로 평가해 매 구간마다 최고 점수 policy를 실행하는 test-time arbitration 방법 WMPA를 제안함. OGBench 18개 state-based 데이터셋(sim-only)에서 macro-average 성공률을 최고 단일 policy의 44%에서 58%로 올림.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.10932" target="_blank">
-                        <img src="../../figures/2026-10-09/2610.10932.webp"
-                             alt="World-Model Policy Arbiter for Goal-Conditioned Reinforcement Learning 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
                 
 
                 
@@ -1431,14 +1369,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.12285" target="_blank">
-                        <img src="../../figures/2026-10-09/2610.12285.webp"
-                             alt="PLaW-VLA: Predictive Latent World Modeling for Vision-Language-Action Policies 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
-                
 
                 
 
@@ -1517,14 +1447,6 @@
                 <div class="tldr">CAPABLE은 frozen VLA에 residual RL을 얹어 joint fault가 나도 과제를 계속 수행하게 만드는 프레임워크임. fault label이나 joint ID 없이 command-response history와 Jacobian으로 각 actuator의 남은 capability를 추론해, LIBERO에서 훈련 중 보지 못한 actuator의 success를 24.8%에서 59.3%로 끌어올림.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.11971" target="_blank">
-                        <img src="../../figures/2026-10-09/2610.11971.webp"
-                             alt="CAPABLE: Capability-Aware Policy Adaptation via Behavioral Latent Encoding 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
                 
 
                 
@@ -1607,14 +1529,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.10810" target="_blank">
-                        <img src="../../figures/2026-10-09/2610.10810.webp"
-                             alt="Diagnosing and Recovering from Observation-Space Shift at Long-Horizon Skill Seams 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
-                
 
                 
 
@@ -1695,14 +1609,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.12451" target="_blank">
-                        <img src="../../figures/2026-10-09/2610.12451.webp"
-                             alt="VersaCamVLA: Camera-Configurable VLA Policies for Robotic Manipulation 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
-                
 
                 
 
@@ -1782,14 +1688,6 @@
                 <div class="tldr">SpatialHarness는 frozen GPT-6 Astra 정책을 재학습하지 않고, 실행 중 실세계와 동기화되는 시뮬레이션 트윈에서 작업에 중요한 공간관계를 드러내는 보조 가상 뷰를 렌더링해 정책에 추가로 공급하는 test-time harness임. 추가 물리 카메라 없이 4개 실로봇 미세조작 task에서 평균 성공률을 18.33%에서 83.33%로 끌어올림.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.12457" target="_blank">
-                        <img src="../../figures/2026-10-09/2610.12457.webp"
-                             alt="SpatialHarness: Test-Time Spatial Scaffolding for Fine Robotic Manipulation 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
                 
 
                 
@@ -1873,14 +1771,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.12026" target="_blank">
-                        <img src="../../figures/2026-10-09/2610.12026.webp"
-                             alt="Humanoid World Action Model With Joint State--Action Generation 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
-                
 
                 
 
@@ -1960,14 +1850,6 @@
                 <div class="tldr">RFL은 질문에 답하려면 숨겨진 시각 정보를 드러낼 카메라 모션을 골라야 하는 Embodied 3D Visual Search 문제를 다룸. 학습 때만 3D Gaussian Splatting(3DGS)으로 미래 뷰를 렌더링해 VLM의 답변 가능성(answerability)을 action value로 만들고 이를 distill해서, 배포 시엔 렌더링 없이 후보 모션을 평가하게 해 E3VS-Bench에서 동일 VLM 직접 제어 대비 judge score를 2.14에서 3.05(+43%)로 높임.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.11039" target="_blank">
-                        <img src="../../figures/2026-10-09/2610.11039.webp"
-                             alt="Rendering-Free Lookahead for Question-Guided Active Vision 대표 그림" loading="lazy">
-                    </a>
-                    
-                </figure>
                 
 
                 
