@@ -477,6 +477,8 @@
                 
                 <select class="date-dropdown" onchange="if(this.value) location.href='../../daily/' + this.value + '/';">
                     
+                    <option value="2026-12-14" >2026-12-14</option>
+                    
                     <option value="2026-12-11" >2026-12-11</option>
                     
                     <option value="2026-12-10" >2026-12-10</option>
@@ -732,14 +734,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.17540" target="_blank">
-                        <img src="../../figures/2026-10-14/2610.17540.webp"
-                             alt="TacitVLA: Reasoning Vision-Language-Action Models Without Reasoning Latency 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>왼쪽은 측정 결과가 아니라 방법 구조를 그린 그림으로, Explicit Reasoning은 action expert가 reasoning text를 보고 TacitVLA는 이를 가리며 생성된 text는 다음 ledger로 들어감을 보여 줌. 오른쪽 산점도는 RoboMME Counting과 LIBERO-Plus에서 TacitVLA가 reasoning 없는 모델과 비슷한 지연에서 Explicit Reasoning 수준의 성공률을 냄을 보여 줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -814,14 +808,6 @@
                 <div class="tldr">카메라를 따라 장면을 만들어 내는 video world model이 예전에 본 장면을 잊는 문제를, 지나간 관측을 카메라 자세로 색인한 작은 가중치 memory에 test-time training으로 써 넣어 줄임. 다시 찾은 시점의 PSNR이 가장 강한 baseline의 13.52dB에서 18.31dB로 오르면서 B200 GPU 한 장에서 20.6 FPS로 실시간 생성함.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.17434" target="_blank">
-                        <img src="../../figures/2026-10-14/2610.17434.webp"
-                             alt="World-T3: Test-Time Training as Persistent Memory for Real-Time Video World Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>같은 거실 장면에서 카메라가 처음 시점, 탐색, 역방향 이동을 거쳐 처음 시점으로 돌아오는 과정을 World-T3(위)와 SANA-WM(아래)로 비교한 정성 그림임. World-T3는 돌아온 시점에서 처음과 같은 가구 배치를 보이고, SANA-WM은 장면이 바뀌어 있음.</figcaption>
-                </figure>
                 
 
                 
@@ -904,14 +890,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.18650" target="_blank">
-                        <img src="../../figures/2026-10-14/2610.18650.webp"
-                             alt="ForkCast: Predictive Recovery for Vision-Language-Action Policies via Counterfactual Futures 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>컵을 매트에 놓는 과제에서 기둥이 컵을 가린 상황을 그린 개념도임. 측정 결과가 아니라 방법 구조를 그린 그림으로, 첫 결정에서는 REOBSERVE의 진행도 막대가 가장 길어 카메라를 옮기고, 다음 결정에서는 COMMIT이 선택되어 policy가 다시 실행하는 흐름을 보여 줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -988,14 +966,6 @@
                 <div class="tldr">학습된 world model 안에서만 VLA를 RL로 fine-tuning하는 WoVR를 multi-view 관측, 관절 명령, 여러 단계로 된 긴 과제로 넓힘. 실제 로봇의 4단계 휴대폰 포장 과제 성공률이 30%에서 75%로 오름.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.17922" target="_blank">
-                        <img src="../../figures/2026-10-14/2610.17922.webp"
-                             alt="WoVR+: World Model as Reliable Simulator for Versatile VLA Policy Optimization with RL 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>위쪽은 world model 안에서는 성공하지만 실제로는 실패하는 hallucination 예시와 WoVR에서 WoVR+(3 카메라, 관절 명령, 긴 과제)로 넓힌 범위를 그림. 오른쪽은 RoboTwin 영상 품질 레이더 차트와 성공률 막대, 실로봇 6개 과제와 휴대폰 포장 성공률 막대(30%, 50%, 55%, 75%)임.</figcaption>
-                </figure>
                 
 
                 
@@ -1077,14 +1047,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.18447" target="_blank">
-                        <img src="../../figures/2026-10-14/2610.18447.webp"
-                             alt="Thinker-WM: A Unified World Model with Shared Multimodal Representations for Embodied Intelligence 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 개요도임. 왼쪽은 egocentric 2만 시간, 로봇 1만 시간, 시뮬레이션 1천 시간 학습 데이터이고, 가운데는 encoder·UDT·decoder 구조임. 오른쪽은 0초에서 9.6초까지 함께 생성된 영상·depth·action 곡선 예시이고, 아래에 6개 function mode 이름이 있음.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1160,14 +1122,6 @@
                 <div class="tldr">로봇 policy가 내놓은 action chunk를 실행하기 전에 그 결과의 실패 위험을 미리 예측하는 runtime 실패 감시기 ReAP를 제안함. 현재 장면을 보는 detector와 함께 써서 OpenVLA/LIBERO-10에서 조기 감지 점수 bTWA를 가장 강한 baseline의 0.622에서 0.701로 올림.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.16309" target="_blank">
-                        <img src="../../figures/2026-10-14/2610.16309.webp"
-                             alt="ReAP: From Visual Failure Recognition to Action-Conditioned Risk Prediction for Runtime Failure Monitoring 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>왼쪽부터 현재 관측만 보는 vision-based monitor, policy 신호를 보는 policy-based monitor, ReAP를 그린 개념도로, 측정 결과가 아니라 방법 구조를 그린 그림임. ReAP는 관측을 받는 Detector와, 관측 표현과 policy의 action a_t를 함께 받는 Predictor가 각각 위험 곡선을 내는 구조로 그려져 있음.</figcaption>
-                </figure>
                 
 
                 
@@ -1245,14 +1199,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.14885" target="_blank">
-                        <img src="../../figures/2026-10-14/2610.14885.webp"
-                             alt="Verify, Act, Distill: Turning Test-Time Compute into Test-Time Adaptation for Vision-Language-Action Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. VLA가 만든 N개 후보 chunk를 verifier가 점수 매기고(Verify) 가중 평균해 실행하며(Act), 관측과 가중 평균 chunk 쌍을 성공 여부로 걸러 LoRA 갱신에 다시 쓰는(Distill) 흐름을 보여 줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1327,14 +1273,6 @@
                 <div class="tldr">로봇 policy를 실로봇 대신 world model 안에서 평가할 때, 멀티뷰 영상과 로봇 상태를 함께 예측해 policy에 되돌려 주고 실패 장면을 학습에 넣음. policy 3개와 과제 4개에서 생성 성공률과 실제 성공률의 Pearson 상관이 0.95로, Ctrl-World의 0.33보다 높음.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.15294" target="_blank">
-                        <img src="../../figures/2026-10-14/2610.15294.webp"
-                             alt="ProWorld: Multi-View World Model with Proprioceptive Feedback for Closed-Loop Policy Evaluation 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>가운데는 ProWorld가 멀티뷰 관측과 로봇 상태를 policy에 돌려주고 policy가 action을 내는 closed-loop 평가 구조를 그린 개념도임. 왼쪽은 생성된 세 카메라 view 예시임. 오른쪽 레이더 차트는 TriWorldBench와 WorldArena(단일 view 궤적 1,000개로 action-conditioned 영상 예측을 재는 benchmark) 세부 점수를 Ctrl-World, DreamDojo와 비교함.</figcaption>
-                </figure>
                 
 
                 
@@ -1413,14 +1351,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.16443" target="_blank">
-                        <img src="../../figures/2026-10-14/2610.16443.webp"
-                             alt="RAP-WAM: Learning World-Action Models through Predictive Rehearsal and Action Perturbations 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 왼쪽은 query, 방향성 attention, CAP head를 갖춘 world action model이고, 가운데는 predictive rehearsal, action-response probe, 공간·시간 가중치 계산임. 오른쪽은 agent가 추가 학습과 평가를 반복해 과제별 policy를 고르는 과정임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1496,14 +1426,6 @@
                 <div class="tldr">VLA가 처음 보는 과제와 여러 섭동이 겹친 조건에서 성능을 얼마나 유지하는지 능력별로 나눠 재는 시뮬레이션 진단 benchmark를 만듦. 12개 VLA의 평균 zero-shot 성공률은 22.3%였고, LIBERO 성공률 99.1%로 보고된 SimpleVLA-RL은 8.0%에 그침.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.16567" target="_blank">
-                        <img src="../../figures/2026-10-14/2610.16567.webp"
-                             alt="VLA-GAUGE: Systematically Evaluating Generalization and Robustness in Vision-Language-Action Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 benchmark 설계의 어려움을 그린 개념도임. 왼쪽 표는 지시문, 물체, 목표 위치, 배치 중 하나만 바꿔도 인식, grounding, 추론, 실행 능력이 함께 바뀌는 경우를 보임. 오른쪽은 조명, 흐림, 카메라, gripper 미끄러짐 같은 섭동 종류와 조합 수가 크게 늘어나는 문제를 보임.</figcaption>
-                </figure>
                 
 
                 
@@ -1581,14 +1503,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.16558" target="_blank">
-                        <img src="../../figures/2026-10-14/2610.16558.webp"
-                             alt="G$^2$WAM: World Action Models for Efficient and Geometry Grounded Image-Goal Navigation 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 세 방식의 구조를 비교한 개념도임. 왼쪽부터 미래 관측을 예측한 뒤 planner가 경로를 고르는 world model, 관측과 행동을 함께 예측하는 world action model을 그림. 맨 오른쪽은 pose 추정으로 얻은 공간 context를 더해 latent 미래와 행동 궤적을 내는 G2WAM임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1664,14 +1578,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.14583" target="_blank">
-                        <img src="../../figures/2026-10-14/2610.14583.webp"
-                             alt="Remembering What Matters for Long-Horizon Robotic World Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과를 모은 개요 그림임. (a)는 rollout이 길어질 때 최근 상태에 가는 attention 곡선으로, Full Context는 줄고 ReCAP은 유지됨. (b)는 BridgeV2 200쌍의 PSNR·LPIPS·nDTW, (c)는 VLM 심사자 3개의 기준별 점수 차, (d)는 KV cache와 GPU 메모리 감소율임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1745,14 +1651,6 @@
                 <div class="tldr">범용 multimodal 모델이 로봇을 직접 조종하다 실패하면, 뒤 단계의 실패를 앞 단계의 결정으로 거슬러 올라가 고치고 검증된 수정만 skill로 모으게 함. 추론 노력을 낮춘 GPT-6 Astra-low의 플러그 꽂기 성공률이 0%에서 80%로 오름.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.15814" target="_blank">
-                        <img src="../../figures/2026-10-14/2610.15814.webp"
-                             alt="ReTrace: Cross-Stage Failure Attribution for Self-Improving Robotic Manipulation 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 문제 정의를 보여 주는 사례 그림임. 위는 플러그를 잡기, 들기, 돌리기까지 성공하고 꽂기에서 충돌하는 사진이고, 아래는 꽂기의 충돌 원인을 앞 단계의 잘못된 수직 그립 자세로 거슬러 지목하는 구조를 그림.</figcaption>
-                </figure>
                 
 
                 
@@ -1831,14 +1729,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.15625" target="_blank">
-                        <img src="../../figures/2026-10-14/2610.15625.webp"
-                             alt="1Step-WAM: Your World Action Model but Faster using 1-Step Action Generation 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 왼쪽 위는 첫 velocity에 보정값을 더해 teacher 끝점에 맞추는 calibration head임. 오른쪽 위는 action을 DCT로 바꿔 고주파 성분을 자르는 과정이고, 아래는 영상 block과 action block을 층 단위로 겹쳐 실행하는 스케줄을 보여 줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1914,14 +1804,6 @@
                 <div class="tldr">World Action Model 추론을 attention, diffusion step, 연속 query의 세 곳에서 학습 없이 줄이는 MARS를 제안함. LIBERO에서 Cosmos Policy의 추론 지연을 1.40초에서 0.35초로 4.00배 줄이면서 성공률은 98.05%에서 97.42%로 비슷하게 유지함.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.17141" target="_blank">
-                        <img src="../../figures/2026-10-14/2610.17141.webp"
-                             alt="MARS: Systematic Multi-Level Acceleration for World Action Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>왼쪽은 언어 지시와 관측 영상을 encoder로 token화하고 Joint Diffusion Transformer가 미래 token과 action token을 함께 denoising하는 WAM 구조도임. 오른쪽은 LIBERO-PRO에서 평균 지연 대비 성공률을 그린 산점도로, MARS 설정점들이 Cosmos Policy·DiCache·C3ache·X-Cache보다 왼쪽(더 빠른 쪽)에 비슷하거나 높은 성공률로 놓임.</figcaption>
-                </figure>
                 
 
                 
