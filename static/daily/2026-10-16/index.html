@@ -477,6 +477,8 @@
                 
                 <select class="date-dropdown" onchange="if(this.value) location.href='../../daily/' + this.value + '/';">
                     
+                    <option value="2026-12-16" >2026-12-16</option>
+                    
                     <option value="2026-12-14" >2026-12-14</option>
                     
                     <option value="2026-12-11" >2026-12-11</option>
@@ -736,14 +738,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.22363" target="_blank">
-                        <img src="../../figures/2026-10-16/2610.22363.webp"
-                             alt="Perceive, Predict, and Plan: a Unified World Action Model for Egocentric Dexterous Manipulation 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>논문의 방법 구조를 그린 개념도임(측정 결과 그림이 아님). 왼쪽 Perceive는 EgoDex·ARCTIC·HOT3D·EgoLive 네 데이터셋 영상에서 3D 손·카메라 동작을 복원하는 과정을 보여줌. 가운데는 P3-WAM이 visual subgoal과 초기 이미지, 지시문을 받아 샌드위치 만들기(치즈→상추→토마토→빵) 영상과 행동 궤적을 생성하는 Plan 과정을 보여줌. 같은 가운데 그림에 unified training이 plan-only보다 VLM 점수 5개 축 모두에서 높다는 레이더 차트도 있음. 오른쪽 Predict는 이미지·지시문·손·카메라 동작으로 미래 영상을 생성하는 과정을 보여줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -820,14 +814,6 @@
                 <div class="tldr">로봇 world model에 학습 가능한 environment latent를 붙이고, 이 latent만 test-time 상호작용 한두 번으로 최적화해 마찰·질량처럼 눈에 보이지 않는 환경 요인에 적응시킴. 시뮬레이션 7개 설정과 실로봇 4개 과제를 합쳐 action success를 33.7%에서 73.0%로 올림.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.22364" target="_blank">
-                        <img src="../../figures/2026-10-16/2610.22364.webp"
-                             alt="T2-z: Test-Time Optimization of Environment Latents for Robotic World Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조와 핵심 결과를 함께 보여주는 그림임. (a)는 같은 관측·행동에서 환경 latent만 다르게 최적화하면 공이 굴러가는 거리 예측이 환경(질량)마다 달라지는 과정을 도식으로 보여주고, (b)는 학습된 latent를 PCA로 투영한 산점도로 질량·마찰 값에 따라 2차원 구조가 나타남을 보여줌. (c)는 마찰 저항·변형성·질량 분포·잠금 스프링 강성을 바꾼 실로봇 과제 4개 사진이고, (d)는 배경이 다른 5개 장면에서도 마찰 값 기준 구조가 latent PCA에서 일관되게 나타남을 보여줌.</figcaption>
-                </figure>
                 
 
                 
@@ -906,14 +892,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.21095" target="_blank">
-                        <img src="../../figures/2026-10-16/2610.21095.webp"
-                             alt="Can World and Action Modeling Benefit Each Other under Unified Causal Training? 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 OneWM의 구조를 그린 그림임. 위쪽은 frame을 VAE로 인코딩해 clean prefix는 그대로 두고 미래 frame만 noise를 섞어 Video DiT가 처리하고 action chunk는 embedding 후 Action DiT가 처리하는 것을 보여줌. 두 DiT는 causal mask를 쓴 joint attention으로 연결되고 각자 따로 text 조건을 받음. 아래쪽은 action을 All Clean·Prefix Clean·All Noisy 세 방식으로 구성하는 것을 주황색(clean)과 파란 점선(noisy)으로 구분해 보여줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -989,14 +967,6 @@
                 <div class="tldr">VLM에 3D 장면 전체를 한 번에 주지 않고, 한 시점의 이미지만 주고 스스로 이동하며 답에 필요한 장면을 찾게 학습시킴. 6개 3D 벤치마크 평균 정확도가 base Qwen 모델보다 22.0퍼센트포인트 오르고 Gemini 3.6 Flash도 앞섬.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.21783" target="_blank">
-                        <img src="../../figures/2026-10-16/2610.21783.webp"
-                             alt="Learning to Think and Explore in 3D World 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>방법 구조를 그린 그림임(측정 결과 아님). 기존 3D VLM 세 유형(point cloud/mesh 입력, video+depth+pose 입력, video 입력)과 달리 Act3D는 VLM이 action과 observation을 주고받으며 장면 M과 직접 상호작용한다는 것을 보여줌. 아래쪽에는 "복도 끝에 뭐가 있는지" 묻는 질문에 대해 여섯 번의 턴 동안 회전·이동을 반복하며 추론 문장과 렌더링된 뷰가 같이 바뀌다가 마지막에 "문"이라고 답하는 실제 rollout 예시를 보여줌.</figcaption>
-                </figure>
                 
 
                 
@@ -1075,14 +1045,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.20990" target="_blank">
-                        <img src="../../figures/2026-10-16/2610.20990.webp"
-                             alt="DeSpatial: The devil of Agentic Spatial Reasoning Lies in 3D Itself 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>"How many chairs are in this room?" 질문에 대해 VLM이 perception toolbox(joint seg-depth co-refinement, gravity estimation, instance fusion)를 호출함. 여러 프레임의 의자 mask·point cloud를 하나의 unified 3D scene(JSON 형태 instance 정보 포함)으로 합치는 과정을 보여줌. 이어서 count tool 등 reasoning tool을 호출해 "12개"라는 답을 내는 전체 파이프라인을 그린 개념도임. 측정 결과가 아니라 방법 구조를 그린 그림임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1160,14 +1122,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.20904" target="_blank">
-                        <img src="../../figures/2026-10-16/2610.20904.webp"
-                             alt="EgoJEPA: Beyond Retargeting for Dexterous Manipulation from Egocentric Videos 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>EgoJEPA와 retargeting pipeline의 학습 단계별 소요 시간을 비교한 그림임. (a)는 EgoJEPA가 Stage1~2 사람 사전학습(합계 128시간)을 embodiment에 상관없이 재사용함을 보여줌. Stage3(45.5시간)만 추가하면 되는 반면, retargeting은 Stage1 human-robot calibration(52.1시간)부터 매번 반복함. (b)는 다섯 과제에 걸친 누적 wall-clock 시간에서 EgoJEPA가 retargeting보다 계속 낮게 유지됨을 실측 그래프로 보여줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1243,14 +1197,6 @@
                 <div class="tldr">VAF-WM이라는 vision-action-force world model을 이용해 접촉이 많은 manipulation에서 이상(anomaly)이 실제로 나타나기 전에 미리 예측하는 MAIA를 제안함. 실로봇 18개 과제에서 anomaly-aware action selection으로 성공률을 52.6%에서 61.5%로 올림.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.21686" target="_blank">
-                        <img src="../../figures/2026-10-16/2610.21686.webp"
-                             alt="MAIA: Anticipating Interaction Anomalies in Contact-Rich Manipulation via Multimodal World Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>CRIA(이 논문이 모은 접촉 anomaly 데이터셋)의 구성을 보여주는 그림임(측정 결과 그래프가 아니라 데이터셋 구조를 정리한 그림). Insert·Wipe·Press·Path·Articulated 5개 category를 원형으로 배치함. category별 force 반응 곡선과 대표 anomaly 유형(misalignment, missed contact, trajectory deviation 등)을 함께 보여줌. 오른쪽에는 Franka FR3 팔, RealSense 카메라, ATI F/T 센서, leader-follower teleoperation으로 구성된 데이터 수집 하드웨어를 보여줌.</figcaption>
-                </figure>
                 
 
                 
@@ -1328,14 +1274,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.22184" target="_blank">
-                        <img src="../../figures/2026-10-16/2610.22184.webp"
-                             alt="Whole-Body Dexterity 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>그림은 측정 결과가 아니라 방법 파이프라인을 그린 개념도임. voxel화된 whole-body grasp dataset(양팔·왼팔·오른팔 grasp 예시)에서 출발함. 구형 물체로 사전학습한 WBD-EX expert가 goal grasp로 접촉을 바꾸며 물체를 옮기는 any-to-any repositioning 과정과 질량·마찰·force perturbation 같은 domain randomization을 보여줌. 이어 원통·각기둥·구형 등 물체별 post-training expert들의 궤적을 distill한 general dexterity controller가 거친 동작 명령을 입력받아 시뮬레이션과 실로봇에 배포되는 흐름을 순서대로 그림.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1411,14 +1349,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.20840" target="_blank">
-                        <img src="../../figures/2026-10-16/2610.20840.webp"
-                             alt="A Phenomenology of Neural Geometry in Vision-Language-Action Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>Figure 1의 네 패널로, MolmoBot activation을 저차원에 투영한 그림임. Gripper 패널은 natural rollout의 open/closed cloud와 steering vector 화살표를 보여주고, Wrist Orientation 패널은 346도 sweep이 그리는 open arc를 보여줌. Target Object Position 패널은 teleport된 위치를 색으로 표시한 3D 궤적을 보여주고, Distance to Target Object 패널은 활성화를 meter ruler·centimeter ruler 두 축에 투영한 L자 분포를 보여줌. 측정 성능 그래프가 아니라 activation을 차원 축소해 그린 geometry 시각화임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1493,14 +1423,6 @@
                 <div class="tldr">VLA 모델에서 vision-language backbone이 perception·instruction 정보를 action expert에 넘기는 경로를 activation patching으로 추적함. 그 결과 이 정보가 전체 layer 중 1~3개짜리 좁은 band(action-conditioning interface)에 집중됨을 확인함. 이 band만 남긴 MolmoBot은 3,000회 평가에서 전체 36개 layer를 쓰는 원본과 성공률 차이 없이(46.7% 대 46.9%) action chunk당 FLOPs를 33% 줄임.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.20750" target="_blank">
-                        <img src="../../figures/2026-10-16/2610.20750.webp"
-                             alt="Causal Analysis of Robot Foundation Models Enables Efficiency Gains 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>왼쪽은 activation patching 방법을 그린 개념도로, '바나나 집어' episode의 activation 일부를 '사과 집어' episode에 주입해 action expert가 받는 입력과 로봇 팔의 reach 방향이 바뀌는 과정을 보여줌. 오른쪽은 layer별 visual·semantic·geometric·action handover 정보의 영향력 곡선과 MolmoBot 원본 대비 interface만 남긴 버전의 연산량·성공률 비교 막대그래프를 보여줌. 왼쪽은 측정 결과가 아니라 방법 구조를 그린 개념도임.</figcaption>
-                </figure>
                 
 
                 
@@ -1578,14 +1500,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.21251" target="_blank">
-                        <img src="../../figures/2026-10-16/2610.21251.webp"
-                             alt="Do VLAs Really Follow Instructions? Diagnosing How-Level Instruction Following in Vision-Language-Action Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>Figure 1로, (a)는 실패한 당근 집기 에피소드를 retry(20.9%)·correction(10.2%)·inverted correction(8.2%)로 다시 실행하는 offline correction 절차와 결과를 보여줌. (b)는 online intervention에서 지시 없음(66.8%)·corrector(65.5%)·unified(52.2%) 성공률을 보여줌. (c)는 왼쪽에 원래 instruction, 오른쪽에 segment별로 동작을 설명하는 enriched instruction의 예시를 보여줌. 이 수치는 전체 평균인 Table 1·3의 pooled 수치와는 다른, 그림 설명용 예시 수치임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1661,14 +1575,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.20767" target="_blank">
-                        <img src="../../figures/2026-10-16/2610.20767.webp"
-                             alt="Multi-Dimensional Featurizers Yield Fine-Grained Steering and Data Shaping in Robot Foundation Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법이 찾아낸 feature 구조를 보여주는 그림임. 위에서부터 end-effector 위치(싱크대 앞 로봇팔), 과일·채소 같은 물체 semantic(파인애플·바나나, 복숭아 집기 지시문), proprioceptive state를 나타내는 BSF feature를 각각 3D point cloud로 그림. 각 point cloud에는 PCA 좌표, 실제 값(ee_y, 물체 종류, state value 0~255), 여러 SAE feature가 하나의 BSF block을 쪼개 덮는 모습(SAE tiling)을 함께 표시함.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1743,14 +1649,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.21985" target="_blank">
-                        <img src="../../figures/2026-10-16/2610.21985.webp"
-                             alt="VeriVLA: Adaptive Test-Time Verification for Flow-Based VLAs with Latent World Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과를 보여주는 그림임. (a)는 LIBERO 환경에서 moka pot을 다루는 로봇 팔 궤적을 반복 sampling한 action의 variance로 색칠한 것으로, 접촉이 많은 구간에서 파란색(낮은 variance)보다 빨간색(높은 variance)이 두드러짐. (b)는 같은 궤적을 제안한 trigger 값으로 색칠한 것으로, variance가 높던 구간에서 trigger 값도 함께 높게 나타남.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1824,14 +1722,6 @@
                 <div class="tldr">VLA가 observation을 action에 바로 매핑하며 물리적 상태 변화를 못 배우는 문제를, 현재-미래 사이 물리적 상태 전이를 explicit learning target으로 pretraining에 추가해 줄임. LIBERO 평균 성공률 98.4%로 비교 방법 중 가장 높고, 실로봇 실험에서 π0.5보다 5.5퍼센트포인트 높음.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.21306" target="_blank">
-                        <img src="../../figures/2026-10-16/2610.21306.webp"
-                             alt="VLA-$Δ$: Learning Physical State Transition for Vision-Language-Action Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 왼쪽에는 Direct VLA, Reasoning VLA, WAM, Latent-WAM, VLA-Δ 다섯 paradigm을 행으로, Task Semantics·Visual Motion·Low Cost·Transition Modeling 네 기준을 열로 놓아 비교함. VLA-Δ만 네 기준을 모두 충족한다고 표시되어 있고, 오른쪽에는 484시간·2400만 프레임 규모 automated data annotation pipeline을 요약한 그림이 붙어 있음.</figcaption>
-                </figure>
                 
 
                 
@@ -1908,14 +1798,6 @@
                 <div class="tldr">forward prediction만으로 latent world model을 학습하면 서로 다른 action이 만든 서로 다른 결과도 같은 latent로 뭉개질 수 있음. 이 논문은 action을 다시 복원하는 inverse dynamics head(Concat IDM)의 손실을 추가해 이 문제를 줄이고, Push-T에서 외관 24가지 조건의 planning 성공률을 9.1%에서 77.2%로 올림.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.21612" target="_blank">
-                        <img src="../../figures/2026-10-16/2610.21612.webp"
-                             alt="Learning Intrinsic Dynamics in Latent World Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>Push-T에서 외관 1가지(K=1)와 24가지(K=24) 조건의 planning 성공률을 Plain JEPA와 Concat IDM(Ours) 막대로 비교한 그래프임. K=1에서는 격차가 15.3퍼센트포인트, K=24에서는 68.1퍼센트포인트로 벌어져 외관이 다양해질수록 Concat IDM의 이득이 커짐을 보여줌.</figcaption>
-                </figure>
                 
 
                 

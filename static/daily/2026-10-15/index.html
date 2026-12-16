@@ -477,6 +477,8 @@
                 
                 <select class="date-dropdown" onchange="if(this.value) location.href='../../daily/' + this.value + '/';">
                     
+                    <option value="2026-12-16" >2026-12-16</option>
+                    
                     <option value="2026-12-14" >2026-12-14</option>
                     
                     <option value="2026-12-11" >2026-12-11</option>
@@ -735,14 +737,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.19579" target="_blank">
-                        <img src="../../figures/2026-10-15/2610.19579.webp"
-                             alt="Back on Track: Deployment-time Policy Improvement via World Model Planning 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>LIBERO-Goal Task 0(가운데 서랍 열기)의 한 에피소드를 보여 주는 그림임. 왼쪽은 손목 카메라 프레임 1에서 5로, 위 줄은 개입한 경우(주황 테두리가 planner 구간)이고 아래 줄은 개입 없이 π0.5만 쓴 경우로, 위 서랍으로 가서 그릇을 넣는 경우임. 오른쪽은 시간에 따른 liveness value로, 값이 기준값(점선)을 넘은 지점에서 planner가 작동한 뒤 값이 -1 쪽으로 내려가고 개입 없는 π0.5의 값은 0.7 근처에 머묾.</figcaption>
-                </figure>
-                
 
                 
                 <figure class="paper-figure paper-video">
@@ -824,14 +818,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.20409" target="_blank">
-                        <img src="../../figures/2026-10-15/2610.20409.webp"
-                             alt="Hyperspherical Contrastive Representations Unlock Planning and Exploration 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>왼쪽은 바닥에 흩어진 큐브 8개(초기 상태)와 이를 한 줄로 쌓은 8층 탑(목표 상태)임. 오른쪽은 ICM + PPO와 RND + PPO의 성공률이 환경 10억 step 동안 0에 머무는 학습 곡선임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -905,14 +891,6 @@
                 <div class="tldr">로봇 action을 연속값 대신 bin 토큰으로 예측하는 action head 4종을 같은 조건에서 비교해, 균등 bin 토큰을 discrete flow로 생성하는 action head가 연속값 방식과 같거나 더 높은 성공률을 낸다는 것을 보임. RoboCasa에서 discrete flow는 53.9%로 continuous flow 52.7%, continuous regression 38.8%보다 높음.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.20429" target="_blank">
-                        <img src="../../figures/2026-10-15/2610.20429.webp"
-                             alt="When Do Discrete Actions Make Good Continuous Controllers? 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>RoboCasa 검증 데이터에서 관측이 s1에서 s2로 바뀔 때 각 head의 예측 action chunk가 얼마나 바뀌는지를 정답 변화 대비 비율로 보인 그림임. 궤적 곡선은 개념을 그린 것이고, 아래 수치는 측정값으로 정답 1.00 대비 DR 0.94, DF 0.70, CF 0.63, CR 0.58임.</figcaption>
-                </figure>
                 
 
                 
@@ -990,14 +968,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.19155" target="_blank">
-                        <img src="../../figures/2026-10-15/2610.19155.webp"
-                             alt="FACT: A Multimodal Force-Action-Track Foundation Model for Human-to-Robot Dexterity 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>EgoForce 데이터셋의 구성을 보여 주는 통계 그림임. 왼쪽 원그래프는 과제 분류별 비율(변형 물체 조작 21.0%, 조립 17.3%, 정리 14.8% 등)이고, 오른쪽 막대그래프는 hold, pull, fold, regrasp 등 동작 단위 주석 수를 로그 축으로 보임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1074,14 +1044,6 @@
                 <div class="tldr">VLA에 world model을 붙이는 방식 4가지와 미래 장면 표현 6가지를 같은 backbone과 학습 조건에서 비교함. 예측 모듈을 VLM과 분리한 방식이 학습 분포 밖(OOD) 시험, 사전학습 VLA 적용, 동적 과제에서 더 안정적이었고, 실로봇 과제 4개 평균 성공률을 45.0%에서 73.8%로 올림.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.19825" target="_blank">
-                        <img src="../../figures/2026-10-15/2610.19825.webp"
-                             alt="What Matters for World Modeling in Vision-Language-Action Models? 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>논문 첫 그림으로, 왼쪽과 가운데는 비교한 표현 6가지의 특징 시각화와 결합 방식 4가지, backbone 2가지를 그린 구조도임. 오른쪽은 벤치마크별 성공률 radar chart, LIBERO-Plus에서 표현별 향상 폭 범위, 학습 데이터 25%, 50%, 100%에서의 성공률 곡선을 요약한 결과 그림임.</figcaption>
-                </figure>
                 
 
                 
@@ -1163,14 +1125,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.19495" target="_blank">
-                        <img src="../../figures/2026-10-15/2610.19495.webp"
-                             alt="Robota-Embed: Unified VLA Embeddings for Robot In-Context Learning and Evolution 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>논문 1쪽의 개요 그림임. 왼쪽은 vision·language·native action을 하나의 VLA embedding으로 묶는 구조를 그림. 그 아래에 modality 조합별 clip R@1(vision·language·action 47.3%, vision·language 20.1%, vision·action 7.1%, language·action 23.0%)과 baseline 비교가 있음. 오른쪽은 Embed2ICL 성공률(47.0%에서 56.3%, 86.4%에서 92.8%)과 Embed2Evolve의 ManiSkill 성공률(24%에서 68%) 및 효율 수치를 요약함.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1246,14 +1200,6 @@
                 <div class="tldr">고정된 VLA가 실패할 것 같으면 지나온 경로 위의 더 나은 지점으로 로봇을 되돌려 같은 policy가 다시 시도하게 하는 실행 제어 층 ACRO를 제안함. 되돌아가는 동작까지 같은 물리 step 예산에 넣고도 실로봇 3개 과제 성공률이 43.3%에서 65.0%로 오름.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.19677" target="_blank">
-                        <img src="../../figures/2026-10-15/2610.19677.webp"
-                             alt="ACRO: Actor-Critic Rollout Orchestration 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>RoboCasa 주방 시뮬레이션 장면으로, 흰색 로봇 팔이 토스터와 과자 봉지가 놓인 조리대 앞에 있음. 측정 결과나 방법 구조가 아니라 평가 환경을 보여 주는 그림임.</figcaption>
-                </figure>
                 
 
                 
@@ -1336,14 +1282,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.19007" target="_blank">
-                        <img src="../../figures/2026-10-15/2610.19007.webp"
-                             alt="Action Jets: Learning the Local Shape of the Action-conditioned Data Manifold 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>DL3DV(정지 장면을 움직이는 카메라로 찍은 영상 데이터) 장면 하나에서 입력 frame, Action Jet 예측, 영상 생성 baseline FrameCrafter의 예측, 4 frame 뒤 실제 이미지를 왼쪽부터 차례로 놓은 그림임. 아래 줄은 각 예측과 실제 frame을 이미지 대응점 매칭 모델 MASt3R로 매칭해 실제 카메라 pose와 복원한 pose로 투영한 점을 겹쳐 그린 것으로, Action Jet 쪽 점이 FrameCrafter보다 더 가깝게 겹쳐 보임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1418,14 +1356,6 @@
                 <div class="tldr">coding agent가 VLA를 부르는 도구와 절차를 먼저 고치고, 그래도 계속 실패하는 sub-step만 골라 스스로 모은 demonstration으로 specialist VLA를 학습함. RoboCasa365의 처음 보는 composite 과제 성공률을 4.6%에서 13.3%로 올림.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.20474" target="_blank">
-                        <img src="../../figures/2026-10-15/2610.20474.webp"
-                             alt="AdaRSI: On-Demand Recursive Self-Improvement for Embodied Agents 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 전자레인지 과제에서 harness만 고치면 열린 문이 도로 돌아가 실패하고, 모든 sub-step을 fine-tuning하면 비용만 듦을 대비함. AdaRSI는 문 여는 단계에만 스스로 모은 demonstration으로 π_door를 학습·검증해 쓰고 나머지는 기본 VLA를 씀.</figcaption>
-                </figure>
                 
 
                 
@@ -1503,14 +1433,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.19517" target="_blank">
-                        <img src="../../figures/2026-10-15/2610.19517.webp"
-                             alt="VLRLA: Deployment-Time Adaptation of Vision-Language-Action Models through In-Context Reinforcement Learning 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 왼쪽은 학습 기록을 만드는 세 방법(RL fine-tuning, 사람 교정, hindsight relabeling), 가운데는 VLRLA-simp과 VLRLA-bridge의 구조, 오른쪽은 시뮬레이션과 실로봇 두 과제의 평가 구성을 보여 줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1586,14 +1508,6 @@
                 <div class="tldr">짧은 궤적만 있는 offline 데이터에서, 여러 궤적을 이어 붙여야 도달하는 미래 상태를 생성 모델로 뽑아 goal-conditioned BC의 학습 goal로 섞음. OGBench(offline goal-conditioned RL benchmark) pointmaze stitch 과제 4개의 평균 성공률이 31%에서 79%로 오름.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.19129" target="_blank">
-                        <img src="../../figures/2026-10-15/2610.19129.webp"
-                             alt="Imagining Goals with Geometric Horizon Models for Policy Generalization 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>pointmaze-giant-stitch 미로 세 장을 왼쪽부터 차례로 보인 그림임. 왼쪽은 학습 데이터의 짧은 궤적, 가운데는 미로를 가로지르는 긴 평가 과제 경로, 오른쪽은 표시된 시작점에서 MCHC-β로 학습한 GHM이 생성한 미래 상태 점들임. 오른쪽 점들은 짧은 궤적 하나로는 닿지 않는 먼 복도까지 퍼져 있음.</figcaption>
-                </figure>
                 
 
                 
@@ -1676,14 +1590,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.19479" target="_blank">
-                        <img src="../../figures/2026-10-15/2610.19479.webp"
-                             alt="Active Generative Simulation: Meta-Learning What to Simulate for Sim-and-Real Policy Co-Training 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. simulation probing 데이터와 소수 실제 demonstration으로 (a) rater를 meta-gradient로 학습함. 이어서 (b) 점수를 KDE로 파라미터 utility 분포로 바꾸고, (c) 그 분포에서 새 데이터를 뽑아 실로봇 policy를 학습하는 과정을 보여 줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1759,14 +1665,6 @@
                 <div class="tldr">video world model 옆에 VLM이 갱신하는 graph 형태의 abstract state를 두어, 화면에 보이지 않는 곳의 변화까지 기억하며 다음 frame을 그리게 함. 파일 탐색기 시뮬레이션에서 폴더를 떠났다가 최대 512 action 뒤에 돌아와도 첫 방문 화면과의 SSIM이 0.9 근처로 유지됨.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.19795" target="_blank">
-                        <img src="../../figures/2026-10-15/2610.19795.webp"
-                             alt="StateCraft: Augmenting Video World Models with Abstract-State Reasoning 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 개념도임. 위 줄은 StateCraft가 매 step마다 Abstract Thinking Module(graph 갱신)과 Observation Design Module(frame 생성)을 거쳐 t=N에서도 같은 폴더 내용을 그리는 모습임. 아래 줄은 diffusion과 latent memory만 쓰는 기존 방법이 t=N에서 다른 내용을 그리는 모습임.</figcaption>
-                </figure>
                 
 
                 
@@ -1849,14 +1747,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.20009" target="_blank">
-                        <img src="../../figures/2026-10-15/2610.20009.webp"
-                             alt="Outperforming 1000 Euclidean Layers With Hyperbolic Goal-Conditioned RL 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>논문 1쪽의 기여 요약 글상자를 잘라 낸 그림임. 측정 결과나 방법 구조 그림이 아니라, hyperbolic CRL 도입과 미로 기하 분석, 얕은 depth로 깊은 Euclidean 모델을 이긴다는 세 가지 주장을 글로 적은 것임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1930,14 +1820,6 @@
                 <div class="tldr">게임·실내 이동·주행·로봇 조작 영상에서 action label 없이 공통 latent action 공간을 배우고, 각 도메인의 조작 명령을 그 공간으로 옮겨 world model 하나로 영상을 생성함. 영상에서 뽑은 동작을 다른 장면에 옮겼다가 되돌리는 시험에서 회전 오차를 가장 강한 baseline보다 24.8% 줄임.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.20160" target="_blank">
-                        <img src="../../figures/2026-10-15/2610.20160.webp"
-                             alt="OneLA: Learning Many Worlds from Latent Actions 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>주행(pose), 로봇 조작(end-effector 움직임과 gripper), 게임(이동과 상호작용), 실내 이동(translation과 rotation) 네 도메인의 장면을 OneLA 하나로 묶어 보여 주는 소개 그림임. 각 칸 아래의 작은 프레임 줄은 모델이 생성한 rollout이며, 수치 측정 결과를 담은 그림은 아님.</figcaption>
-                </figure>
                 
 
                 
