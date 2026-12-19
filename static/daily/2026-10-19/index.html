@@ -477,6 +477,8 @@
                 
                 <select class="date-dropdown" onchange="if(this.value) location.href='../../daily/' + this.value + '/';">
                     
+                    <option value="2026-12-18" >2026-12-18</option>
+                    
                     <option value="2026-12-17" >2026-12-17</option>
                     
                     <option value="2026-12-16" >2026-12-16</option>
@@ -738,14 +740,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.22496" target="_blank">
-                        <img src="../../figures/2026-10-19/2610.22496.webp"
-                             alt="Scaling Online Exploration for Robot Agents 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 RAX의 시스템 구조를 그린 그림임. Memory(working memory, notes, skill repository), Perception, Control 모듈이 가운데 frozen LLM coding agent와 연결되는 구조를 보여줌. 그리고 실제로 agent가 작성한 서랍 열기(open_drawer) Python 코드 예시와, Franka의 air fryer 열기·0.1mm 간격 peg insertion·RB-Y1의 장기 mobile manipulation 실제 로봇 사진 세 장을 함께 보여줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -820,14 +814,6 @@
                 <div class="tldr">frozen VLA policy를 조정하는 online RL에서 탐색 공간을 노이즈 전체가 아니라 flow reversal로 만든 state-conditioned action anchor 주변으로 구조화함. 같은 interaction budget에서 시뮬레이션 처리량이 DSRL 대비 97% 높고(294 대 149 completions/hr), 실로봇 3개 과제 평균 성공률이 37% 오름.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.22852" target="_blank">
-                        <img src="../../figures/2026-10-19/2610.22852.webp"
-                             alt="Sample-Efficient Reinforcement Learning for Policy Improvement via Flow-Reversed Action Anchors 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. (a) 카디널 방향의 action anchor를 정의하고, (b) flow reversal로 state-conditioned noise anchor로 변환함. (c) 각 anchor 주변에 local particle을 뽑아 critic 값으로 가중치를 매겨 barycenter를 구함. (d) 가장 값이 높은 barycenter를 골라 frozen flow policy로 decode해 action을 실행하는 과정을 순서대로 보여줌. critic은 아래쪽 RL training 루프로 online 업데이트되고, 오른쪽에는 실로봇이 '빵을 접시에 올리기' 과제를 수행하는 사진이 함께 실려 있음.</figcaption>
-                </figure>
                 
 
                 
@@ -904,14 +890,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.22471" target="_blank">
-                        <img src="../../figures/2026-10-19/2610.22471.webp"
-                             alt="Has GPT-6-Astra Achieved Embodied Intelligence? 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>논문의 Fig. 1을 그대로 쓴 그림으로, 12개 benchmark 각각에서 기존 SOTA·기존 agentic SOTA·GPT-6-Astra의 1x budget·10x budget 성공률을 가로 막대로 겹쳐 보여줌. 실측 성공률 비교 그림이며, LIBERO 계열과 SIMPLE은 거의 100%에 붙어 있고 BEHAVIOR·LHPR-VLN은 40% 아래에 머무는 것이 한눈에 보임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -987,14 +965,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.23334" target="_blank">
-                        <img src="../../figures/2026-10-19/2610.23334.webp"
-                             alt="LAW: Unifying Language, Action, and World Modeling for Agentic Physical Intelligence 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>방법 구조와 실제 실험 결과를 함께 담은 그림임. (a)는 subtask planning-state assessment-value estimation 세 기능을 예시 장면으로 보여주는 개념도이고, (b)는 hybrid-expert VLM과 MoTE-WAM, 계층형 메모리가 닫힌 루프로 연결되는 구조도임. (c)는 Puzzle·Domino·Organize 세 실로봇 과제 사진과 RoboTwin·실로봇 평균 성공률 막대그래프로, 측정 결과가 실제로 표시된 부분(RoboTwin 94.21%/95.56%, 실로봇 65%)과 방법 구조를 그린 부분이 한 그림에 섞여 있음.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1069,14 +1039,6 @@
                 <div class="tldr">휴머노이드 전신제어에서 몸 자세와 world 좌표상 위치·방향을 하나의 policy로 함께 맞추는 goal-conditioned world model을 unsupervised RL로 학습함. 20초 동작추적 실험에서 global body-position 오차가 AMASS 기준 world-pose 입력을 쓴 BFM-Zero 대비 61.7%, SONIC 대비 58.7% 낮아짐.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.23127" target="_blank">
-                        <img src="../../figures/2026-10-19/2610.23127.webp"
-                             alt="BeJEPA: A Goal-Conditioned Humanoid Behavior World Model via Unsupervised RL 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 왼쪽 패널은 하나의 policy가 world 좌표 목표(0,0,0에서 2,1,45를 거쳐 0,2,180)를 따라가며 자세도 함께 맞추는 모습을 바닥 격자 위 연속 동작으로 보여줌. 가운데 패널은 mocap 동작과 replay buffer를 인코더로 사상해 구 형태 latent 공간을 만드는 과정을 보여줌. 그 공간에서 Dynamic Predictor와 Successor Predictor가 각각 다음 latent와 장기 behavior feature를 예측해 actor를 학습시키는 BeJEPA 구조를 그림. 오른쪽 패널은 배포 시 실제 궤적이 목표보다 지연되는 문제를 Obs History Encoder와 Dynamic Predictor로 예측·보정해 wrist pose·world pose·robot trajectory를 내놓는 online refinement 과정을 그림.</figcaption>
-                </figure>
                 
 
                 
@@ -1154,14 +1116,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.23156" target="_blank">
-                        <img src="../../figures/2026-10-19/2610.23156.webp"
-                             alt="ORD-WM: Learning Object-Centric Rigid Dynamics for 3D World Modeling in Robotic Manipulation 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>논문이 그린 방법 구조도임(측정 결과가 아니라 방법 구조를 그린 그림). 왼쪽부터 영상 기반 rollout(denoising으로 다음 프레임 이미지를 생성하고 빨간 박스로 시각적 artifact를 표시)과 point 기반 scene flow rollout(점 구름이 흩어지는 모습)을 보여줌. 이어서 ORD-WM의 VN encoder·SE(3)-transformable object state·dynamics model이 object-wise SE(3) update를 적용하는 과정을 순서대로 보여줌. 오른쪽 Application 패널은 주방 장면에서 여러 step에 걸친 multi-step rollout과, 물체 위에 색칠된 영역으로 MPC가 실행한 pushing 동작을 보여줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1236,14 +1190,6 @@
                 <div class="tldr">초기 관측에서 가려진 영역을 실제로 카메라를 움직이지 않고, 예측한 가상 카메라 궤적을 따라 world model로 미리 상상해 고정 메모리로 압축해 두고 조작 시 재사용하는 방법임. occlusion이 심한 LIBERO-Occ에서 평균 성공률 75.9%로 가장 강한 baseline보다 높았고, 실로봇 3개 과제에서도 평균 94.4%를 기록함.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.23396" target="_blank">
-                        <img src="../../figures/2026-10-19/2610.23396.webp"
-                             alt="AWAM: Active Trajectory-Conditioned View Imagination for Robust Robot Manipulation 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 왼쪽은 초기 RGB-D에서 geometry-only projection과 missing-region mask로 가려진 영역을 보여줌. 가운데는 trajectory predictor가 만든 가상 카메라 궤적을 보여줌. 이 궤적을 따라 geometry-conditioned world model이 left oblique, frontal, right oblique 세 시점의 complementary view feature를 만듦. 이 feature를 cached memory M0로 압축하는 과정을 보여줌. 오른쪽은 실행 시 live static·wrist RGB가 memory retrieval과 Action DiT를 거쳐 action을 만들고 실제 로봇에서 실행하는 closed-loop 구조를 보여줌.</figcaption>
-                </figure>
                 
 
                 
@@ -1321,14 +1267,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.23378" target="_blank">
-                        <img src="../../figures/2026-10-19/2610.23378.webp"
-                             alt="Look Before You Act: Bridging Active Perception and Vision-Language-Action Models via Observation-Aligned Data Adaptation 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>논문 전체 구조를 요약한 개념도임. 왼쪽 위는 standard VLA(가려진 시점이지만 학습 분포와는 일치)와 naive active VLA(시점은 좋아지지만 분포를 벗어나 행동이 실패함)를 점 구름으로 대비함. 가운데는 RGB-D+언어 입력부터 카메라 pose 생성, match step, OSC alignment, manipulation suffix 재생까지 이어지는 ActiveAlign 파이프라인을 보여줌. 오른쪽은 실제 로봇의 occlusion 시연 예시와 LIBERO·RLBench·시점 궤적 길이에 따른 성공률 요약 수치를 보여줌. 측정 결과 그래프가 아니라 방법 구조와 핵심 수치를 함께 담은 도식임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1404,14 +1342,6 @@
                 <div class="tldr">latent world model로 visual planning을 할 때 CEM 같은 test-time search를 쓰지 않음. 대신 goal-conditioned inverse dynamics model과 latent predictor를 번갈아 적용해 바로 action을 만드는 방법임. 4개 visual control task 16개 조건 평균 성공률 86.8%로 가장 강한 baseline보다 4.9퍼센트포인트 높고, 같은 replanning 횟수 기준 LeWM 대비 1.9~16.5배 빠름.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.23615" target="_blank">
-                        <img src="../../figures/2026-10-19/2610.23615.webp"
-                             alt="Beyond Action Prediction: Learning Search-Free Planning in Latent Space 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 위쪽은 초기 관측과 목표 관측에서 goal-conditioned rollout으로 로봇 팔이 빨간/파란 큐브를 조작하는 trajectory를 만드는 과정을 보여줌. 아래쪽 세 칸 중 두 칸은 latent world model(현재 상태·action으로 다음 latent state 예측)과 hindsight inverse dynamics(현재·미래 latent state로 action 역추론)의 구조를 각각 도식화함. 나머지 한 칸은 action-transition consistency(예측된 action을 다시 predictor에 넣어 다음 latent와 맞추는 과정)의 구조를 도식화함.</figcaption>
-                </figure>
                 
 
                 
@@ -1489,14 +1419,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.22576" target="_blank">
-                        <img src="../../figures/2026-10-19/2610.22576.webp"
-                             alt="Embodiment-Classifier Guidance: Transferring Frozen VLAs Across Robot Dynamics without Demonstrations 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>왼쪽은 Panda(wrist 100%)로 학습한 π0를 KUKA(wrist 25%)에 그대로 올리면 실패한다는 설정을 보여줌. 가운데는 classifier가 매 denoising step마다 noise를 Panda가 학습한 chunk 쪽에서 새 body가 성공한 chunk 쪽으로 밀어준다는 개념도(실측 데이터가 아니라 방법 구조를 그린 그림)임. 오른쪽은 bbq sauce를 바구니에 담는 과제의 실제 rollout 프레임으로, classifier guidance를 받은 π0는 149 step만에 성공(초록 체크)하지만 guidance 없는 π0는 560 step까지도 실패함(빨간 X)을 보여줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1572,14 +1494,6 @@
                 <div class="tldr">VLA policy가 매 replanning마다 만드는 action chunk끼리 겹치는 예측을 비교해, 예측이 평소보다 크게 바뀌는 순간을 memory에 쓸 신호로 재사용하는 RePlanMem-VLA를 제안함. 사전학습된 OpenVLA-OFT와 π0.5에서 keyframe detection ROC-AUC가 0.981~0.997에 달함. robot masking을 추가하면 OpenVLA-OFT의 memory write 횟수가 336회에서 169회로, FIFO eviction이 186회에서 19회로 줄면서도 과제 관련 keyframe은 평가한 50개 episode 전부에서 유지됨.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.22556" target="_blank">
-                        <img src="../../figures/2026-10-19/2610.22556.webp"
-                             alt="When Plans Change, Remember: Replanning-Guided Visual Memory for Vision-Language-Action Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>로봇이 빨간 큐브(목표 물체)의 색을 먼저 관찰하고, 이후 큐브가 시야에서 사라진 뒤에도 저장된 memory를 이용해 여러 방해 물체 중 같은 색의 물체를 골라내는 실로봇 delayed-cue 과제의 3단계를 보여주는 그림임. 성능 측정 결과가 아니라 실험 셋업 구조를 그린 개념도임.</figcaption>
-                </figure>
                 
 
                 
@@ -1657,14 +1571,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.23018" target="_blank">
-                        <img src="../../figures/2026-10-19/2610.23018.webp"
-                             alt="VLA-Fabric: Learning Interaction for Composable Multi-Arm VLA Agents 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>왼쪽은 네 팔이 기둥 위 frame을 정렬하는 과제, object handover, 작업 중 지지처럼 multi-arm coordination이 필요한 시나리오를 보여줌. 오른쪽은 joint policy, role assignment, separated(implicit) policy라는 기존 세 방식과, local policy를 유지하면서 학습된 interaction만 교환하는 VLA-Fabric 구조를 나란히 비교한 그림임. 측정 결과가 아니라 방법 구조를 그린 개념도임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1741,14 +1647,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.23271" target="_blank">
-                        <img src="../../figures/2026-10-19/2610.23271.webp"
-                             alt="NestedVLA: Learning to Consolidate and Generate Skills for Vision-Language-Action Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>Figure 1(개념도, 측정 결과 아님)의 왼쪽은 MetaWorld·ManiSkill·CALVIN에서 각각 학습한 VLA weight를 'Combine weights'로 묶어 하나의 Shared VLA를 만드는 기존 model merging 구조를 보여줌. 오른쪽은 NestedVLA 구조임. target task 이미지가 VLA 안의 VLM과 Action expert로 들어감. VLM은 'Stored VLM update'에서, Action expert는 'Hypernetwork'에서 업데이트를 받아 최종 Task-specific VLA를 만드는 과정을 그림.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1822,14 +1720,6 @@
                 <div class="tldr">video MLLM이 매 프레임을 따로 토큰화해서 같은 장소를 여러 번 겹쳐 보는 문제를, depth와 camera pose로 패치 특징을 공유된 bird's-eye-view(BEV) 격자에 역투영해 하나의 scene-indexed token으로 합치는 방식으로 줄임. VSI-Bench 평균 점수가 동일하게 fine-tuning한 frame-token 모델의 54.98에서 63.48로 오르면서 visual token 수는 12.6배 줄어듦.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.22700" target="_blank">
-                        <img src="../../figures/2026-10-19/2610.22700.webp"
-                             alt="Thinking from Above: Efficient Spatial Reasoning with Bird's-Eye-View Visual Tokens 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>Figure 1을 직접 봤음. "소파가 몇 개 보이나"라는 질문에 대해 위쪽 frame patch 방식은 128프레임을 독립적으로 토큰화해 8,192개 토큰을 만들지만 같은 소파가 여러 뷰에 중복 등장해 개수를 3개로 잘못 셈. 아래쪽 BEV patch 방식은 depth·pose로 패치를 3D로 역투영해 27×27 격자(729 토큰)에 모아서 소파마다 격자의 한 영역을 차지하게 되고, 개수를 5개로 맞게 셈. 측정 결과가 아니라 두 방식의 처리 과정을 비교해 그린 개념도임.</figcaption>
-                </figure>
                 
 
                 
