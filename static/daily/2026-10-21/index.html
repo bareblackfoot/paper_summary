@@ -477,6 +477,8 @@
                 
                 <select class="date-dropdown" onchange="if(this.value) location.href='../../daily/' + this.value + '/';">
                     
+                    <option value="2026-12-21" >2026-12-21</option>
+                    
                     <option value="2026-12-18" >2026-12-18</option>
                     
                     <option value="2026-12-17" >2026-12-17</option>
@@ -740,14 +742,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.28480" target="_blank">
-                        <img src="../../figures/2026-10-21/2610.28480.webp"
-                             alt="SuperMimic: Scaling Humanoid Whole-Body Control with One Differentiable World Model 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>실제 로봇(Unitree G1 형태)이 도약 동작을 수행하는 여러 순간을 한 프레임에 겹쳐 그린 모션 트레일 이미지임. 색이 파란색에서 분홍색, 주황색으로 바뀌며 시간 흐름을 나타내고, 로봇이 달리다 뛰어오르며 두 다리를 교차하는 동작을 포착함. 측정값을 담은 그래프가 아니라 동작 전이를 보여주는 예시 장면임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -826,14 +820,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.27277" target="_blank">
-                        <img src="../../figures/2026-10-21/2610.27277.webp"
-                             alt="What Would Removing This Corruption Change? Failure Attribution for Vision-Language-Action Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과를 보여주는 그림임. OpenVLA의 실패 episode 초기 관측들에 대해 t-SNE로 투영한 입력 특징(왼쪽)과 policy 내부 특징(오른쪽)을 비교함. 입력 특징 공간에서는 light·table·view·blur·fog 다섯 corruption이 색깔별로 뚜렷이 나뉜 군집을 이루는 반면, policy 내부 특징에서는 군집이 서로 섞여 있어 policy가 corruption 종류를 명확히 분리해 담지 않음을 보여줌. 아래쪽에는 각 corruption에 해당하는 예시 이미지와 경험적 실패율을 함께 표시함.</figcaption>
-                </figure>
-                
 
                 
 
@@ -908,14 +894,6 @@
                 <div class="tldr">비디오·행동·언어를 하나의 diffusion backbone에서 동시에 생성하는 world-action-language model임. 생성한 언어를 다음 step의 memory로 재사용해, 실로봇 Find-the-Item 과제 성공률을 같은 backbone의 FastWAM 11.1%에서 61.1%로 올림.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.28626" target="_blank">
-                        <img src="../../figures/2026-10-21/2610.28626.webp"
-                             alt="UniWALM: Unified World Action Language Model for Embodied Robot Control 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>개념도임(측정 결과가 아니라 방법 구조를 그린 그림). 왼쪽은 단일 팔 조작, dexterous 양팔 조작, 양팔 순차 조작, memory가 필요한 추론 조작 네 과제에서 UniWALM이 관측과 지시문으로부터 action과 subtask를 함께 생성하는 예시를 보여줌. 오른쪽은 위쪽에 VLM·action·video model을 따로 붙인 기존 hybrid 구조를, 아래쪽에 video·action·language를 하나의 표현으로 묶은 UniWALM 구조를 놓고 비교함.</figcaption>
-                </figure>
                 
 
                 
@@ -992,14 +970,6 @@
                 <div class="tldr">action-conditioned world model이 expert demonstration만으로 학습되면 action을 무시하고 늘 성공적인 미래만 예측하는 문제를, 데이터의 action influence를 능동적으로 늘리는 방식으로 줄임. Push-T manipulation에서 3천 개 demonstration에 500개 능동 수집 episode만 추가해 30만 개 expert episode로 학습한 모델과 같은 end-effector controllability를 달성함(85배 데이터 절감).</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.27387" target="_blank">
-                        <img src="../../figures/2026-10-21/2610.27387.webp"
-                             alt="Training Controllable World Models via Action Influence Maximization 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>Push-T manipulation에서 같은 action(보라색에서 주황색으로 이어지는 화살표 경로)을 명령받았을 때 세 경우의 결과를 세 패널로 보여주는 그림임. 왼쪽은 simulator의 실제 결과이고, 가운데는 expert 데이터로만 학습한 world model이 명령된 action과 무관하게 빨간 T자 블록을 성공 위치 근처로 예측하는 모습임. 오른쪽은 AIM으로 수집한 데이터를 더한 world model이 실제 action 경로를 따라가는 예측을 보여줌. 측정 결과가 아니라 개념을 보여주는 예시 rollout 그림임.</figcaption>
-                </figure>
                 
 
                 
@@ -1078,14 +1048,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.28594" target="_blank">
-                        <img src="../../figures/2026-10-21/2610.28594.webp"
-                             alt="Learning the 4D World through Point Trajectory Forecasting 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>(a)(b)는 방법 구조를 그린 그림임. tabletop manipulation과 urban dynamics 두 도메인의 multi-view 영상·3D point trajectory 데이터셋(VPM-Data, VP-WorldBench) 구성을 보여줌. 그 옆에는 multi-view 영상 history·카메라 파라미터·language instruction을 입력받아 미래 multi-view 영상·robot action·3D point trajectory를 함께 예측하는 구조를 그림. (c)는 실제 측정 결과로, FVD와 3D accuracy(δ3Davg) 비교 산점도와 point supervision 유무에 따른 FVD 막대그래프를 담음.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1162,14 +1124,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.27280" target="_blank">
-                        <img src="../../figures/2026-10-21/2610.27280.webp"
-                             alt="VPFlow: Value-Predictive Planning with Imperfect World Models for Offline Goal Reaching 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>개념도임(측정 결과가 아니라 방법 구조를 그린 그림). 왼쪽은 goal g를 둘러싼 value 등고선 위에서 실제 다음 상태 s_{t+1}과 예측 다음 상태 ŝ_{t+1}이 서로 다른 위치에 있어도 같은 value 등고선 위에 놓일 수 있다는 value equivalence 개념을 그림. 오른쪽 두 작은 그래프는 학습이 진행될수록 state 예측 오차는 올라가는 반면 value 예측 오차는 내려간다는 경향을 개념적으로 보여줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1243,14 +1197,6 @@
                 <div class="tldr">numerical action과 이미지·영상의 시각 변화를 모두 language로 통일해 서로 다른 도메인의 control data를 하나의 JEPA-style world model로 학습함. MPC planning 시뮬레이션 5개 도메인 평균 성공률이 기존 최고 LWM인 JEPA-WMs의 64.6%에서 72.1%로 오름.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.27851" target="_blank">
-                        <img src="../../figures/2026-10-21/2610.27851.webp"
-                             alt="LaLa-World: Scaling Latent World Models with Natural Language Actions 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 일부 담은 그림임. (a)는 PushT·PointMaze·Meta-World·DROID의 numerical action과 OpenVid 영상 캡션을 모두 language condition z로 통일하는 구조를 보여줌. (b)는 encoder-predictor 구조의 LaLa-World가 미래 latent를 예측하고 이를 fine-tuning해 LaLa-Policy가 action까지 예측하는 과정을 도식화함. (c)(d)는 실제 측정된 결과임. MPC planning 성능은 LaLa-World 59.4 대 RAEv2 48.0으로, 학습 비용은 6배 적고 추론은 13.9배 빠름. action prediction 성공률은 LaLa-Policy 57.3 대 Cosmos-Policy 56.0으로, 추론은 5.5배 빠름.</figcaption>
-                </figure>
                 
 
                 
@@ -1327,14 +1273,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.28631" target="_blank">
-                        <img src="../../figures/2026-10-21/2610.28631.webp"
-                             alt="AEON: Unifying Video and 3D World Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 위쪽은 monocular video를 DINOv2와 spatio-temporal ViT로 인코딩한 뒤 depth·Gaussian·evolution·camera 네 head로 4DGS를 복원하는 4DRM 구조를 보여줌. 아래쪽은 text나 image에서 나온 video latent를 domain adapter(linear branch와 Perceiver branch)로 reconstructive 4D latent로 바꾸는 과정을 보여줌. 이어서 teacher 4DRM의 distillation을 받은 student 4DRM이 4DGS world를 생성함.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1408,14 +1346,6 @@
                 <div class="tldr">비전 관찰을 수정 가능한 파이썬 프로그램으로 바꿔 물리 상호작용이 가능한 3D 환경을 재구성하는 coding-agent 프레임워크임. RoboCasa365 장면 재구성에서 part 간 침투 비율(P-Pen)을 가장 강한 baseline Codex+BlenderMCP의 9.21%에서 0.67%로 낮춤. 재구성한 쌍둥이 환경에서 짠 조작 계획을 실제 dual-arm 로봇에 zero-shot으로 실행해 Real-Sim-Real 루프를 완성함.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.27690" target="_blank">
-                        <img src="../../figures/2026-10-21/2610.27690.webp"
-                             alt="NeoWorld-3: From Pixels to Code-Defined Physical Worlds 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>NeoWorld-3 프레임워크 전체 구조를 그린 개념도임(측정 결과가 아니라 방법 구조를 그린 그림). scene agent가 실제 멀티뷰 관찰을 NeoMCP+NeoSDK를 거쳐 real-sim 장면으로 만듦. object subagent가 개별 물체마다 프로그램을 짓고 geometry refinement로 다듬은 뒤 관절을 더함. 결과물이 아래쪽의 정책 최적화·sim-to-real 배포로 이어지는 전체 흐름을 보여줌.</figcaption>
-                </figure>
                 
 
                 
@@ -1494,14 +1424,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.27003" target="_blank">
-                        <img src="../../figures/2026-10-21/2610.27003.webp"
-                             alt="Replan for Error Recovery: Training Embodied VLMs through Verifiable Interaction with Action-Grouped Turn-GSPO 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>ERR-Env에서의 복구 시나리오를 보여주는 그림임. (a)는 하나의 trajectory 안에서 occlusion 오류와 잘못된 물체 선택 오류가 연달아 발생하고 각각 home action과 재배치로 복구돼 최종 완료에 이르는 6단계 장면을 담음. (b)는 Manipulation Recovery, Occlusion Recovery, Missing-Target Recovery 세 오류 유형의 예시 장면과 instruction, 모델이 선택한 action을 각각 보여줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1575,14 +1497,6 @@
                 <div class="tldr">screened-Poisson 식의 경계조건을 장애물은 반사(Neumann), 목표는 흡수(Dirichlet)로 섞어 noise-aware value field를 neural operator로 학습하는 PUN을 제안함. 4D replanning benchmark에서 noise level 4까지 95.00~100% 성공률을 내면서 가장 빠른 baseline인 RRT보다 3.29배 빠름.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.28623" target="_blank">
-                        <img src="../../figures/2026-10-21/2610.28623.webp"
-                             alt="Planning under Noise with Neural Operators 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과를 담은 그림임. (a) 4D map에서 PUN의 replanning runtime을 noise level 4개 평균으로 재면 10.8ms임. 같은 평균 기준 RRT(32.8ms)·Dijkstra(40.2ms)·A*(43.6ms)·PI2-CMA(362.4ms)·MPPI(387.1ms)보다 짧음을 막대그래프로 보여줌. results에 적은 11.66ms·38.31ms는 noise level이 가장 센 구간 하나만 뗀 값이라 이 평균과 다름. (b) 256부터 4096까지 grid resolution을 바꿔가며 FNO 등 여러 neural operator의 local-search 성공률을 재학습 없이 비교함. (c)(d)는 같은 지형에서 Dirichlet 경계조건과 Neumann을 섞은 mixed 경계조건의 desirability field(ψ)를 색으로 보여주는데, Dirichlet은 장애물 근처에서 급격히 꺼지는 반면 mixed 조건은 목표의 영향이 더 멀리까지 퍼짐.</figcaption>
-                </figure>
                 
 
                 
@@ -1660,14 +1574,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.26962" target="_blank">
-                        <img src="../../figures/2026-10-21/2610.26962.webp"
-                             alt="DexGraspFlow: Topology-Aware SE(3) Flow Matching for Cross-Embodiment Dexterous Grasp Generation 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. object/hand encoder가 point cloud를 토큰화하고, URDF에서 뽑은 kinematic topology matrix가 dual-stream DiT의 link-link self-attention에 bias로 들어감. 여기에 link-object cross-attention을 더해 SE(3) velocity field를 예측하고, inverse kinematics로 실행 가능한 grasp를 만드는 과정을 보여줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1743,14 +1649,6 @@
                 <div class="tldr">noise와 observed history, action을 조건으로 한 번의 네트워크 호출로 미래 프레임을 예측하는 terminal-map 방식을 action-conditioned video prediction에 적용함. PushT와 Robomimic Can에서 64-frame 예측 MSE를 same-backbone regression 대비 각각 68%, 57% 줄임.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.26903" target="_blank">
-                        <img src="../../figures/2026-10-21/2610.26903.webp"
-                             alt="Beckmann World Models: Direct Terminal-Map Learning for One-Step Action-Conditioned Prediction 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. (a) noise z와 observed history·action을 조건으로 한 번의 네트워크 호출로 미래 프레임 ŷ을 예측하는 흐름을 보여줌. (b) source anchoring에서 쓰는 보간 x_s = (1-s)z + sy를 노이즈부터 target까지 중간 이미지로 표시함. (c) target frame 간 차이로 motion mask와 temporal difference를 만드는 motion-aware supervision 구조를 보여줌.</figcaption>
-                </figure>
                 
 
                 
@@ -1828,14 +1726,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.28555" target="_blank">
-                        <img src="../../figures/2026-10-21/2610.28555.webp"
-                             alt="Learning Computational Structure for Sample-Efficient Prediction 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과를 담은 그림임. linear probe R2(왼쪽)와 counterfactual intervention R2(오른쪽)를 Dense·LeWi·GraphOracle(all) 세 모델에 대해 표로 보여줌. 표의 가로축은 hidden layer, 세로축은 target intermediate level이며, 같은 칸끼리 비교하면 LeWi 값이 Dense보다 전반적으로 높아 target 계산 구조에 더 가깝게 정렬된 표현을 학습했음을 나타냄.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1910,14 +1800,6 @@
                 <div class="tldr">로봇 조작 영상과 다양한 시각 데이터를 자동 주석 처리해 검증 가능한 grounding 질의응답 데이터 약 154만 샘플을 만듦. 이 데이터로 Qwen3.5-9B를 fine-tuning한 ACE-Brain-0.6이 7개 공개 grounding 벤치마크 평균에서 GPT-6 Astra를 앞섬(75.41 대 73.68).</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.27040" target="_blank">
-                        <img src="../../figures/2026-10-21/2610.27040.webp"
-                             alt="ACE-Brain-0.6: Scaling Spatial Grounding for Physical Foundation Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과만이 아니라 개요도와 결과 그래프가 섞인 그림임. 위쪽은 target identification·visual counting·spatial grounding·interaction grounding 네 과제 유형의 예시 이미지를 보여줌. 가운데는 데이터 수집부터 자동 주석, QA 생성, 품질 관리를 거쳐 Qwen3.5-9B를 fine-tuning하는 파이프라인을 그림으로 나타냄. 오른쪽 레이더 차트는 ACE-Brain-0.6을 포함한 8개 모델의 8개 벤치마크 점수를 겹쳐서 보여주며, ACE-Brain-0.6의 선이 대체로 가장 바깥쪽에 위치함.</figcaption>
-                </figure>
                 
 
                 

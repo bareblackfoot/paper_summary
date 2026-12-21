@@ -477,6 +477,8 @@
                 
                 <select class="date-dropdown" onchange="if(this.value) location.href='../../daily/' + this.value + '/';">
                     
+                    <option value="2026-12-21" >2026-12-21</option>
+                    
                     <option value="2026-12-18" >2026-12-18</option>
                     
                     <option value="2026-12-17" >2026-12-17</option>
@@ -741,14 +743,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.24177" target="_blank">
-                        <img src="../../figures/2026-10-20/2610.24177.webp"
-                             alt="Self-Improving Video-to-Action Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 무작위 탐색(왼쪽)은 start 주변에서 궤적이 흩어져 goal에 못 미치는 반면, video plan을 따르는 탐색(오른쪽)은 학습이 진행될수록(이른 단계에서 늦은 단계로) 궤적이 video plan을 따라 goal로 수렴하는 모습을 보여줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -826,14 +820,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.26845" target="_blank">
-                        <img src="../../figures/2026-10-20/2610.26845.webp"
-                             alt="Train An Imaginative Agent 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>(a) 기존 agent는 환경에 실행한 뒤에만 피드백을 받는 구조, (b) Agima는 내부적으로 예측 관측을 반복해 피드백을 만드는 구조를 보여줌. (c) Sokoban 예시에서 counterfactual branching이 데드락으로 이어지는 대안 행동을 상상해 보고 버리는 과정을 보여줌. 이어서 forward thinking이 두 개 완전한 후보 경로(A는 데드락, B는 해결)를 끝까지 상상해 비교한 뒤 B를 선택해 실행하는 과정을 보여줌. 측정 결과가 아니라 방법의 추론 구조를 그린 개념도임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -910,14 +896,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.26629" target="_blank">
-                        <img src="../../figures/2026-10-20/2610.26629.webp"
-                             alt="VaDar: Implicit Goal Conditioning via Value Disaggregation 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법이 수행한 rollout 예시를 보여주는 그림임. 두 시뮬레이션 주방 환경에서 로봇팔이 쟁반 위 컵을 전자레인지 쪽으로 옮기는 과정(위)과 팬과 식기를 다루는 과정(아래)을 각각 5장의 시간 순서 스냅샷으로 보여줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -993,14 +971,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.26855" target="_blank">
-                        <img src="../../figures/2026-10-20/2610.26855.webp"
-                             alt="Ropedia W0: Scaling Loco-Manipulation World Models across Embodiments with Human Experience 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 Xp-Data를 만드는 5단계 데이터 파이프라인(데이터 소스 수집, 영상 필터링, 멀티모달 주석, 품질 검사, 학습 clip 구성)을 그린 방법 구조도임. 손·로봇 keypoint를 검증하고 caption을 Gemini, Qwen, 사람 순으로 확인하는 과정이 나와 있음.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1074,14 +1044,6 @@
                 <div class="tldr">로봇이 사람과 나눈 대화를 물체 단위 memory에 결합해 navigation과 QA에 쓸 수 있는지를 재는 벤치마크 DialogMem을 제안함. 평가 시점에 대화 전체를 시각 memory에 덧붙이면 3D-Mem 기준 QA 성능은 35.1점에서 63.4점으로 오르지만 navigation 성공률은 31.0%에서 31.1%로 거의 그대로임.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.24767" target="_blank">
-                        <img src="../../figures/2026-10-20/2610.24767.webp"
-                             alt="DialogMem: Evaluating Dialogue-Grounded Embodied Memory in 3D Environments 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 과제 구성을 보여주는 그림임. 왼쪽은 환경 지도 위에 agent가 이동한 경로(1~6번 지점)를 보여줌. 오른쪽 위는 Phase 1에서 받은 posed RGB-D 프레임과 시간 정렬된 대화 턴들을, 아래는 Phase 2에서 perceptual·episodic·social 각 memory content로 묻는 navigation 지시문과 QA 질문-답 예시를 보여줌.</figcaption>
-                </figure>
                 
 
                 
@@ -1159,14 +1121,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.25013" target="_blank">
-                        <img src="../../figures/2026-10-20/2610.25013.webp"
-                             alt="Latent World Models Should Plan with Distances Along the Latent Manifold 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>TwoRoom의 네 start-goal 쌍을 보여줌. 위쪽 L2 cost map은 목표 근처 외에도 벽 너머에 밝은 저cost 영역이 따로 생겨 rollout이 그쪽으로 갇히는 모습을 보여줌. 아래쪽 NGC map은 같은 쌍에서 목표 주변에만 저cost 영역이 하나로 형성되어 rollout이 문을 통해 목표까지 이어지는 모습을 보여줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1243,14 +1197,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.26844" target="_blank">
-                        <img src="../../figures/2026-10-20/2610.26844.webp"
-                             alt="AnyGoal: On World Model Generalization Beyond Expert Rollouts 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 벤치마크 과제 구성을 보여주는 그림임. TwoRoom, Push-T, Insert-Peg, Cube 네 기본 과제(노란 별)에서 파생된 free-space 변형(초록 세모)과 contact-rich 변형(주황 세모) 총 8개의 목표 변경 과제를 한 줄로 늘어놓고 칸마다 과제 설명을 달아 둠.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1324,14 +1270,6 @@
                 <div class="tldr">BetaMem은 embodied agent의 장기 기억을 working·spatial·entity·episodic·experiential·procedural 6개 층으로 묶음. 각 기록에 관측 시점·유효 구간·근거 source를 남긴 채 SFT와 RL로 기억 작성을 학습시키며 실패 기반으로 기억 정책 자체도 갱신함. 9B Qwen3.5로 기억을 생성해 LoCoMo 92.08% 등 4개 QA 벤치마크에서 비교 대상 중 가장 높은 점수를 냄. 학습 후 write contract 통과율은 50.9%에서 86.2%로 오르고 기록당 출력 토큰은 47.3% 줄어듦.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.26554" target="_blank">
-                        <img src="../../figures/2026-10-20/2610.26554.webp"
-                             alt="BetaMem: Learning to Remember a Changing World for Embodied Agents 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>위쪽 6컷은 열쇠를 찾는 예시임. 열쇠가 테이블 위(t1)에서 손에 들렸다가(t2) 파란 서랍(t3)에 들어가고, '열쇠가 지금 어디 있지?' 질문에 과거 기록(t3, 서랍)을 실마리로 로봇이 서랍을 직접 확인(t4)해 열쇠를 찾는(FOUND) 과정을 보여줌. 아래쪽은 BetaMem의 다섯 구성요소를 나열함. spatiotemporal state graph, 6층 기억 구조(L0-L5), SFT→GRPO 기반 memory learning까지 세 가지를 보여줌. 이어서 보존·망각(keep/crop/degrade/delete), 실패 추적-규칙 변경-replay로 이어지는 policy self-evolution을 보여줌. 측정 결과가 아니라 시스템 구조와 예시 시나리오를 그린 개념도임.</figcaption>
-                </figure>
                 
 
                 
@@ -1408,14 +1346,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.25692" target="_blank">
-                        <img src="../../figures/2026-10-20/2610.25692.webp"
-                             alt="Progress-Guided Preference Generation for Aligning Generative Control Policies 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>D_demo와 D_rollout의 궤적들이 PGPG를 거쳐 preferred(σ^w)·rejected(σ^l) segment 쌍으로 이루어진 preference dataset D_pref를 만듦. 이것으로 policy π_θ(a|s)를 fine-tuning하는 전체 흐름을 보여줌. 하단 세 패널은 각각 Ordered Coverage Alignment, Marginal Progress Scoring, Multi-Demonstration Aggregation을 나타냄. Ordered Coverage Alignment는 demo·rollout 프레임을 잇는 순서 그래프임. Marginal Progress Scoring은 segment 구간에서 시간에 따라 오르는 progress 곡선임. Multi-Demonstration Aggregation은 여러 demo에 대한 segment 점수 중 최댓값 0.63을 선택하는 과정임. 측정 결과가 아니라 방법 구조를 그린 개념도임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1490,14 +1420,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.25043" target="_blank">
-                        <img src="../../figures/2026-10-20/2610.25043.webp"
-                             alt="VLA-Rolling: Fewer Denoising Steps, Better Control via Adaptive Action Reuse 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>상단 범례는 실행할 action(진한 보라), action tail(연보라), Gaussian noise action(회색), 학습 가능/고정 모듈을 구분함. (a) VLM이 시각 관측과 언어 지시를 받아 KV cache를 만드는 공통 전처리 과정을 보여줌. (b.1) 기존 receding-horizon 실행은 매 라운드 action tail을 버리고 N_full step 전체를 Gaussian noise에서 다시 denoising함. (b.2) VLA-Rolling은 라운드 T의 action tail을 라운드 T+1로 넘겨 재사용하고, 30M 크기 action confidence estimator가 더 적은 N_adapt step만 쓰도록 안내함. 측정 결과 그래프가 아니라 방법 구조를 그린 개념도임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1570,14 +1492,6 @@
                 <div class="tldr">world model의 latent dynamics를 임의의 신경망 전이 대신 위치·운동량으로 나뉜 Hamiltonian phase space에서 진행되도록 구조화해, 긴 rollout에서 생기는 물리적 drift를 줄임. Cosmos-Predict2.5-2B에 적용했을 때 RoboCasa 평균 task 성공률이 66.7%에서 68.5%로 오름.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.24534" target="_blank">
-                        <img src="../../figures/2026-10-20/2610.24534.webp"
-                             alt="Structured Latent Dynamics for Long-Horizon Embodied World Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과와 방법 구조를 함께 담은 그림임. 왼쪽은 기존 world model과 HWM의 구조 차이, 그리고 로봇이 반죽을 쥐는 영상에서 기존 모델은 뒤로 갈수록 물리적으로 어긋나지만 HWM은 일관성을 유지하는 예시를 보여줌. 오른쪽 막대그래프는 EVAC·Ctrl-World·RoboCasa에서의 점수와 시뮬레이션에서의 위치·속도·가속도·jerk RMSE를 Vanilla와 HWM(Ours)으로 비교함.</figcaption>
-                </figure>
                 
 
                 
@@ -1652,14 +1566,6 @@
                 <div class="tldr">coding agent가 로봇 skill을 조합할 때 생기는 실패를, 개별 task program이 아니라 tool·skill·handoff·verifier로 이뤄진 공유 실행 스택 자체를 지속적으로 개선하는 방식으로 줄임. LIBERO-Pro Long에서 ASPIRE 대비 Task perturbation 성공률을 15.1퍼센트포인트 올림.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.24464" target="_blank">
-                        <img src="../../figures/2026-10-20/2610.24464.webp"
-                             alt="Learning to Compose: Recursive Self-Improvement of Shared Executable Stacks for Zero-Shot Long-Horizon Robot Manipulation 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 왼쪽 위는 frozen stack으로 관찰, declarative adapter로 compose, 실행하는 zero-shot 흐름을 보여줌. 가운데는 후보 스택 버전들이 채택(v2)되거나 기각(v1, v3)되는 과정을, 오른쪽은 Executor-Proposer-Verifier 개선 루프를 나타냄. 아래쪽 네 패널은 Franka 로봇 사진으로 tools·skills·handoffs·verification 각 층이 하는 일을 예시로 보여줌.</figcaption>
-                </figure>
                 
 
                 
@@ -1810,14 +1716,6 @@
                 <div class="tldr">150개 이상 3D open-world 게임에서 모은 20만 개 이상 navigation-planning 샘플로 EmbodiedWorld-200K를 만듦. video world model을 저비용 환경 proxy로 써서 RL post-training까지 하는 두 단계 학습법도 함께 공개하며, Qwen3-VL-4B를 이 데이터로 지도학습하면 TM 지표가 54.9에서 62.0으로 오름.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.25959" target="_blank">
-                        <img src="../../figures/2026-10-20/2610.25959.webp"
-                             alt="EmbodiedWorld-200K: Toward Embodied World Agents via Embodied-Planning Dataset and Interactive World Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 데이터셋 구성을 보여주는 그림임. 다양한 3D 게임 장면 썸네일들이 EmbodiedWorld-200K 로고를 둘러싸고 있고, 각 장면에는 해당 navigation 지시문(예: 폭포로 가라, 절벽으로 가라)이 달려 있어 장면과 과제의 다양성을 보여줌.</figcaption>
-                </figure>
                 
 
                 
