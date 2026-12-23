@@ -477,6 +477,8 @@
                 
                 <select class="date-dropdown" onchange="if(this.value) location.href='../../daily/' + this.value + '/';">
                     
+                    <option value="2026-12-22" >2026-12-22</option>
+                    
                     <option value="2026-12-21" >2026-12-21</option>
                     
                     <option value="2026-12-18" >2026-12-18</option>
@@ -743,14 +745,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.30814" target="_blank">
-                        <img src="../../figures/2026-10-23/2610.30814.webp"
-                             alt="DRILL: Training World Models to Improve Policies, Not Predict Pixels 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>논문 저자가 그린 DRILL 전체 구조도임. 네 칸으로 나눠 policy와 world model이 상상 속에서 GRPO 업데이트를 만드는 과정, DRILL-VWI가 advantage·visitation·confidence로 pixel error를 재가중치하는 과정을 보여줌. 이어서 DRILL-IMG가 forward·backward meta-gradient를 계산하는 과정도 보여줌. 측정 결과가 아니라 방법 구조를 그린 그림임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -825,14 +819,6 @@
                 <div class="tldr">휴머노이드 whole-body VLA에 사라진 물체 사건을 기억하는 object-guided perceptual memory를 붙임. 실제 Unitree G1 로봇 과제에서 base policy 성공률을 36.7%에서 88.3%로 올림.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.31166" target="_blank">
-                        <img src="../../figures/2026-10-23/2610.31166.webp"
-                             alt="Memory before Goal: Role of Pre-History Memory for Humanoid Loco-Manipulation 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>실제 G1 로봇의 카페 과제를 예시로 든 개념도임. 콜라가 1.1초에 가운데 좌석에 먼저 멈췄다가 로봇이 돌아서 콜라를 가져온 뒤 30초에 돌아오면 세 좌석이 똑같아 보임. No memory는 어느 좌석인지 추측만 하고, Uniform memory는 균등 샘플링이라 그 cue 프레임을 놓치는 반면, WholeBodyMem만 1.1초의 event frame을 잡아 올바른 좌석을 고름.</figcaption>
-                </figure>
                 
 
                 
@@ -910,14 +896,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.30991" target="_blank">
-                        <img src="../../figures/2026-10-23/2610.30991.webp"
-                             alt="UniFlowWAM: A Unified World-Action Model with Visual Semantics and 4D Geometry 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 왼쪽은 visual·3D flow·action 세 modality가 각자의 expert를 거쳐 joint self-attention으로 섞이는 구조를 보여줌. 오른쪽은 열 가지 objective마다 각 modality가 target·condition·absent 중 무엇을 맡는지 보여주는 역할 격자임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -992,14 +970,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.30320" target="_blank">
-                        <img src="../../figures/2026-10-23/2610.30320.webp"
-                             alt="Self-Distilling Future Video Representations for World Action Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>논문 저자가 그린 FRED 구조도임. student VDM이 noise에서, momentum teacher VDM이 실제 미래 관측에서 각각 representation을 뽑아 KL divergence로 맞추는 self-distillation 과정을 보여줌. 그 representation을 action decoder가 조건으로 받아 action을 생성하는 흐름도 함께 보여줌. 측정 결과가 아니라 방법 구조를 그린 그림임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1073,14 +1043,6 @@
                 <div class="tldr">VLA·VLM·world action model(WAM)의 sensory representation이 실제 motion trajectory 구조와 얼마나 가까운지 재는 학습 없는 offline metric Sensorimotor Alignment(S²)를 제안함. 12개 VLA에서 S²와 SimplerEnv(시뮬레이션에서 실로봇 policy 성공률을 재현해 평가하는 벤치마크) 성공률의 상관계수가 +0.717로, closed-loop 평가 없이 모델을 먼저 거를 수 있음을 보임.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.31670" target="_blank">
-                        <img src="../../figures/2026-10-23/2610.31670.webp"
-                             alt="Sensorimotor Alignment: A Platonic Proxy for Embodied Policy Success 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>왼쪽은 물리적 현실이 sensory observation(vision·text)과 motion execution(trajectory)으로 나뉘어 투영된다는 PRH 관점을 그린 개념도로, 측정 결과가 아니라 방법 구조를 그린 그림임. 오른쪽은 12개 VLA의 S²와 SimplerEnv 성공률 산점도로, 상관계수 +0.717을 실제로 보여주는 결과 그림임.</figcaption>
-                </figure>
                 
 
                 
@@ -1157,14 +1119,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.30781" target="_blank">
-                        <img src="../../figures/2026-10-23/2610.30781.webp"
-                             alt="DeXplicit: Making Physical State Explicit in Dexterous Manipulation World Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>논문 figure 1임. (a)는 기존 point 단위 dynamics와 DeXplicit의 global pose + local warp 구조를 비교함. (b)는 object IoU 대 video 추론 시간을 그린 그래프로, DeXplicit가 baseline들보다 높은 IoU를 보임. (c)는 Hand2World·PointWorld 등 baseline과 DeXplicit의 생성 결과, ground truth를 object identity·회전·3D rigid·3D deformable 네 상황마다 한 줄씩 늘어놓고 비교함.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1238,14 +1192,6 @@
                 <div class="tldr">JEPA 기반 world model의 latent state 안에 entity 쌍마다 관계를 담는 relational channel을 넣고, inverse-dynamics loss로 관계 label 없이 이 channel을 의미 있게 만듦. Something-Something V2에서 latent prediction만으로는 relational AUROC가 random relation head 수준에 그치지만, inverse-dynamics loss를 더하면 .065~.103 오름.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.31194" target="_blank">
-                        <img src="../../figures/2026-10-23/2610.31194.webp"
-                             alt="Inside-JEPA: From Prediction to Relational Grounding in Latent World Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>왼쪽은 Inside-JEPA 구조도로, entity crop이 frozen image encoder와 relation head g를 거쳐 entity latent와 relational channel로 나뉘는 과정을 보여줌. 오른쪽은 PRED·INV-S·INV-Z·INV-R·INV-SHUF 다섯 arm이 inverse loss gradient를 state의 어느 부분으로 보내는지 색으로 구분해 그린 그림임. 측정 결과가 아니라 방법 구조를 그린 그림임.</figcaption>
-                </figure>
                 
 
                 
@@ -1321,14 +1267,6 @@
                 <div class="tldr">action chunk에 stop·failure 신호 두 차원을 추가해 action과 함께 denoising하는 VLA 프레임워크 Echo를 제안함. 5개 실로봇 조작 과제 모두에서 action-only π0.5보다 task completion score가 오름(Insert Flower 5.67점에서 8.33점).</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.31569" target="_blank">
-                        <img src="../../figures/2026-10-23/2610.31569.webp"
-                             alt="Echo: Coupled Action and Task Status Signal Denoising for Vision Language Action Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>실제 Insert Flower 과제 영상 네 장면(복구·조정·성공·실패) 아래에 FS·SS 신호가 시간에 따라 변하는 그래프를 맞춰 그린 결과 그림임. FS가 오르면 로봇이 위로 들어올리는 복구 동작을 하고, SS가 오르면 성공이나 실패로 실행이 끝나는 과정을 보여줌.</figcaption>
-                </figure>
                 
 
                 
@@ -1406,14 +1344,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.31474" target="_blank">
-                        <img src="../../figures/2026-10-23/2610.31474.webp"
-                             alt="Skeleton-Grounded Latent Action Model for Robot World Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>SkeLAM 구조를 그린 개념도임. (A)는 RGB·skeleton 전이에서 kinematic·residual·motion latent를 뽑아 RGB decoder로 복원하고 cross-modal swap reconstruction을 거치는 과정을 보여줌. (B)는 두 latent를 branch dropout으로 world model에 조건화하는 pretraining을 보여줌. (C)는 robot action을 action adapter로 kinematic 공간에 매핑해 world model을 adaptation하는 과정을 보여줌. 측정 결과가 아니라 방법 구조를 그린 그림임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1490,14 +1420,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.31613" target="_blank">
-                        <img src="../../figures/2026-10-23/2610.31613.webp"
-                             alt="Progress Probes $P^2$: Lightweight Runtime Monitoring for Vision-Language-Action Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 왼쪽은 성공 시연에서 각 timestep에 progress label을 붙이는 과정을 보여줌. 가운데는 VLA activation에서 linear probe로 progress를 예측하는 구조를 보여줌. 오른쪽은 성공 rollout은 기대 progress 선을 따라가고 실패 rollout은 선에서 벗어나 detection boundary를 넘는다는 것을 보여주는 runtime monitor 개념도임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1571,14 +1493,6 @@
                 <div class="tldr">과거 프레임들로부터 다음 프레임 전체의 semantic embedding을 예측하는 self-supervised 사전학습 방법 VANE를 제안함. EPIC-KITCHENS-100 action anticipation에서 V-JEPA 2.1보다 mean-class recall@5가 7.1점 높은 45.5를 기록함.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.30724" target="_blank">
-                        <img src="../../figures/2026-10-23/2610.30724.webp"
-                             alt="Learning from Next-Frame Prediction: Towards Unified and Scalable Visual Representation Learning 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 위쪽은 V-JEPA가 masked video를 bidirectional attention으로 인코딩해 masked 영역 embedding을 예측하는 구조를 보여줌. 아래쪽은 VANE가 이전 frame들을 frame-causal attention으로 인코딩해 다음 frame 전체의 embedding을 예측하고 generative decoder로 patch를 복원하는 구조를 보여줌.</figcaption>
-                </figure>
                 
 
                 
@@ -1655,14 +1569,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.31423" target="_blank">
-                        <img src="../../figures/2026-10-23/2610.31423.webp"
-                             alt="FocusVLA: Future-Intent Guided Dynamic View Routing for Vision-Language-Action Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 전체 구조를 보여주는 개념도임. 왼쪽 패널은 과제 단계(접근·파지·이동·배치)마다 필요한 시점이 달라진다는 motivation을 보여주고, 가운데는 Future Intent Bridge와 Action Generation의 아키텍처를 보여줌. 오른쪽은 baseline이 고정된 view 비율을 쓰는 데 비해 FocusVLA는 단계에 따라 global/local 비율을 동적으로 바꾼다는 것과, 실로봇 성공률(59.4%, 71.7%, 85.0%)을 함께 보여줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1736,14 +1642,6 @@
                 <div class="tldr">4개 driving VLA에 reasoning 교란과 이미지 속 핵심 object 제거라는 counterfactual 개입을 가해 생성된 reasoning이 실제 trajectory를 얼마나 설명하는지 측정함. AutoVLA·ORION은 reasoning 내용보다 reasoning이 있다는 사실 자체에 더 크게 반응해서(카메라 블랭킹 대비 15.65% 대 3.26% ADE) reasoning이 action의 원인이라는 가정이 약하게만 성립함을 보임.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.30953" target="_blank">
-                        <img src="../../figures/2026-10-23/2610.30953.webp"
-                             alt="Measuring the Reasoning-Action Coupling in Driving Vision-Language-Action Models through Counterfactuals 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>ObjectClear가 트럭과 보행자 등 핵심 object를 지운 원본-편집본 비교 예시임. 왼쪽은 단일 뷰 편집 결과이고 오른쪽은 여러 카메라 뷰에서 같은 object가 일관되게 지워지는 것을 보여줌. 측정 결과가 아니라 counterfactual 생성에 쓴 object-removal 방법의 편집 품질을 보여주는 그림임.</figcaption>
-                </figure>
                 
 
                 
@@ -1821,14 +1719,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.30643" target="_blank">
-                        <img src="../../figures/2026-10-23/2610.30643.webp"
-                             alt="Asking Less, Adapting Better: Feedback-Efficient Test-Time Adaptation for Vision-and-Language Navigation 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>FETA 파이프라인을 그린 개념도임. trajectory 중 normalized entropy 변동이 큰 구간을 고름(trajectory-level selection). 그 안에서 entropy-gradient saliency가 가장 큰 step을 골라(step-level selection) binary feedback을 받음. 이 feedback과 policy 확신의 차이로 가중치를 매겨 directional entropy optimization을 적용하는 과정을 보여줌. 측정 결과가 아니라 방법 구조를 그린 그림임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1904,14 +1794,6 @@
                 <div class="tldr">FastHarness는 π0.5 policy를 감독하는 VLM reviewer(GPT-6 Astra)를 매 action chunk마다 부르지 않고, stage별 과거 성공·실패 기록으로 review 빈도를 점점 줄이는 harness임. 4개 manipulation task 평균에서 reviewer token 사용을 57.2% 줄이면서 성공률을 80%에서 97.19%로 올림.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.31427" target="_blank">
-                        <img src="../../figures/2026-10-23/2610.31427.webp"
-                             alt="FastHarness: Experience-Driven Review Scheduling for Vision-Language-Action Policies 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>FastHarness 파이프라인을 그린 개념도임. 위쪽은 stage·outcome·error를 담은 persistent experience를 참조해 review를 건너뛰는 fast path를 보여줌. 가운데는 매 chunk를 GPT-6가 review하는 기존 GPT-as-Policy loop를 보여줌. 아래쪽은 fault 발생 시 local repair와 waypoint 복귀를 거쳐 검증 후 복귀하는 error recovery path를 보여줌. 측정 결과가 아니라 방법 구조를 그린 그림임.</figcaption>
-                </figure>
                 
 
                 

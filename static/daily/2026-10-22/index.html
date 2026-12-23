@@ -477,6 +477,8 @@
                 
                 <select class="date-dropdown" onchange="if(this.value) location.href='../../daily/' + this.value + '/';">
                     
+                    <option value="2026-12-22" >2026-12-22</option>
+                    
                     <option value="2026-12-21" >2026-12-21</option>
                     
                     <option value="2026-12-18" >2026-12-18</option>
@@ -743,14 +745,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.29716" target="_blank">
-                        <img src="../../figures/2026-10-22/2610.29716.webp"
-                             alt="Reconstruction-Augmented Visuomotor Pre-Training of 3D-Grounded Bimanual Dexterity from RGB-Only Human Videos 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 전체 흐름을 그린 개요 그림으로, 위쪽은 RGB 사람 영상에서 장면 형상과 손 동작(빨간 손 mesh)을 복원한 예이고 가운데는 RGB와 depth 격자를 맞춰 양손 행동을 내는 과정임. 아래쪽은 실로봇 평가 과제 6개(꽃 건네기, 식물에 분무, 쓰레기 쓸기, 물 붓기, 가방 지퍼 열기, 여행 가방 싸기)의 시작 장면임.</figcaption>
-                </figure>
-                
 
                 
                 <figure class="paper-figure paper-video">
@@ -832,14 +826,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.28880" target="_blank">
-                        <img src="../../figures/2026-10-22/2610.28880.webp"
-                             alt="Real2Sem2Real: 3D Semantic Augmentations for Robot Learning from a Single Human RGB Demonstration 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 위에서부터 사람 RGB 영상과 물체 스캔을 cousin에 semantic alignment로 맞추는 단계, 과제 4개와 로봇 2대로 합성 데이터를 만드는 단계, fine-tuning한 VLA가 실제 xArm7과 Panda에서 과제를 수행한 장면을 보여 줌.</figcaption>
-                </figure>
-                
 
                 
                 <figure class="paper-figure paper-video">
@@ -920,14 +906,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.28814" target="_blank">
-                        <img src="../../figures/2026-10-22/2610.28814.webp"
-                             alt="T-WLA: Bridging Slow Vision and Fast Touch with a World-Language-Action Model 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>세 칸으로 된 개요 그림으로, 왼쪽 위는 촉각 유무로 나눈 사람 손 시연 데이터, 왼쪽 아래는 시간에 따라 색이 바뀌는 미래 손 자세 예측임. 오른쪽은 촉각이 있으면 달걀을 잡아 들고 없으면 접촉만 하거나 미끄러지는 로봇 장면과, 한 visual memory 아래에서 촉각 6번으로 action a1~a6를 고치는 구조도임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1004,14 +982,6 @@
                 <div class="tldr">고수준 VLM이 영상 증거가 보이는 순간 나중에 할 subtask를 미리 목록에 적어 두고, 실행할 때는 그 목록에서 꺼내 VLA에 넘기게 함. 기억이 필요한 조작 과제 모음 RoboMME의 평균 성공률을 가장 강한 baseline의 44.51%에서 56.05%로 올림.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.29329" target="_blank">
-                        <img src="../../figures/2026-10-22/2610.29329.webp"
-                             alt="Plan First, Act Later: Streaming Reasoning for Executable Memory in Robot Control 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>왼쪽은 방법 구조, 오른쪽은 성공률 막대그래프인 개요 그림으로, 왼쪽은 증거가 보인 t1에 'pick up the blue cube'를 subtask list에 미리 적어 t2에 VLA로 넘기는 과정임. 오른쪽 막대그래프는 시뮬레이션과 실로봇에서 PAL이 가장 강한 baseline보다 각각 11.5, 15.8퍼센트포인트 높은 성공률을 보임.</figcaption>
-                </figure>
                 
 
                 
@@ -1095,14 +1065,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.29866" target="_blank">
-                        <img src="../../figures/2026-10-22/2610.29866.webp"
-                             alt="GeoMem-VLA: Internalizing 3D Scene Understanding into Temporal Memory for Vision-Language-Action Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>방법 구조와 성능 요약을 한데 그린 개요 그림으로, 위쪽은 수건에 가려진 사과 위치를 기억해 집는 예시이고 가운데는 GeoPlan token 학습(학습 때만 사용)과 memory 검색·gate 융합으로 행동을 내는 부분임. 아래쪽 막대그래프는 LIBERO, RoboTwin, 실로봇에서 기존 VLA와 성공률을 비교함.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1177,14 +1139,6 @@
                 <div class="tldr">video와 action을 함께 예측하는 world action model에 손목 힘·토크 센서 값을 입력과 출력으로 넣어, 동작과 그때 받을 접촉력을 짝지어 예측하게 함. 면당 틈이 1mm인 사각 peg 끼우기 성공률이 힘 정보 없는 모델의 25%에서 70%로 오름.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.30117" target="_blank">
-                        <img src="../../figures/2026-10-22/2610.30117.webp"
-                             alt="CW-WAM: A Structured Contact-Wrench World Action Model for Force-Sensitive Manipulation 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림으로, 영상·언어·로봇 상태와 action-wrench 이력, 긴 wrench 기억이 Causal DiT로 들어가 video·action·wrench를 함께 denoising함. 오른쪽은 예측된 action chunk와 wrench chunk가 slow-fast 동작·힘 제어로 로봇 실행에 쓰이는 흐름임.</figcaption>
-                </figure>
                 
 
                 
@@ -1267,14 +1221,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.29264" target="_blank">
-                        <img src="../../figures/2026-10-22/2610.29264.webp"
-                             alt="Training in Deployment: Human-in-the-loop Online Post-Training for Robot Manipulation 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 TIDE 시스템 구조를 그린 그림임. 양팔 UR5e와 다중 카메라 환경, 사람 개입과 policy 실행이 오가는 client, 언어와 provenance를 받아 video model과 action expert를 학습하고 다시 배포하는 server/learner의 순환을 보여 줌.</figcaption>
-                </figure>
-                
 
                 
                 <figure class="paper-figure paper-video">
@@ -1354,14 +1300,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.28990" target="_blank">
-                        <img src="../../figures/2026-10-22/2610.28990.webp"
-                             alt="Doob-Based Generative Policy Optimization 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과 그림으로, diffusion policy 방법들의 MuJoCo 10개 과제 학습 곡선(4M step, seed 3개 평균, 음영은 표준편차)을 보여 줌. DoobPPO(파랑)는 HalfCheetah·Humanoid·Ant에서 상위권이지만 두 Inverted Pendulum 과제에서 중간에 return이 크게 내려가는 구간이 있고, DoobGRPO(빨강)는 HalfCheetah·Ant·Hopper에서 낮게 머무름.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1434,14 +1372,6 @@
                 <div class="tldr">world model과 robot policy가 공유할 frozen 시각 encoder ALPS를 정지 이미지와 텍스트만으로 학습함. 한 벌의 patch token이 물체 상태, 언어 정렬, 픽셀 복원을 함께 지원하고, LIBERO 물체 상태 probe의 상대 오차(Stage 1 = 1.000)는 ViT-B 중 가장 낮은 0.829로, 3.5배 큰 V-JEPA 2-L과 같음.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.30120" target="_blank">
-                        <img src="../../figures/2026-10-22/2610.30120.webp"
-                             alt="ALPS: Visual State Encoders for World Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림으로, 위쪽은 이미지-캡션 쌍에 네 목적함수(contrastive, captioning, reconstruction, correspondence)를 쓰는 Stage 1임. 아래쪽은 변형 crop을 본 student가 predictor와 geometry query로 고정 teacher의 깨끗한 crop token을 맞히는 Stage 2임.</figcaption>
-                </figure>
                 
 
                 
@@ -1520,14 +1450,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.30097" target="_blank">
-                        <img src="../../figures/2026-10-22/2610.30097.webp"
-                             alt="AtomicRL: Atomic Reinforcement Learning for Long-Horizon Robotic Manipulation 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 휴지와 장난감 차를 통에 넣는 과제를 하위 과제 4개로 나누고, 3개 성공 뒤 마지막 과제가 실패할 때 경계에서 κ로 신호 전달을 줄이는 SAPO와 PCC, 탐색 조절, 실제 장면을 병렬 시뮬레이션으로 옮기는 Real2Sim2Real 흐름을 함께 보여 줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1605,14 +1527,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.29560" target="_blank">
-                        <img src="../../figures/2026-10-22/2610.29560.webp"
-                             alt="From VLM Planners to Robotic Agents: Self-Evolving Harnesses for History-Dependent Manipulation 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림으로, 위쪽은 버튼을 세 번 누를 때 같은 장면이라도 1/3 완료면 누르고 3/3 완료면 멈춰야 함을 보임. 아래쪽은 왼쪽부터 기억 붙인 VLA, VLM planner 계층 구조, SERA(context를 고치는 harness와, rollout 결과로 harness 수정안을 골라 반복하는 절차) 순서로 그림.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1689,14 +1603,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.29232" target="_blank">
-                        <img src="../../figures/2026-10-22/2610.29232.webp"
-                             alt="Think-Capture: Active 3D Geometry Acquisition for Spatial Reasoning in Vision-Language Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 두 방식을 비교한 개념도임. 왼쪽은 질문과 무관하게 2D·3D token을 섞어 거울이 뒤에 있다고 틀리는 기존 방식이고, 오른쪽은 Stage 1에서 거울과 사진 2의 위치를 요청한 뒤 3D 정보를 받아 앞 왼쪽이라고 맞히는 Think-Capture임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1770,14 +1676,6 @@
                 <div class="tldr">VLA post-training에서 사람이 하던 개입(실패한 실행을 넘겨받아 고치는 일)을 시뮬레이션에서 자동으로 하는 프레임워크 SimPT를 만듦. 과제 단계를 추적하는 그래프로 복구 시도 횟수를 75.0% 줄였고, 이 틀에서 다듬은 RECAP 변형은 실로봇 랜선 꽂기 성공률을 72%에서 96%로 올림.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.29161" target="_blank">
-                        <img src="../../figures/2026-10-22/2610.29161.webp"
-                             alt="SimPT: An Automated Simulation Framework for Intervention-Based VLA Post-Training 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 SimPT의 전체 흐름을 그린 개념도로, Progress Graph 생성과 보정(A), 실패 시 snapshot 복원과 cuRobo 복구로 만드는 데이터 수집(B), 알고리즘 개발 반복(C, 곡선은 개략도)을 차례로 보임. D칸에는 RECAP 대비 RECAP-CF-LPF의 성공률(시뮬레이션 76.50%에서 79.36%, 실로봇 72%에서 96%)을 적음.</figcaption>
-                </figure>
                 
 
                 
@@ -1855,14 +1753,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.29168" target="_blank">
-                        <img src="../../figures/2026-10-22/2610.29168.webp"
-                             alt="How Representational Priors Shape Generalization in World Action Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>네 열은 원본 LIBERO 장면, FLUX.2 편집 결과, OmniGen2 편집 결과, LIBERO-Plus의 실제 변형 장면이고, 세 행은 배경·조명·센서 blur 변화임. 이미지 편집 backbone이 이런 시각 변화를 zero-shot으로 이미 만들 수 있다는 동기를 보이는 예시이며, policy 성능 측정 결과는 아님.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1937,14 +1827,6 @@
                 <div class="tldr">로봇이 처음 보는 실내를 탐색하며 3DGS 지도를 만들 때, 다음 시점을 고르는 기준에 SAM·CLIP으로 잰 의미적 새로움을 더함. Replica 8개 장면에서 텍스트 질의 분할 평균 mIoU가 기하만 보는 탐색의 33.3%에서 34.6%로 오름.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.29374" target="_blank">
-                        <img src="../../figures/2026-10-22/2610.29374.webp"
-                             alt="AOV-GS: Active Open-Vocabulary Semantic Mapping with 3D Gaussian Splatting 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 시스템 구조를 그린 그림으로, 위쪽 online 단계에서는 Habitat RGB-D, SplaTAM 지도, planner, SAM·CLIP embedding bank, RRT 이동이 반복됨. 아래쪽 offline 단계에서는 language field를 학습하고 "chair" 같은 텍스트로 새 시점 분할을 질의함.</figcaption>
-                </figure>
                 
 
                 
