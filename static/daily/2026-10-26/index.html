@@ -477,6 +477,8 @@
                 
                 <select class="date-dropdown" onchange="if(this.value) location.href='../../daily/' + this.value + '/';">
                     
+                    <option value="2026-12-25" >2026-12-25</option>
+                    
                     <option value="2026-12-24" >2026-12-24</option>
                     
                     <option value="2026-12-23" >2026-12-23</option>
@@ -750,14 +752,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.31762" target="_blank">
-                        <img src="../../figures/2026-10-26/2610.31762.webp"
-                             alt="See What I Need, Dream What I Want: A Navigation Foundation Model on a Self-Constructed Representation Space 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>왼쪽은 실내에서 사족보행 로봇이 사람을 따라가는 실제 장면과, 예측 latent에서 사후로 읽어 낸 semantics, occupancy, target annotation, motion 그림임. 오른쪽 위는 지시문과 관측이 Representation Residuals와 LLM을 거쳐 latent를 만든 뒤 planning head로 가는 방법 구조도이고, 오른쪽 아래는 8개 benchmark에서 이 방법과 baseline의 보고 점수를 비교한 막대 그래프임.</figcaption>
-                </figure>
-                
 
                 
                 <figure class="paper-figure paper-video">
@@ -836,14 +830,6 @@
                 <div class="tldr">한 transformer가 이미지·텍스트·camera pose·depth·optical flow를 모두 생성하고 읽게 해서, 중간 표현을 스스로 만들어 이어 붙이는 추론(stream of thought)을 가능하게 함. 물체를 가상으로 옮겼을 때의 움직임 예측(FlowBench-Sim)에서 정확도 56.4%로, 이미지 편집 baseline 최고치 16.4%와 모듈형 expert pipeline 50.8%보다 높음.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.32177" target="_blank">
-                        <img src="../../figures/2026-10-26/2610.32177.webp"
-                             alt="$Ψ$-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림으로, (A)는 RGB·camera·depth·flow·point·text를 한 모델이 주고받는 여러 과제를 보여 줌. (B)는 camera 추정이나 depth·flow를 거쳐 상상한 장면에서 답하는 두 예시이고, (C)는 policy가 notation을 골라 로봇 영상 질문에 답하는 과정임.</figcaption>
-                </figure>
                 
 
                 
@@ -927,14 +913,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.32676" target="_blank">
-                        <img src="../../figures/2026-10-26/2610.32676.webp"
-                             alt="Retiming Robot Demonstrations with a Learned Speed Prior 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>실로봇 과제 5개(컵 쌓기, 수건 접기, 쓰레기 치우기, 바나나 놓기, 큐브 놓기)마다 왼쪽에 시작 장면, 오른쪽에 목표 장면, 아래에 과제 instruction을 보여 주는 그림임. 왼쪽 3개는 handheld YUBI 시연으로 fine-tuning한 과제, 오른쪽 2개는 zero-shot 과제이고, 측정 결과는 담겨 있지 않음.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1012,14 +990,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.31845" target="_blank">
-                        <img src="../../figures/2026-10-26/2610.31845.webp"
-                             alt="EgoForesight: Effectively Scaling Policy Learning with Noisy Egocentric Actions 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아닌 방법 개요도로, 왼쪽은 학습 데이터 구성과 세 가지 오차 원인, 오른쪽 위는 VLM·vision·action expert 구조, 아래는 깨끗한 미래를 보는 EMA teacher가 student에 feature를 전달하는 과정임. 가운데 위는 신뢰도가 낮은 출처일수록 action의 flow matching noise 시점을 noise가 센 쪽(1 근처)에서 더 자주 뽑는 Beta 분포임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1095,14 +1065,6 @@
                 <div class="tldr">배포할 20-DoF 로봇 손을 그대로 손에 들고 몇 가지 skill로 손가락을 조작해 dexterous demonstration을 모으는 장치를 만듦. 손에 보낸 명령값으로 학습한 policy의 과제 3개 평균 최종 성공률은 64%로, 측정 관절값으로 학습한 policy의 11%보다 높음.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.32969" target="_blank">
-                        <img src="../../figures/2026-10-26/2610.32969.webp"
-                             alt="DexPort: A Hand-Held Skill Interface for Dexterous Hand Data Collection 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 장치 구조를 그린 그림임. (a)는 손-카메라 모듈을 Quest 컨트롤러에 붙여 수집하고 로봇 손목에 옮겨 배포하는 구조, (b)는 손잡이를 무게중심 가까이 옮긴 재설계, (c)는 컨트롤러 버튼과 조이스틱에 엄지, 쥐기, 회전 skill을 배정한 방식을 보여 줌.</figcaption>
-                </figure>
                 
 
                 
@@ -1186,14 +1148,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.32093" target="_blank">
-                        <img src="../../figures/2026-10-26/2610.32093.webp"
-                             alt="DiscoDemo: Discovering Efficient and Diverse Robot Demonstrations for Imitation Learning 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>왼쪽 세 칸은 단일 풀이, 기존 시연 주변 증강, 여러 성공 풀이 발견을 궤적 곡선으로 비교한 개념도이며 측정 결과가 아님. 오른쪽 막대는 시뮬레이션 4개 과제 평균 성공률로, DiscoDemo 62%, P-RFCL 40%, MimicGen(MG) 39%, 사람 시연 20개(H20) 2%를 보여 줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1269,14 +1223,6 @@
                 <div class="tldr">학습 없이 쓰는 frontier VLM planner의 memory를, 시스템이 쓰는 실행 기록과 모델이 고르는 이미지로 나눈 LogLook을 제안함. memory만 바꾼 비교에서 note-only memory와 비슷한 성공률(92.6% 대 91.4%)을 내면서 episode당 token을 43% 줄임.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.32348" target="_blank">
-                        <img src="../../figures/2026-10-26/2610.32348.webp"
-                             alt="LogLook: Execution-Grounded Memory for Frontier-Model Robot Planners 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. MoveCube 한 episode에서 관측과 지시문이 고정된 GPT-6 Astra로 들어가 note와 action JSON이 나오고, memory가 시스템이 쓰는 실행 로그·note history와 모델이 고르는 gated frame·시연 구간으로 나뉘어 있음.</figcaption>
-                </figure>
                 
 
                 
@@ -1354,14 +1300,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.32431" target="_blank">
-                        <img src="../../figures/2026-10-26/2610.32431.webp"
-                             alt="When to Stop Penalizing Actions? Martingale GRPO for VLA Reinforcement Learning 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>RoboTwin hammer 과제의 성공 rollout(위)과 실패 rollout(아래)을 chunk별 장면으로 비교한 예시 그림이며 측정 결과는 아님. 실패 rollout은 chunk 2에서 망치를 놓치고(빨간 원), chunk 5와 7에서 회복을 시도하다 step 예산이 끝나는 모습을 보여 줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1436,14 +1374,6 @@
                 <div class="tldr">언어로 다음 subtask를 정하는 reasoner와 그 결과를 영상으로 그리는 generator를 번갈아 돌려, 긴 과제의 계획을 영상으로 이어 만드는 16B 통합 모델을 제시함. 장기 시각 계획 benchmark Rynn-VP 종합 점수를 기반 모델 Cosmos 3 Nano의 45.05에서 54.80으로 올림.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.32965" target="_blank">
-                        <img src="../../figures/2026-10-26/2610.32965.webp"
-                             alt="RynnUnify: Towards Unified Embodied Brain 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>논문 첫 그림으로 공개 embodied 이해 benchmark 6종(평균 57.9), Rynn-VP(54.80)와 가방 싸기 계획 예시, Rynn-GEU(50.0), RoboCasa(51.5%), Astribot S1(46.7%)의 대표 수치를 모은 요약임. 로봇 사진은 AI로 다듬은 예시 그림이라고 표시되어 있음.</figcaption>
-                </figure>
                 
 
                 
@@ -1521,14 +1451,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.32941" target="_blank">
-                        <img src="../../figures/2026-10-26/2610.32941.webp"
-                             alt="If at First You Don't Succeed, Backtrack: Lightweight Recovery for Frozen VLAs 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 Backtrack의 방법 구조를 그린 개념도임. 고정된 VLA 옆의 실패 예측 head가 P(failure) > t를 판정하고, controller가 policy 행동과 achieved motion buffer에서 나온 역방향 행동 중 하나를 로봇에 보내는 흐름을 보여 줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1602,14 +1524,6 @@
                 <div class="tldr">긴 조작 과제의 진행도를 물체 단위 subtask와 동작별 가중 점수로 정의해 annotation 기준을 통일하고, 미래 영상 예측과 함께 학습한 progress critic NimCritic을 만듦. VPB(Video Progress Benchmark)에서 과제 완료 판정 정확도(TSA)가 GPT-6-Sol 기반 GVL의 0.50에서 0.82로 오름.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.32776" target="_blank">
-                        <img src="../../figures/2026-10-26/2610.32776.webp"
-                             alt="Predictive Long-Horizon Progress Modeling with Action-Aware Quantification 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 NimCritic 학습 구조를 그린 그림으로, video DiT와 progress DiT가 mask가 걸린 mixed attention을 공유함. 왼쪽 아래에 이전 진행도를 바꿔 넣는 Historical Progress Perturbation, 오른쪽에 video feature h를 정답·교란 곡선과 맞추는 Video–Progress Alignment가 있음.</figcaption>
-                </figure>
                 
 
                 
@@ -1687,14 +1601,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.32855" target="_blank">
-                        <img src="../../figures/2026-10-26/2610.32855.webp"
-                             alt="Regularised RL improves sim-to-real transfer 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>실로봇에서 perturbation을 준 상태의 결과 사진으로, 윗줄은 Franka Lift(무거운 큐브), 아랫줄은 관측 noise를 넣은 ANYmal-D 계단 오르기임. PPO·FastTD3 칸은 큐브를 못 잡거나 발이 계단에 걸린 장면(failure), SAC·SMM-AC 칸은 성공 장면(success)으로 표시됨.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1771,14 +1677,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.32222" target="_blank">
-                        <img src="../../figures/2026-10-26/2610.32222.webp"
-                             alt="ACWM-RM: A Reference-Free Reward Model from Complementary Mismatch Preferences 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림으로, 위쪽은 행동을 교란한 action-mismatch 쌍과, world model 4개가 만든 영상끼리 비교하는 video-mismatch 쌍의 구성 과정임. 아래쪽은 V-JEPA 2.1 encoder, dynamics predictor, patch-weighted score head를 거쳐 scalar score를 내는 ACWM-RM 구조임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1852,14 +1750,6 @@
                 <div class="tldr">OpenVLA 내부 activation을 sparse autoencoder로 쪼개어, 실패를 되돌릴 수 없는 시점 전에 예측하고 성공·실패와 연결된 행동 패턴을 VLM으로 설명함. 되돌릴 수 없는 시점 전 구간에서 실패와 성공을 가르는 AUROC가 0.71임.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.32208" target="_blank">
-                        <img src="../../figures/2026-10-26/2610.32208.webp"
-                             alt="Do VLAs Know They Will Fail? Interpretable Success and Failure Patterns in Physical AI Systems 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>LIBERO-10의 moka pot 두 개를 stove에 올리는 과제의 실패 궤적에서 SAE 특징 480의 40-step 평균 activation을 시간축으로 그린 그림임. 54~132 step 구간(분홍 음영)에서 activation이 0 근처에서 약 2로 오르고, 위의 다섯 frame은 이 구간에서 팔이 moka pot 근처에 머무는 장면을 보여 줌.</figcaption>
-                </figure>
                 
 
                 
@@ -1936,14 +1826,6 @@
                 <div class="tldr">로봇 시연 데이터를 영상 없이 관절·말단 운동 기록만으로 subtask 단위로 자르고 이름을 붙이는 KiRoSe를 제안함. 학습에 안 쓴 과제 200개 episode에서 경계 F1(±1초)이 다른 운동 tokenizer의 0.41~0.42에서 0.63으로 오름.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.31801" target="_blank">
-                        <img src="../../figures/2026-10-26/2610.31801.webp"
-                             alt="KiRoSe: Using Kinematic Data for Efficient Segmentation of Robot Demonstrations 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법의 개념을 그린 그림임. 양팔 들기, 물건 건네기, 한 팔 집기, 한 팔 놓기의 말단 궤적과 그리퍼 개폐 조건을 보이고, 각 동작이 몇 개의 SMT 번호(k432, k134 등)로 압축됨을 표시함.</figcaption>
-                </figure>
                 
 
                 
