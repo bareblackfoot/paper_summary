@@ -477,6 +477,8 @@
                 
                 <select class="date-dropdown" onchange="if(this.value) location.href='../../daily/' + this.value + '/';">
                     
+                    <option value="2026-12-29" >2026-12-29</option>
+                    
                     <option value="2026-12-25" >2026-12-25</option>
                     
                     <option value="2026-12-24" >2026-12-24</option>
@@ -750,14 +752,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.35636" target="_blank">
-                        <img src="../../figures/2026-10-27/2610.35636.webp"
-                             alt="Adapt for Planning, Not just Prediction: Optimistic Test-Time World Model Adaptation 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 아래 실행 줄에서는 world model이 상상 rollout으로 행동을 골라 환경에서 실행함. 위 적응 줄에서는 buffer의 예측 손실과 후보 rollout의 optimistic 손실을 더해 world model을 갱신하고, 다시 계획하는 순환을 보여 줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -833,14 +827,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.34663" target="_blank">
-                        <img src="../../figures/2026-10-27/2610.34663.webp"
-                             alt="Video World Models Need Predictable Latents 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 왼쪽 단계는 temporal objective와 과거 frame을 참조하는 decoder로 autoencoder를 fine-tuning함. 가운데는 고정한 encoder의 latent로 world model을 학습하고, 오른쪽은 첫 frame과 action 열로 미래 frame을 생성함.</figcaption>
-                </figure>
-                
 
                 
 
@@ -914,14 +900,6 @@
                 <div class="tldr">고정된 VLA가 긴 과제를 한 번 시도하면 coding agent가 쓴 프로그램이 완료 여부를 검사하고, 실패하면 짧은 skill만 배운 별도 VLA가 남은 단계를 끝내게 함. full-task VLA 가중치를 바꾸지 않고 π0.5의 LIBERO-Long 성공률을 93.6%에서 96.2%로 올림.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.34108" target="_blank">
-                        <img src="../../figures/2026-10-27/2610.34108.webp"
-                             alt="RoboDuo: Attempt, Check and Atomic Recovery through Code for Vision-Language-Action Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과 요약과 방법 구조를 한 장에 묶은 개요 그림으로, 가운데에 coding agent 작성, full-task VLA 실행, 완료 검사, atomic VLA 복구의 순환을 그림. 왼쪽은 기존 VLA, dual system, code-as-policy의 한계를, 오른쪽 막대는 LIBERO, LIBERO-PRO, 실로봇에서 고정된 base 대비 성공률 증가를 보여 줌.</figcaption>
-                </figure>
                 
 
                 
@@ -997,14 +975,6 @@
                 <div class="tldr">world model로 robot policy를 평가할 때 성공률만 맞추는지, 실패의 유형·단계·조건까지 맞추는지를 따로 재는 benchmark WorldFailBench를 만듦. world model 7개를 시험한 결과, RoboTwin 실패 경계 비교 420건 중 95.2%에서 장면 변화에 따른 성공률 변화 폭을 실제보다 작게 예측함.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.33565" target="_blank">
-                        <img src="../../figures/2026-10-27/2610.33565.webp"
-                             alt="WorldFailBench: Do World Models Understand Policy Failures? 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 문제를 설명하는 개념도임. 옷 담기 과제의 실제 프레임으로 실패 유형이 다른 경우(A: 천을 놓침 대 바구니를 잡으려 함)와 실패 단계가 다른 경우(B: 배치 대 운반)를 보이고, C는 바구니 위치 변화에 따른 성공률 곡선을 schematic으로 그림.</figcaption>
-                </figure>
                 
 
                 
@@ -1083,14 +1053,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.36013" target="_blank">
-                        <img src="../../figures/2026-10-27/2610.36013.webp"
-                             alt="OmniBrain-0: A Unified Agentic Model for Embodied Intelligence 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 위쪽은 embodied pretraining, 도메인별 전문가 distillation, reverse KL 기반 통합의 세 단계이고, 아래쪽은 Meta-Agent가 reminder를 고치고 검증된 궤적을 모아 다시 학습하는 RSI 순환임. 오른쪽 radar chart는 다섯 benchmark에서 baseline, OmniBrain-0, GPT-5.6-Sol의 성공률을 함께 보여 줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1168,14 +1130,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.34356" target="_blank">
-                        <img src="../../figures/2026-10-27/2610.34356.webp"
-                             alt="RynnVLA-Latent: Scaling Robotic Manipulation Foundation Models with 3D-Grounded Latent Actions 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>사전학습 영상 묶음의 구성을 정리한 그림이며, 측정 결과가 아니라 데이터 통계를 보여 줌. 사람 영상 39.64%, 실로봇 39.97%, 시뮬레이션 20.38%의 비율과 데이터셋별 시간(HowTo100M 7,633시간이 가장 많음), 과제 문장의 물체·동작 단어 구름이 담겨 있음.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1252,14 +1206,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.33158" target="_blank">
-                        <img src="../../figures/2026-10-27/2610.33158.webp"
-                             alt="Gaussian Episodic Memory for Long-Term Spatiotemporal Reasoning 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 GEMS의 방법 구조를 그린 그림임. 왼쪽은 관측 RGB와 이전 지도 렌더링을 비교해 change mask를 얻고 Add, Remove, Refine으로 Gaussian을 고치는 과정이고, 오른쪽은 LLM planner가 memory 도구로 근거를 모아 답하는 과정임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1333,14 +1279,6 @@
                 <div class="tldr">VGGT는 camera pose가 틀려도 이를 알려 주는 uncertainty를 내지 않지만, 고정된 내부 feature에 linear probe를 붙이면 pose 실패를 읽어 낼 수 있음을 보임. 처음 보는 HardMatch 범주에서 실패 예측 ROC-AUC가 VGGT 자체 confidence의 79.7%보다 높은 93.5%임.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.35806" target="_blank">
-                        <img src="../../figures/2026-10-27/2610.35806.webp"
-                             alt="Does VGGT Know What It Does Not Know? 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>HardMatch 이미지 쌍 다섯 개에서 위는 첫 이미지의 대응점, 아래는 VGGT 예측 camera로 그린 epipolar line을 보여 줌. 각 쌍 아래에 VGGT confidence 백분위, probe 실패 확률, epipolar 오차 중앙값이 적혀 있고, 자신 있게 틀린 세 쌍은 probe가 잡고 한 쌍(e)은 놓친 사례임.</figcaption>
-                </figure>
                 
 
                 
@@ -1418,14 +1356,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.35850" target="_blank">
-                        <img src="../../figures/2026-10-27/2610.35850.webp"
-                             alt="OSWAM: An Effective World Action Model with One-Step Action Generation 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>OSWAM 전체 구조를 그린 개념도로, 측정 결과가 아니라 방법 구조를 그린 그림임. 왼쪽 Action DiT, 가운데 AIT·SIT token, 오른쪽 video token이 attention으로 이어지고, Action·Auxiliary·Feature Distillation·Video Latent loss가 어디에 걸리는지 표시됨.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1501,14 +1431,6 @@
                 <div class="tldr">streaming VLM 기반 VLN agent에 크기가 고정된 episodic memory를 붙이고, memory만 보고 지나온 경로를 설명하게 하는 보조 과제로 그 memory를 학습시킴. 공식 R2R/RxR 궤적만 쓰는 조건에서 RxR-CE 성공률을 직전 최고 방법 JanusVLN의 51.4%에서 55.4%로 올림.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.35066" target="_blank">
-                        <img src="../../figures/2026-10-27/2610.35066.webp"
-                             alt="MemVLN: Streaming Episodic Memory for Vision-Language Navigation 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>논문 첫 그림으로, 왼쪽은 복도에서 sink까지 가라는 지시를 받은 G1 휴머노이드와 점선 경로를 보여 줌. 가운데는 token 압축 memory, KV buffer memory와 저자의 latent episodic memory(memory bank에서 perceiver가 memory token을 뽑는 구조)를 비교한 개념도임. 오른쪽 막대그래프는 RxR에서 base 대비 성공률 49 대 55, 도착 오차 6.9m 대 5.6m를 보여 줌. 지시 유형별 base 대비 성공률 상승폭도 함께 나타내며, 되돌아가기 지시 episode에서 최대 9.7퍼센트포인트임.</figcaption>
-                </figure>
                 
 
                 
@@ -1589,14 +1511,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.35607" target="_blank">
-                        <img src="../../figures/2026-10-27/2610.35607.webp"
-                             alt="VaLoP: Value Gradient Lookahead and Pullback for Reward-Guided Diffusion 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과를 담은 그림임. (a)는 2차원 mixture toy에서 각 방법의 샘플과 target 분포와의 MMD²를 보이며, VaLoP가 0.084로 DPS 0.180, StitchVM 0.263, AGF 0.377보다 낮음. (b)는 noise level별 exact value gradient와의 cosine으로, 가장 높은 noise 구간에서 VaLoP만 0.9 이상을 유지함. (c)는 SD3.5-Medium에서 guided step 하나의 HPSv2 gain이며, VaLoP는 중간 noise에서 가장 크고 DPS·StitchVM은 높은 noise에서 낮음.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1671,14 +1585,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.34593" target="_blank">
-                        <img src="../../figures/2026-10-27/2610.34593.webp"
-                             alt="What Does World Modeling Actually Improve in Robot Action Learning? 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>논문의 개요 그림으로, (a)는 λ_video를 0과 1로만 바꾼 두 학습 설정의 구조를 그린 도식임. (b)는 stack blocks two에서 cluster 비중 90.4%와 90.0%, cluster 안 성공률 50.2%와 89.5%를 적은 산점도임. 점 위치는 설명용으로 그린 것이고, 적힌 비중·성공률 숫자만 측정값임. (c)는 네 평가 조건별 성공률 차이 막대그래프, (d)는 π0.5 세 변형의 성공률 82.94%, 89.19%, 86.97% 막대그래프임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1752,14 +1658,6 @@
                 <div class="tldr">World action model(WAM: video world model과 action 예측을 함께 학습하는 robot policy)의 action 예측에 world model 앞쪽 24개 층만 쓰고, 층별 합성 가중치와 action gradient를 조정함. LIBERO 평균 성공률 99.0%(Fast-WAM 97.6%)를 내면서 action chunk당 추론 시간을 Fast-WAM의 336.7ms에서 49.7ms로 줄임.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.33941" target="_blank">
-                        <img src="../../figures/2026-10-27/2610.33941.webp"
-                             alt="TurboWAM: Learning What Matters for Fast World Action Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. video world model의 DiT block 1부터 m까지의 key/value를 K/V bank에 모아 합친 뒤 action head로 보내는 경로를 초록 화살표로 그림. 미래 관측 생성(video head)과 action supervision 경로는 학습 때만 쓰는 빨간 화살표로 구분함.</figcaption>
-                </figure>
                 
 
                 
@@ -1837,14 +1735,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.33685" target="_blank">
-                        <img src="../../figures/2026-10-27/2610.33685.webp"
-                             alt="EXE: Egocentric Cross-Embodiment Pretraining via Factorized Latent Actions for VLA Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 Stage 1 factorized action tokenizer의 구조를 그린 그림임. 사람 action(102차원)과 로봇 action(20차원)이 각각 shared·specific encoder로 나뉨. 3D 손목과 end-effector 위치는 가운데 shared codebook으로, 회전·관절·gripper는 양쪽의 domain별 codebook으로 가는 흐름을 보여 줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1920,14 +1810,6 @@
                 <div class="tldr">겉모습으로 알 수 없는 물체 성질(움직이는지, 펜에 잉크가 있는지 등)을 밀기·써 보기 같은 상호작용으로 확인하면서 계획을 이어 가는 TAMP 방법임. 실행 중 계획이 어긋나면 남은 계획을 버리지 않고 끊긴 부분만 다시 이어, 어려운 용기 과제의 전체 소요 시간을 매번 처음부터 다시 계획하는 방식 대비 약 65% 줄임.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.33959" target="_blank">
-                        <img src="../../figures/2026-10-27/2610.33959.webp"
-                             alt="I Won't Know Until I Try: Interactive Information Gathering for Long-Horizon Manipulation 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>Franka 로봇팔이 종이 위에 펜으로 선을 그어 잉크가 나오는지 시험하는 실로봇 사진임. 빨간 원과 확대 사진은 그리퍼가 쥔 펜과 종이에 남은 선을 보여 줌.</figcaption>
-                </figure>
                 
 
                 

@@ -477,6 +477,8 @@
                 
                 <select class="date-dropdown" onchange="if(this.value) location.href='../../daily/' + this.value + '/';">
                     
+                    <option value="2026-12-29" >2026-12-29</option>
+                    
                     <option value="2026-12-25" >2026-12-25</option>
                     
                     <option value="2026-12-24" >2026-12-24</option>
@@ -751,14 +753,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.38388" target="_blank">
-                        <img src="../../figures/2026-10-29/2610.38388.webp"
-                             alt="ELEVATE: Agentic Controller Acquisition from Task Failure for Quadrupedal Manipulation 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>실제 로봇 사진과 시뮬레이션 화면으로 개념을 보여 주는 그림이며, 측정 결과가 아니라 방법의 흐름을 그린 그림임. 왼쪽은 기존 skill로 바닥의 물병을 집는 장면이고, 오른쪽은 선반에 놓기 과제에서 능력이 없다고 판단한 뒤 시뮬레이션에서 벽 짚는 controller를 학습해 실제 로봇이 벽을 짚고 병을 선반에 놓는 장면임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -832,14 +826,6 @@
                 <div class="tldr">MLLM이 수치 좌표 없이 장면 속 자(ruler)와 RGB만 보고 카메라를 직접 움직이며, 연속 충돌·정역학 검사 아래 6-DoF 동작을 내게 하는 benchmark SpaceAct를 만듦. 상위 3개 모델에 정답 고수준 계획을 줘도 episode당 충돌은 5.2회 그대로였고, 정확한 3D 상태를 더하자 0.5회로 줄어 병목이 3D grounding 쪽에 있음을 보임.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.38405" target="_blank">
-                        <img src="../../figures/2026-10-29/2610.38405.webp"
-                             alt="SpaceAct: Benchmarking 3D Spatial and Temporal Reasoning via Closed-Loop Action and Active Perception 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>위쪽 (a)는 GPT-6 Astra가 M1-L5(물체를 여러 벽의 구멍으로 통과시키는 과제)를 69회 관찰, 17회 이동, 충돌 1회로 푼 episode와, 회전이 0.5°에서 막힌 뒤 되돌리고 다시 보는 장면을 보여 줌. (b)는 상위 3개 모델의 조건별 평균 점수와 episode당 충돌 막대이고, 아래쪽 막대는 10개 모델의 주 평가 점수와 성공률임.</figcaption>
-                </figure>
                 
 
                 
@@ -917,14 +903,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.38027" target="_blank">
-                        <img src="../../figures/2026-10-29/2610.38027.webp"
-                             alt="METATRON: A Promptable Whole-Body Execution Layer for Humanoids 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>고정된 METATRON policy 하나에 보행, 기어가기 style, 회복, 원격 조작, 앞구르기 tracking, 의자 앉기 prompt가 연결된 구성을 그림. 칸 색으로 각 모드가 지정하는 목표 성분과 비워 두는 성분을 나타낸 개념도이며 측정 결과가 아님.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1000,14 +978,6 @@
                 <div class="tldr">VLN-CE에서 언어 조건 planner와 primitive action executor를 같은 on-policy rollout으로 함께 RL 학습하는 계층형 방법 MATCH를 만듦. RxR-CE val-unseen 성공률을 같은 0.5B 크기의 이전 방법 Revisiting의 62.3%에서 67.7%로 올림.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.38248" target="_blank">
-                        <img src="../../figures/2026-10-29/2610.38248.webp"
-                             alt="MATCH: Execution-Aware Hierarchical Reinforcement Learning for Vision-and-Language Navigation in Continuous Environment 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 문제 설정과 방법 구조를 그린 개념도임. teleport로 실행을 무시하는 방식, executor를 고정해 planner가 오른쪽 문으로 돌아가는 방식, planner와 executor가 함께 적응해 왼쪽 문을 지나는 MATCH를 세 칸으로 비교함.</figcaption>
-                </figure>
                 
 
                 
@@ -1086,14 +1056,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.38000" target="_blank">
-                        <img src="../../figures/2026-10-29/2610.38000.webp"
-                             alt="Self-Labeled Preference Transfer for Steerable Robot Manipulation 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 문제 설정을 그린 개념도임. 한 과제에 여러 사용자 preference가 있을 수 있음을 보이고, 바닥을 잡으라는 명령에 일반 VLA는 윗부분을 잡고 SPT는 바닥을 잡는 예시를 그림. 저자는 이 예시가 평가한 과제가 아니라고 밝힘.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1168,14 +1130,6 @@
                 <div class="tldr">VQ 계열 skill token policy를 성공 rollout으로 먼저 지도학습하고, 이어서 skill 단위 importance ratio로 RL fine-tuning하는 2단계 post-training 방법 CSO를 제안함. QueST식 policy의 LIBERO 4개 suite 평균 성공률이 80.1%에서 97.5%로 오름.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.38357" target="_blank">
-                        <img src="../../figures/2026-10-29/2610.38357.webp"
-                             alt="CSO: Refining Robotic Policies via Skill Distribution Alignment and Skill-Grained Optimization 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 CSO의 방법 구조를 그린 그림임. 위쪽 Stage 1은 RGB·proprioception·지시문 encoder와 Skill Prior(관측을 받아 skill token 열을 고르는 autoregressive 모델)로 만든 궤적 중 성공만 replay buffer에 담아 지도학습함. 아래쪽 Stage 2는 고정된 관측 embedding으로 궤적 group을 모으고 SPO로 Skill Prior를 갱신함.</figcaption>
-                </figure>
                 
 
                 
@@ -1253,14 +1207,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.37929" target="_blank">
-                        <img src="../../figures/2026-10-29/2610.37929.webp"
-                             alt="3D Occupancy-Language Fields from mmWave Radar 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 개념도임. 왼쪽은 radar를 단 로봇의 주행 경로, 가운데는 색으로 언어 특징을 칠한 3D 장면, 오른쪽은 "Things to sit" 질의, PCA 시각화, 글자·색에서 구조물로 갈수록 강해지는 카메라-radar 개념 전달 정도를 보임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1336,14 +1282,6 @@
                 <div class="tldr">8B 규모 open model로 zero-shot VLN을 할 때 지시 진행 상황, pose가 붙은 관측 기록, 누적 지도를 서로 다른 memory로 나눠 유지함. R2R-CE val-unseen 성공률이 같은 Qwen3-VL-8B 기반 zero-shot 비교 방법 중 가장 높은 0.263임.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.38318" target="_blank">
-                        <img src="../../figures/2026-10-29/2610.38318.webp"
-                             alt="What Should a Navigator Remember? Spatiotemporal Memory for Zero-Shot Vision-Language Navigation 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 지시와 RGB, depth, pose 입력이 task, temporal, spatial memory로 들어감. 이어서 reasoner가 subgoal 완료 여부와 waypoint 또는 PREVIEW를 내면 controller가 primitive action으로 실행하는 흐름을 보여 줌.</figcaption>
-                </figure>
                 
 
                 
@@ -1421,14 +1359,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.37865" target="_blank">
-                        <img src="../../figures/2026-10-29/2610.37865.webp"
-                             alt="Echo: Scaling Visual Reinforcement Learning with Off-policy Experience 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 일부 환경에서는 시각 policy가 카메라 이미지로 rollout하고, 나머지에서는 시각 행동을 따라 하는 state imitator가 렌더링 없이 rollout함. 두 경험이 공유 critic을 학습시키고 critic이 시각 policy를 직접 갱신하는 흐름을 보임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1503,14 +1433,6 @@
                 <div class="tldr">개복 수술에서 외과의가 잡고 있는 견인기(retractor)를 로봇 팔이 넘겨받는 과제를, 시뮬레이션 demonstration만으로 fine-tuning한 π0 policy로 실로봇에서 바로 수행함. 외과의가 천을 덮은 복부 팬텀 위에 정한 자세 50개에서 90%를 잡고 78%에서 견인 상태를 유지함.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.38234" target="_blank">
-                        <img src="../../figures/2026-10-29/2610.38234.webp"
-                             alt="SimRetract: Zero-Shot Sim-to-Real Robotic Assistance for Retractor Take-Over in Open Surgery 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 개요도임. (A)는 grasp 후보 생성, 물리 검증, 궤적 생성을 거쳐 expert 500개와 recovery 1,000개를 만드는 과정이고, (B)는 masked RGB, masked depth, 손잡이 평면 법선, 관절 상태 입력임. (C)는 π0가 목표 50개(2초)로 된 action chunk를 예측하는 학습이고, (D)는 시뮬레이션 평가와 실로봇 팬텀에서의 held, grasped only, missed 예시 사진임.</figcaption>
-                </figure>
                 
 
                 
@@ -1588,14 +1510,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2611.09964" target="_blank">
-                        <img src="../../figures/2026-10-29/2611.09964.webp"
-                             alt="How Many Demonstrations Does a VLA Need? On the Sample Efficiency of VLA Finetuning 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>논문 Figure 1로, LIBERO 4개 suite에서 fine-tuning demonstration 수(로그 축)에 따른 최고 checkpoint 성공률을 π0, π0.5, GR00T N1.5·N1.6·N1.7별로 그린 측정 결과임. π0.5(진한 파란 선)가 모든 suite와 budget에서 가장 위에 있고, Long에서는 25개에서 60%대로 시작함.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1672,14 +1586,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.38508" target="_blank">
-                        <img src="../../figures/2026-10-29/2610.38508.webp"
-                             alt="SaiVLA-JEPA: Evaluating Future Latent Prediction in JEPA-Conditioned VLA Control 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>SaiVLA-JEPA의 구조를 그린 개념도이며 측정 결과는 없음. 이미지·지시문·로봇 상태가 고정된 V-JEPA encoder, VLM, state encoder를 거쳐 DiT action expert에 들어가 action 16개짜리 chunk가 나오는 경로를 보여 줌. 아래에는 학습 때만 쓰는 t+4, t+16 미래 latent MSE 가지가 따로 그려져 있음.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1754,14 +1660,6 @@
                 <div class="tldr">demonstration 선별 방법을 크기를 맞춘 random subset, 전체 데이터 학습과 같은 학습 예산으로 비교하는 평가 틀 CuraEval을 제시함. 평가한 PSD(power spectral density) 점수는 square 과제에서 episode 길이와 거의 같은 순위를 내고(ρ=0.999), 어떤 선별 조건도 Holm 보정 후 전체 데이터 학습보다 유의하게 높지 않았음.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.38221" target="_blank">
-                        <img src="../../figures/2026-10-29/2610.38221.webp"
-                             alt="CuraEval: Evaluating Demonstration Curation on Mixed-Skill Robot Data 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 CuraEval의 실험 구조를 그린 개념도임. 왼쪽부터 better/okay/worse로 색을 나눈 demonstration 궤적 300개, 점수 종류(PSD·SAL, length·jerk, HG-WT·SigEnt, CUPID)가 놓임. 이어서 25/50/75% 보존과 random·전체 데이터 baseline, Diffusion Policy와 BC-RNN 학습 단계가 나옴.</figcaption>
-                </figure>
                 
 
                 
@@ -1839,14 +1737,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.38034" target="_blank">
-                        <img src="../../figures/2026-10-29/2610.38034.webp"
-                             alt="Learning from Relative Action Credit for Escaping Local Minima 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>왼쪽은 흰색 로봇 팔 앞에 노란 peg가 세워져 있고 뒤쪽에 socket이 놓인 시뮬레이션 장면임. 오른쪽은 gripper가 잡은 peg를 socket 구멍 바로 위에 맞춘 삽입 단계를 확대한 것으로, 측정 결과가 아니라 과제 장면을 보여 주는 그림임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1919,14 +1809,6 @@
                 <div class="tldr">world model의 latent 목표 거리를 줄이는 작은 학습 updater(1,505 parameter)를 만들고, planning update를 늘리면 실행 성공이 오르는지 같은 이력에서 비교함. PushT에서 설정 선택에 쓰지 않고 확인용으로 떼어 둔 장면 16개 중 updater는 8개를 풀어, 공개 학습 controller LePlanner의 16개에 못 미쳤음. 같은 이력에서 다음 planning 한 번의 update를 4회에서 12회로 늘리면 16개 context 중 성공이 9개에서 7개로 줄었음.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.37891" target="_blank">
-                        <img src="../../figures/2026-10-29/2610.37891.webp"
-                             alt="When More Planning Hurts: Learned Planners for World Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>장면 18651에서 같은 10개 명령 이력 뒤 다음 solve만 update 4회와 12회로 바꾼 결과를 그린 그림임. 4회는 objective 값 19.676으로 명령 25에서 성공하고, 12회는 더 낮은 값 10.294를 골라 pusher가 목표에서 PushT 위치 단위로 47.1 떨어진 채 실패함. 아래 표에서 장면 8개 중 결과가 갈린 행은 18651뿐임.</figcaption>
-                </figure>
                 
 
                 

@@ -477,6 +477,8 @@
                 
                 <select class="date-dropdown" onchange="if(this.value) location.href='../../daily/' + this.value + '/';">
                     
+                    <option value="2026-12-29" >2026-12-29</option>
+                    
                     <option value="2026-12-25" >2026-12-25</option>
                     
                     <option value="2026-12-24" >2026-12-24</option>
@@ -751,14 +753,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.39280" target="_blank">
-                        <img src="../../figures/2026-10-30/2610.39280.webp"
-                             alt="Cross-Controller Transfer via In-Context Behavior Adaptation 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 위쪽은 compliant와 stiff controller 시연과 상호작용 기록을 Perceiver가 token z_c로 줄여 metadata η_c와 함께 π0.5 VLA에 넣는 흐름을 그림. 아래쪽은 stiff에서 좌우로 문지르던 닦기 동작이 compliant controller에서는 아래로 누르는 동작으로 바뀌는 예를 보여 줌.</figcaption>
-                </figure>
-                
 
                 
                 <figure class="paper-figure paper-video">
@@ -839,14 +833,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.39367" target="_blank">
-                        <img src="../../figures/2026-10-30/2610.39367.webp"
-                             alt="Utility-WAM: Correcting Future-Induced Action Changes 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 위쪽은 shared WAM 학습(Stage 1), 고정된 WAM 위의 adapter 학습(Stage 2), gate 학습(Stage 3)을 보여 줌. 아래쪽은 gate 점수에 따라 future-free 경로(wo-video)나 future-conditioned 경로와 adapter(w-video) 중 하나로 action을 내는 추론 흐름임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -920,14 +906,6 @@
                 <div class="tldr">사람이 teleoperation으로 시연을 모으는 동안 online RL로 학습한 residual policy가 명령을 조금씩 틀어 주고, 사람이 그 틀어짐을 바로잡게 해서 recovery 데이터를 모음. 실로봇 t-cube 과제에서 이 데이터로 학습한 offline RL policy의 성공률이 깨끗한 시연 대비 0.42에서 0.59로 오름.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.39054" target="_blank">
-                        <img src="../../figures/2026-10-30/2610.39054.webp"
-                             alt="Robotic Data Inoculation 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 왼쪽은 사람 명령에 inoculative policy가 제한된 보정을 더해 로봇이 실행하고 사람이 recovery로 대응하는 고리를, 오른쪽은 t-cube, cable, keycap 세 실로봇 과제 사진을 보여 줌.</figcaption>
-                </figure>
                 
 
                 
@@ -1004,14 +982,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.39212" target="_blank">
-                        <img src="../../figures/2026-10-30/2610.39212.webp"
-                             alt="Event2Reward: Learning Robotic Rewards from Progress Relations 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>논문 Figure 1의 요약 그림임. 왼쪽은 약 2만 시간 사전학습 데이터와 네 사건 종류의 실로봇 예시이고, 가운데는 구조 도식과 결과 막대그래프임. 막대는 실로봇 30분 후 성공률, LIBERO suite별 성공률, 플러그 삽입 학습 시간(45분 대 15분), rollout joint training 유무의 AUC를 보여 주며, 오른쪽은 실로봇 과제 6개 사진임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1085,14 +1055,6 @@
                 <div class="tldr">미리 학습된 video diffusion transformer 하나가 미래 영상 생성과 depth·로봇 팔 분할·2D flow 인지를 함께 하도록 바꿈. 실제 영상을 입력한 인지 모드에서 depth RMSE가 가장 강한 baseline VGGT-Ω의 13.11cm에서 4.76cm로 내려감.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.39232" target="_blank">
-                        <img src="../../figures/2026-10-30/2610.39232.webp"
-                             alt="Seeing and Imagining as One: Unified Video Generation and 4D Perception for Embodied World Modeling 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>위쪽은 GenSight가 text와 첫 이미지로 생성하거나 관측 영상을 받아 영상·분할·depth·flow 네 출력을 내는 구조를 그린 개념도임. 아래쪽은 depth와 flow를 합쳐 만든 3D point cloud 위에 로봇 궤적을 색 선으로 그린 정성 예시이고, 수치 측정 결과는 아님.</figcaption>
-                </figure>
                 
 
                 
@@ -1168,14 +1130,6 @@
                 <div class="tldr">영상 생성 모델이 미래 영상과 지정한 3D 점들의 이동 궤적을 한 번에 만들게 학습함. 공간 관계 과제 SpatialCog에서 평균 위치 오차(ADE)를 가장 강한 외부 baseline의 0.131 m에서 0.060 m로 낮춤.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.39278" target="_blank">
-                        <img src="../../figures/2026-10-30/2610.39278.webp"
-                             alt="WorldFlow: Joint Video and 3D Motion Prediction via Large-Scale Pretraining 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 언어 지시, 관측 프레임, query point가 각각 reasoner, VAE encoder, flow tokenizer를 거쳐 joint generator로 들어감. 생성부는 미래 영상 프레임과 누적 3D flow 궤적을 함께 출력함.</figcaption>
-                </figure>
                 
 
                 
@@ -1259,14 +1213,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.39543" target="_blank">
-                        <img src="../../figures/2026-10-30/2610.39543.webp"
-                             alt="From Reasoning to Action: Consequence-Grounded Alignment for Vision-Language-Action Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 개념도임. 위쪽은 ECoT를 조건으로만 쓰는 기존 방식을, 아래쪽은 학습된 noise 분포에서 뽑은 후보 행동 3개를 world model로 미래 이미지까지 만든 뒤 movement 오차와 waypoint 오차로 점수를 매겨 GRPO로 갱신하는 CoRAct 흐름을 보여 줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1341,14 +1287,6 @@
                 <div class="tldr">World action model(WAM)의 새 과제 수행에 영상 감독과 action 감독이 각각 얼마나 기여하는지 데이터를 바꿔 가며 측정함. RoboTwin 2.0의 OOD 과제 성공률이 action 없는 영상만 더해도 25.07%에서 55.90%로, 과제당 시연 1개를 더하면 70.70%로 오름.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.40748" target="_blank">
-                        <img src="../../figures/2026-10-30/2610.40748.webp"
-                             alt="WorldBridge: Bridging Video and Action for Task Generalization in World Action Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>논문 그림 1로, 위쪽은 데이터 구성, video expert·action expert 구조, 두 단계 학습 과정을 그린 방법 구조도임. 아래쪽은 측정 결과로, 시뮬레이션 benchmark 5개 막대 비교, 감독 단계별 OOD 성공률(25.07%, 55.90%, 70.70%), 실로봇 과제 성공률 π0.5 대비 비교를 보여 줌.</figcaption>
-                </figure>
                 
 
                 
@@ -1425,14 +1363,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.40016" target="_blank">
-                        <img src="../../figures/2026-10-30/2610.40016.webp"
-                             alt="LOGIV: Graph-Verified Execution with Causal Local Repair for Long-Horizon Robot Tasks 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. BiCoord 다리 조립 과제에서 초기 task DAG(받침대 집기·놓기, beam 집기·놓기)를 만들고, 왼쪽 받침대가 밀려난 뒤 받침대 복원 두 단계만 새로 넣고 beam 행동은 그대로 둔 갱신 DAG로 실행을 이어가는 과정을 보여 줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1507,14 +1437,6 @@
                 <div class="tldr">단일 이미지에서 3D Gaussian 장면을 생성하는 Lyra를 확장한 LucidLyra는 같은 Gaussian에 open-vocabulary semantic feature와 instance feature를 한 번의 forward pass로 붙임. 저자가 만든 생성 장면 benchmark LucidLyra-SDG에서 semantic mIoU가 Lyra에 LangSplatV2를 붙인 two-stage 방식의 32.4%에서 64.1%로 오름.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.40495" target="_blank">
-                        <img src="../../figures/2026-10-30/2610.40495.webp"
-                             alt="LucidLyra: Feed-Forward Generative 3D Scene Reconstruction and Joint Understanding via Multi-Task Distillation 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 왼쪽은 학습 때만 쓰는 고정된 video model, SAM1+SAM2, SigLIP+Projection이 생성 영상에서 RGB·instance·semantic target을 만드는 흐름임. 오른쪽은 video latent, C-RADIO 입력 이미지 feature, Plücker ray를 더해 reconstruction head와 understanding head로 나누는 3DGS decoder 구조임.</figcaption>
-                </figure>
                 
 
                 
@@ -1593,14 +1515,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.39585" target="_blank">
-                        <img src="../../figures/2026-10-30/2610.39585.webp"
-                             alt="TactoHand: Learning Geometry-Based Dense Hand-Surface Interaction Fields from Video 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 32프레임 영상이 ViT backbone과 temporal transformer를 거쳐 C·P·F 세 query로 contact, proximity, force로 디코딩되는 흐름을 보여 줌. 힘은 wrench로 합산되어 미분 가능한 물리 layer에서 예측 자세와 정답 자세의 pose loss를 만듦. 왼쪽 아래에는 손 mesh 위에 그린 세 예측 대상의 예시가 있음.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1674,14 +1588,6 @@
                 <div class="tldr">VLA가 가까운 미래, 다음 작업 단계, 최종 목표 세 시점의 장면 feature를 함께 예측하고, action을 만드는 동안 그중 필요한 시점·카메라·영역만 골라 참고하게 함. RoboTwin 2.0 Hard 20개 과제 평균 성공률이 π0.5의 40.35%에서 49.40%로 오름.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.40373" target="_blank">
-                        <img src="../../figures/2026-10-30/2610.40373.webp"
-                             alt="HiFOR: Hierarchical Foresight with Action-Guided World Grounding for Vision-Language-Action Model 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 기존 방식과 대비해 그린 개념도임. 위쪽은 단기 또는 장기 한 가지 미래만 예측해 policy에 그대로 넣는 기존 foresight VLA이고, 아래쪽은 단기·milestone·goal 미래를 함께 예측해 시간·카메라·공간 축으로 골라 쓰는 HiFOR임.</figcaption>
-                </figure>
                 
 
                 
@@ -1759,14 +1665,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.39451" target="_blank">
-                        <img src="../../figures/2026-10-30/2610.39451.webp"
-                             alt="Smooth Action Chunking Via Movement-Primitive Representations for Imitation Learning 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 위쪽은 raw chunk의 chunk 내부 jerk와 chunk 사이 jerk, 그리고 Gaussian 기저 함수의 합으로 만든 매끄러운 궤적을 보이고, 아래쪽은 관측을 받은 backbone이 계수를 내고 via-point 조건화 후 decoding하는 흐름을 보임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1840,14 +1738,6 @@
                 <div class="tldr">scene map의 문·서랍마다 동역학 belief를 두고, 한 부품을 당겨 잰 force를 닮은 부품들에 closed-form 계산으로 나눠 주는 PhysVLMM을 제안함. 실제 집 18곳 데이터에서 pull 결과의 정지 위치 예측 오차가 미분 가능 시뮬레이션 기반 RigPI보다 41% 낮음(CRPS 0.323 대 0.544).</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.40539" target="_blank">
-                        <img src="../../figures/2026-10-30/2610.40539.webp"
-                             alt="PhysVLMM: Interaction-Conditioned Physical Belief Maps for Articulated Objects in Robot Scene Maps 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>Hoi! 한 장면(서랍 D1~D4, 오븐 O)에서 서랍 D3 하나를 당긴 뒤 각 부품의 예측 effort 80% 구간을 그린 예시 결과임. 왼쪽 per-object 방식은 나머지 부품에 넓은 category prior만 남고, 오른쪽 PhysVLMM은 닮은 서랍 D1, D2, D4의 구간이 측정값(×) 쪽으로 옮겨 가며 다른 group인 오븐은 prior를 유지함.</figcaption>
-                </figure>
                 
 
                 
@@ -1924,14 +1814,6 @@
                 <div class="tldr">앉아 있는 Unitree G1 humanoid에 20-DoF dexterous hand를 달고, 머리 위 카메라 하나만으로 사람이 던진 물체를 받는 policy를 시뮬레이션에서만 학습해 실로봇에 바로 옮김. 학습에 없던 실물 9개를 받는 성공률은 underhand 38.9%, overhand 36.1%임.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.39044" target="_blank">
-                        <img src="../../figures/2026-10-30/2610.39044.webp"
-                             alt="Catch It All!: Generalizable Dynamic Catching with a Dexterous Hand 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 두 단계 학습 구조를 그린 그림으로, 왼쪽 Stage 1은 실제 물체 위치·크기·로봇 상태를 LSTM에 넣어 teacher policy를 RL loss로 학습함. 오른쪽 Stage 2는 최근 50장 egocentric 이미지에서 추정한 위치 이력으로 student policy를 BC loss로 학습함.</figcaption>
-                </figure>
                 
 
                 

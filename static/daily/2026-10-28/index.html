@@ -477,6 +477,8 @@
                 
                 <select class="date-dropdown" onchange="if(this.value) location.href='../../daily/' + this.value + '/';">
                     
+                    <option value="2026-12-29" >2026-12-29</option>
+                    
                     <option value="2026-12-25" >2026-12-25</option>
                     
                     <option value="2026-12-24" >2026-12-24</option>
@@ -750,14 +752,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.36068" target="_blank">
-                        <img src="../../figures/2026-10-28/2610.36068.webp"
-                             alt="Rollback: Experience Backtracking in World Models for Policy Improvement 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 사람이 Jenga 탑을 다시 쌓아야 하는 실제 로봇 RL, world model 안에서 독립 rollout만 앞으로 굴리는 방식, 핵심 결정 지점으로 돌아가 분기한 tree의 결과 차이로 policy를 고치는 Rollback을 비교함. 아래 줄은 실험 과제 3개(블록 빼기, 공 던지기, 탁상 curling)의 실제 로봇 장면임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -832,14 +826,6 @@
                 <div class="tldr">world action model이 후보 행동 여럿의 미래를 상상해 하나를 고르는 best-of-N에서, 후보마다 이후 실행을 여러 번 반복해 무작위성의 영향을 빼고 실제로 고를 수 있는 이득을 다시 잼. 이 측정을 바탕으로 실패가 예측될 때만 다른 행동으로 바꾸는 selector를 만들어 LIBERO-Plus 학습 과제의 폐루프 성공률을 76.9%에서 81.6%로 올림.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.37196" target="_blank">
-                        <img src="../../figures/2026-10-28/2610.37196.webp"
-                             alt="How Much Can Best-of-N Help a World Action Model? Measuring Selectable Headroom and Realizing It in Closed Loop 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. (a)는 snapshot에서 후보 K개를 J번씩 이어 실행한 성공·실패 표에서 열마다 최선을 고르는 O1(in-sample oracle, 주황)과 다른 열로 고르고 남긴 열로 채점하는 OL(held-out oracle, 파랑)을 비교함. (b)는 failure gate의 점수 q가 θ를 넘을 때만 offset 12개를 ranker로 골라 실행하는 selector 흐름을 보여 줌.</figcaption>
-                </figure>
                 
 
                 
@@ -916,14 +902,6 @@
                 <div class="tldr">LEAP hand가 손 안의 물체를 손목 방향과 상관없이 연속된 목표 위치·자세로 옮기는 policy를 사람 데이터 없이 시뮬레이션에서 학습해 실로봇으로 옮기고, 그 위에 따로 학습한 residual safety filter를 얹어 물체를 놓치는 횟수를 줄임. 실로봇 1,200개 목표에서 state policy의 drop이 16회에서 4회로 줄고, 목표 도달률은 95.2%에서 91.5%로 내려감.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.37652" target="_blank">
-                        <img src="../../figures/2026-10-28/2610.37652.webp"
-                             alt="Dexterous In-Hand Object Pose Reaching with Learned Safety Filters 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>실험 하드웨어 사진으로, 측정 결과가 아니라 장비 구성을 보여 주는 그림임. (a) motion capture 카메라로 둘러싼 공간 안의 UR5 팔과 LEAP hand, (b) 손과 손목에 단 stereo 카메라, (c) 작업 공간 카메라 시점, (d) 초록색 오리를 쥔 손을 본 손목 카메라 시점이 보임.</figcaption>
-                </figure>
                 
 
                 
@@ -1005,14 +983,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.36823" target="_blank">
-                        <img src="../../figures/2026-10-28/2610.36823.webp"
-                             alt="TAPESTRY: A Single Backbone for Video Generation and Robot Control 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 주로 그린 그림으로, video patch와 action patch가 같은 patch embed, pretrained video model, patch unembed를 거치는 흐름과 세 학습 objective를 보임. 오른쪽 아래 막대그래프만 측정값으로, action 출력 빈도를 Cosmos Policy 0.20 Hz, DreamZero 0.27 Hz, Fast-WAM 5.3 Hz, TAPESTRY 12.0 Hz로 비교함.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1089,14 +1059,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.37219" target="_blank">
-                        <img src="../../figures/2026-10-28/2610.37219.webp"
-                             alt="Vision-Language-Action or World-Action? Just Action Models 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 세 계열의 학습 구조를 한 장에 비교해 그린 그림임. (a) VLA는 미래 관측을 쓰지 않고 action loss만 쓰며, (b) WAM은 visual generator가 미래 관측을 만드는 생성 loss를 더함. (c) JAM은 학습 때만 쓰는 future anchor와 prediction head로 foresight loss를 줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1171,14 +1133,6 @@
                 <div class="tldr">LLM coding agent가 로봇 프로그램을 고쳐 가며 찾을 때, 물체별 물리 지식을 꺼내 현재 장면에서 값을 재고 단계마다 상태 변화를 확인하게 함. 여러 단계 조작 과제인 LIBERO-PRO Long의 평균 성공률이 가장 강한 coding agent baseline ASPIRE의 30.8%에서 73.4%로 오름.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.36533" target="_blank">
-                        <img src="../../figures/2026-10-28/2610.36533.webp"
-                             alt="RoboAuto: Autonomous Robot Program Search through Multi-Level Physical Understanding 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 왼쪽은 affordance·공간 관계·효과 항목과 executable skill로 된 knowledge base, 가운데는 Molmo2·SAM 3·depth로 머그 테두리 반지름 4.3 cm 같은 값을 재는 scene grounding임. 오른쪽은 4단계 검증과, 도달 한계와 충돌 중 어느 쪽이 실패 원인인지 가리는 실험을 보여 줌.</figcaption>
-                </figure>
                 
 
                 
@@ -1260,14 +1214,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.36539" target="_blank">
-                        <img src="../../figures/2026-10-28/2610.36539.webp"
-                             alt="CARD: Contact-Anchored Retargeting for Dexterous Manipulation 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 촉각 장갑의 24×31 taxel 압력이 MANO 손 위의 접촉 지도와 엄지 끝마디 접촉 목표로 바뀌고, 기하 초기화와 friction cone 정렬을 거쳐 SHARPA 손 자세가 됨. 이 자세의 관절 목표와 힘 목표를 tactile tracker가 받아 Rubik's Cube 조작을 재생하는 흐름을 보여 줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1345,14 +1291,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.36791" target="_blank">
-                        <img src="../../figures/2026-10-28/2610.36791.webp"
-                             alt="RynnWorld-Latent: A Cross-Embodiment World Model Conditioned on Universal Latent Actions 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>사전학습 데이터 구성을 요약한 그림이며 측정 결과나 방법 구조가 아님. 사람 영상, 실제 로봇, 시뮬레이션 예시 장면과 총 6190시간·23개 데이터셋·257만 episode 표기, 물체와 동작 단어 구름, 데이터셋별 시간을 log 축 막대로 나타낸 그래프가 보임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1426,14 +1364,6 @@
                 <div class="tldr">video model 기반 robot policy를 학습할 때 움직이는 영역에 noise를 더 세게 걸어 그 영역을 맞히게 하는 보조 예측 과제를 더함. GR-1 Tabletop 24개 과제 평균 성공률이 Cosmos3-Nano 기반 WAM에서 52.3%였던 것이 62.3%로 오름.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.36624" target="_blank">
-                        <img src="../../figures/2026-10-28/2610.36624.webp"
-                             alt="Adapting Video Models for Robot Control via Motion-guided Asymmetric Prediction 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>왼쪽 (a)는 탁상 배경과 손·물체가 있는 영역을 나눠, 기존 WAM의 균일 감독과 움직임 영역을 강조하는 MoGAP의 비대칭 감독을 비교한 방법 구조 그림임. 오른쪽 (b)는 GR-1 Tabletop 성공률 막대그래프로 Fast-WAM은 38.8에서 47.5, Cosmos3-Nano는 52.3에서 62.3으로 오른 값을 보여 줌.</figcaption>
-                </figure>
                 
 
                 
@@ -1509,14 +1439,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.37518" target="_blank">
-                        <img src="../../figures/2026-10-28/2610.37518.webp"
-                             alt="World Dreamer v5-lite: A Multi-Robot World Action Model with One Dreamer 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 로봇 4대의 카메라 이미지와 언어 지시가 VLM으로, 로봇별 시간 순 영상이 video encoder와 카메라 geometry를 거쳐 ϕ로 들어가고, Action Decoder가 로봇별 noisy action에서 flow velocity를 내는 흐름을 보여 줌.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1591,14 +1513,6 @@
                 <div class="tldr">고정된 imitation policy가 정밀한 마지막 구간에서만 실패할 때, 사람의 드문 교정으로 보정을 켤 시점과 탐색할 관절 방향을 정하고 실제 보정량은 task reward로 배움. 실로봇 정밀 조작 과제 3개의 평균 성공률이 33.3%에서 75.0%로 오름.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.37547" target="_blank">
-                        <img src="../../figures/2026-10-28/2610.37547.webp"
-                             alt="When, Where, and What to Correct: Human-Guided Adaptive Residual Correction for Robot Policies 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 위쪽은 ACT가 혼자 실행해 국소 실패로 끝나는 경우이고, 아래쪽은 gate(WHEN), 사람 교정에서 얻은 basis(WHERE), reward로 학습한 residual actor(WHAT)가 고정된 ACT 행동에 보정을 더해 과제를 성공시키는 흐름을 보여 줌.</figcaption>
-                </figure>
                 
 
                 
@@ -1682,14 +1596,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.37393" target="_blank">
-                        <img src="../../figures/2026-10-28/2610.37393.webp"
-                             alt="Learning Quality-Controllable Robot Policies with Iterative Hindsight Relabeling 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림임. 왼쪽은 같은 관측에서 품질 토큰(q_low, q_high)만 바꿔 거친 동작과 부드러운 동작을 내는 QCP, 오른쪽은 rollout 수집 → 품질 점수 → 성공 궤적 추가 → 구간 재계산으로 도는 반복 루프이고, 아래는 컨베이어와 와인 운반 활용 예시를 그린 삽화임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1765,14 +1671,6 @@
                 <div class="tldr">양팔 도구 사용 실패에서 어느 센서가 어떤 실패 원인을 담는지 채널별로 측정함. 원인을 구별할 수 없을 때 두 교정을 차례로 거는 복구 정책이 문이 열리지 않은 시도 386건 중 297건을 고쳐, 참 원인을 아는 oracle과 같은 수를 고침.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.37533" target="_blank">
-                        <img src="../../figures/2026-10-28/2610.37533.webp"
-                             alt="Which Hand Was Late? Diagnosis for Robot Failure Recovery in Bimanual Tool Use 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 과제와 실패 분류 구조를 그린 그림임. 위 줄은 t=0부터 t=151까지 공구를 잡고 소켓에 끼워 돌리는 장면임. 아래 칸은 wrong gesture(삽입 실패, cam-out), force block, timing failure(공구 손 지연, 미는 손 지연), success를 key 회전·미는 힘 타임라인 막대와 함께 보여 줌.</figcaption>
-                </figure>
                 
 
                 
@@ -1851,14 +1749,6 @@
                 
 
                 
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.37215" target="_blank">
-                        <img src="../../figures/2026-10-28/2610.37215.webp"
-                             alt="Retrieve to Act: Motion Primitive Graph Retrieval for Robust VLA Execution 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림으로, 위쪽은 demonstration의 구간별 kinematic feature로 motion primitive graph를 만드는 오프라인 단계임. 아래쪽은 OOD 시작 자세를 diffusion으로 보정한 뒤, kinematic query로 검색한 reference motion을 VLA 예측과 gate로 합치는 실행 단계임.</figcaption>
-                </figure>
-                
 
                 
 
@@ -1934,14 +1824,6 @@
                 <div class="tldr">사람 손 궤적을 짧은 구간으로 나눠 로봇과 무관한 motion primitive 표현으로 배우고, 새 로봇에는 작은 decoder만 다시 학습시켜 옮김. 사람 데이터로 배운 표현을 고정하고 decoder만 맞춘 G1 humanoid 데이터에서 구간 끝점 이동 오차 중앙값이 3.442cm임.</div>
                 
 
-                
-                <figure class="paper-figure">
-                    <a href="https://arxiv.org/abs/2610.37330" target="_blank">
-                        <img src="../../figures/2026-10-28/2610.37330.webp"
-                             alt="Tokens of Motion: Primitive Motion Learning for Human-Humanoid Skill Transfer 대표 그림" loading="lazy">
-                    </a>
-                    <figcaption>측정 결과가 아니라 방법 구조를 그린 그림이며, 왼쪽은 robot demonstration으로 VLA를 학습하거나 사람 궤적을 retarget하는 기존 방식임. 오른쪽은 egocentric 영상의 3D 손 궤적을 reach, lift, tilt/pour, place 같은 구간으로 나눠 token으로 바꾼 뒤 humanoid에서 실행하는 M-PACT 흐름임.</figcaption>
-                </figure>
                 
 
                 
